@@ -28,20 +28,19 @@ Offline English study for Android. Download and install **English-in-Practice.ap
 - Offline assets verified: $($report.offlinePackCount)
 - Build: https://github.com/$($env:GH_REPO)/actions/runs/$($env:GITHUB_RUN_ID)
 
-Included in this release:
-- Check for Android updates inside the app.
-- Confirm the version and download size before downloading an update.
-- Stream downloads to private cache with progress, cancellation and retry.
-- Verify the APK checksum, package identity, version and signing certificate before installation.
-- Android still confirms installation; existing learning data stays in place.
+## What's new
 
-Install this APK manually once to enable in-app updates from v1.3.0 or earlier.
+- Follow eight original lessons in **Practice → Lessons**. Read a short passage, then use the same phrases in a different story.
+- Review evidence and explanations after submission. Retry missed gaps with the words you got right still in place.
+- Open **Words → Phrases** to build expressions, listen offline and practise spelling with the Android keyboard.
+- Resume interrupted practice and keep your saved notes, imported packs and learning progress.
+- Check for future releases from **Profile → App updates**.
 
 To update, install this APK over the existing app. Do not uninstall or clear app storage.
-Export a backup from Profile / Library & settings / Content & backups before changing devices.
+Export a backup from your library before changing devices.
 
 Includes the build verification report and SHA256SUMS.txt. This build checks compilation,
-tests, signing and bundled content; it does not run device tests.
+tests, signing and bundled content. Device tests run separately.
 "@
 $notes | Set-Content output/release-notes.md -Encoding utf8NoBOM
 

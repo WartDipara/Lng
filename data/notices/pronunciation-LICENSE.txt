@@ -1,0 +1,33 @@
+Offline pronunciation index
+
+English Wiktionary contributors, CC BY-SA 4.0
+https://en.wiktionary.org/ — https://creativecommons.org/licenses/by-sa/4.0/
+Each headword links to its original article at https://en.wiktionary.org/wiki/HEADWORD
+where HEADWORD is the spelling before the part-of-speech separator in the index,
+with spaces replaced by underscores. Article histories identify contributors.
+Extracted by Kaikki / Wiktextract, https://kaikki.org/dictionary/English/
+Snapshot details and checksum are recorded in data/enrichment-sources.lock.json.
+English in Practice selected one broad IPA transcription per matching headword
+and part of speech and excluded ambiguous entries. The resulting pronunciation
+dataset is distributed under CC BY-SA 4.0. The IPA index contains no recordings.
+Word frequency used for prioritization comes from ScriptSmith/topwords
+(CC BY-SA 4.0) at https://github.com/ScriptSmith/topwords.
+
+Selected American English pronunciations are derived from Carnegie Mellon
+University's CMUdict (https://github.com/cmusphinx/cmudict), revision
+74790861f652b15e4ac49015a90074ad62a27690. Original phoneme sequences,
+IPA transcriptions and part-of-speech selections are recorded in
+data/pronunciation-reviewed.json. See the accompanying cmudict-LICENSE.txt
+for Carnegie Mellon University's copyright notice, conditions and disclaimer.
+
+Bundled pronunciation clips
+
+The MP3 files under modules/offline-speech/native/src/main/assets/words are
+synthetic US English, created offline with Kokoro-82M v1.0 (af_heart),
+Misaki's American English lexicon and the reviewed phonemes in
+scripts/render_pronunciations.py. They are independent of the IPA index.
+No recordings from a dictionary publisher or model weights ship in the app.
+Model and lexicon sources (Apache 2.0):
+https://huggingface.co/hexgrad/Kokoro-82M
+https://github.com/hexgrad/misaki
+ONNX conversion: https://github.com/thewh1teagle/kokoro-onnx

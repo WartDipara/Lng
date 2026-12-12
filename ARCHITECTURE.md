@@ -85,12 +85,12 @@ with a checksum descriptor; legacy JSON pack filenames remain readable.
 
 ## Resource loading
 
-`src/paged-library.ts` defines the paged manifest and lazy content port.
-`scripts/paged-assets.ts` generates compressed lookup and search pages.
-`mobile/storage/compressed-resources.ts` owns integrity checks, bounded decoding,
-read coalescing and byte-budgeted eviction. Native and web adapters supply bytes
-through the same loader; vocabulary, questions, passages, embedded diagrams and
-notices share this path. Imported gzip packs share the cache as well.
+`scripts/prepare-mobile.ts` builds lesson summaries and revision blocks for
+learning cards. `scripts/prepare-reference.ts` indexes the full reference
+dictionary separately. `mobile/storage/reference.ts` looks up prefixes and
+checks full IDs after locating candidate pages. `mobile/storage/revision-store.ts`
+reconstructs older learner revisions for saved work. Imported gzip packs use
+`mobile/storage/compressed-resources.ts` for integrity checks and bounded decoding.
 
 Select IDs using summaries before loading content. Daily learning opens one card
 at a time; practice reads only its selected set. Avoid effects that fetch payloads
@@ -125,6 +125,8 @@ edit. Once the changes are complete, run the full checks once:
 ```sh
 npm ci
 npm run prepare:mobile
+npm run verify:mobile
+npm run verify:library
 npm run typecheck
 npm run typecheck:mobile
 npm test

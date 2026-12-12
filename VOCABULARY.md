@@ -18,8 +18,9 @@ The curated starter learning cards and practice questions remain separate.
 | English reference senses           | 314,237 |
 | Additional reviewed learning cards |       0 |
 
-The app adds the existing 40 curated starter words and 70 questions to this
-reference corpus. See `data/collection-report.json` for source row counts,
+The app also includes a separate learner dictionary and 134 questions.
+The two context packs add 32 phrases and 64 questions across eight lessons.
+See `data/collection-report.json` for reference source row counts,
 rejections, revisions and limitations.
 
 ECDICT's pinned CSV contains 770,611 rows; 767,785 pass the existing headword

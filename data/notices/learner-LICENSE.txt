@@ -1,0 +1,38 @@
+Learner vocabulary data — attribution and license
+
+NGSL, NAWL: Charles Browne, Brent Culligan and Joseph Phillips.
+BSL, NGSL-Spoken, FEL: Charles Browne and Brent Culligan.
+MOEL: Chartrand, R. and Dilenschneider, R. (2025).
+Official publisher: https://www.newgeneralservicelist.com/word-lists
+These lists and the NGSL/NAWL easy-English definitions are CC BY-SA 4.0.
+License: https://creativecommons.org/licenses/by-sa/4.0/
+
+Open English WordNet 2025: Open English WordNet Community, CC BY 4.0,
+with Princeton WordNet attribution retained in the accompanying notices.
+https://en-word.net/ — https://creativecommons.org/licenses/by/4.0/
+
+English Wiktionary and Simple English Wiktionary contributors, CC BY-SA 4.0.
+https://en.wiktionary.org/ — https://simple.wiktionary.org/
+Extracted by Kaikki / Wiktextract: https://kaikki.org/dictionary/rawdata.html
+Per-page attribution links, snapshot hashes and original sense positions are
+retained in the audit and data/enrichment-sources.lock.json. External quotations
+are excluded. Source-native meanings stay separate across dictionaries.
+Original reviewed explanations and examples: English in Practice, CC BY-SA 4.0.
+
+Lexical corroboration and frequency ranks in the audit:
+ECDICT / skywind3000, MIT: https://github.com/skywind3000/ECDICT
+DictionaryData / LinXueyuanStdio, Apache 2.0:
+https://github.com/LinXueyuanStdio/DictionaryData
+topwords / ScriptSmith, CC BY-SA 4.0:
+https://github.com/ScriptSmith/topwords
+top-english-wordlists / david47k, CC BY 3.0:
+https://github.com/david47k/top-english-wordlists
+Frequency ranks are supporting evidence, not statements of learner level.
+
+Changes by English in Practice: headword normalization, removal of numbers,
+affixes and unsupported terms, topic selection, source-sense preservation,
+short-example filtering, and packaging. No endorsement is implied.
+The combined learner dataset and topic selection are distributed under
+CC BY-SA 4.0. This data license does not relicense the application code.
+Every source file is identified in data/learner-sources.lock.json; the audit
+records original rows, definitions, WordNet sense IDs and classification evidence.

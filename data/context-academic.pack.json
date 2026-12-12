@@ -1,0 +1,2690 @@
+{
+  "schemaVersion": 1,
+  "packId": "study:academic-context",
+  "packVersion": 1,
+  "createdAt": "2026-12-12T00:00:00Z",
+  "requires": [],
+  "sources": [
+    {
+      "id": "study:original",
+      "revision": 1,
+      "title": "English in Practice — Academic reading and language in context. Original fictional case studies.",
+      "url": "https://github.com/WartDipara/Lng",
+      "license": "CC0-1.0",
+      "usage": "original",
+      "retrievedAt": "2026-12-12T00:00:00Z"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "study:pools-phrase-1",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "headword": "make use of",
+      "variants": [],
+      "tags": [
+        "PHRASE:collocation",
+        "LESSON:study-pools",
+        "TITLE:A pond for six weeks",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:environment"
+      ],
+      "cefr": "B2",
+      "status": "ready",
+      "senses": [
+        {
+          "id": "study:pools-meaning-1",
+          "sourceIds": [
+            "study:original"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To put an available resource to a useful purpose.",
+          "simpleDefinition": "To use something that is available to you.",
+          "examples": [
+            "Visitors can make use of the free maps at the gate.",
+            "We made use of a quiet hour to check our figures."
+          ],
+          "synonyms": [
+            "use",
+            "put to use"
+          ],
+          "synonymNote": "“Make use of” often draws attention to something already available.",
+          "collocations": [
+            "make use of spare space",
+            "make use of existing data"
+          ],
+          "exampleForms": [
+            "made use of",
+            "makes use of",
+            "making use of"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "study:pools-phrase-2",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "headword": "under certain conditions",
+      "variants": [],
+      "tags": [
+        "PHRASE:expression",
+        "LESSON:study-pools",
+        "TITLE:A pond for six weeks",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:environment"
+      ],
+      "cefr": "B2",
+      "status": "ready",
+      "senses": [
+        {
+          "id": "study:pools-meaning-2",
+          "sourceIds": [
+            "study:original"
+          ],
+          "partOfSpeech": "adverb",
+          "definition": "In a specific set of circumstances.",
+          "simpleDefinition": "When some particular things are true.",
+          "examples": [
+            "Under certain conditions, the ink turns green.",
+            "This ticket can be changed under certain conditions."
+          ],
+          "synonyms": [
+            "in some circumstances",
+            "in particular situations"
+          ],
+          "synonymNote": "This phrase limits how widely a statement applies.",
+          "collocations": [
+            "work under certain conditions",
+            "occur under certain conditions"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "study:pools-phrase-3",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "headword": "in response to",
+      "variants": [],
+      "tags": [
+        "PHRASE:expression",
+        "LESSON:study-pools",
+        "TITLE:A pond for six weeks",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:environment"
+      ],
+      "cefr": "B2",
+      "status": "ready",
+      "senses": [
+        {
+          "id": "study:pools-meaning-3",
+          "sourceIds": [
+            "study:original"
+          ],
+          "partOfSpeech": "preposition",
+          "definition": "As a direct reaction or reply to an event or request.",
+          "simpleDefinition": "As a reaction to something that happened or was said.",
+          "examples": [
+            "In response to rising rents, the college opened a housing office.",
+            "The museum added seats in response to a visitor survey."
+          ],
+          "synonyms": [
+            "in reaction to",
+            "in reply to"
+          ],
+          "synonymNote": "Use “in reply to” mainly for a message or a question.",
+          "collocations": [
+            "in response to feedback",
+            "in response to demand"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "study:pools-phrase-4",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "headword": "in the long run",
+      "variants": [],
+      "tags": [
+        "PHRASE:expression",
+        "LESSON:study-pools",
+        "TITLE:A pond for six weeks",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:environment"
+      ],
+      "cefr": "B2",
+      "status": "ready",
+      "senses": [
+        {
+          "id": "study:pools-meaning-4",
+          "sourceIds": [
+            "study:original"
+          ],
+          "partOfSpeech": "adverb",
+          "definition": "Over a long period, once lasting consequences become clear.",
+          "simpleDefinition": "After enough time has passed for the full effects to show.",
+          "examples": [
+            "A good lock may save you money in the long run.",
+            "In the long run, a slower service could cost us customers."
+          ],
+          "synonyms": [
+            "over time",
+            "in the long term"
+          ],
+          "synonymNote": "This phrase often contrasts an early cost or benefit with a later one.",
+          "collocations": [
+            "save money in the long run",
+            "pay off in the long run"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "study:streets-phrase-1",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "headword": "strike a balance",
+      "variants": [],
+      "tags": [
+        "PHRASE:collocation",
+        "LESSON:study-streets",
+        "TITLE:Before the first bus",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:transport"
+      ],
+      "cefr": "B2",
+      "status": "ready",
+      "senses": [
+        {
+          "id": "study:streets-meaning-1",
+          "sourceIds": [
+            "study:original"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To find a suitable compromise between competing aims.",
+          "simpleDefinition": "To find a way to meet two different needs fairly.",
+          "examples": [
+            "The design must strike a balance between comfort and cost.",
+            "The new timetable struck a balance between study and rest."
+          ],
+          "synonyms": [
+            "find a middle ground",
+            "reach a compromise"
+          ],
+          "synonymNote": "A balance can be fair without giving both sides exactly the same amount.",
+          "collocations": [
+            "strike a balance between two needs",
+            "strike a balance between speed and safety"
+          ],
+          "exampleForms": [
+            "struck a balance",
+            "strikes a balance",
+            "striking a balance"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "study:streets-phrase-2",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "headword": "at the expense of",
+      "variants": [],
+      "tags": [
+        "PHRASE:expression",
+        "LESSON:study-streets",
+        "TITLE:Before the first bus",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:transport"
+      ],
+      "cefr": "B2",
+      "status": "ready",
+      "senses": [
+        {
+          "id": "study:streets-meaning-2",
+          "sourceIds": [
+            "study:original"
+          ],
+          "partOfSpeech": "preposition",
+          "definition": "With a loss or disadvantage to something else as the cost of a gain.",
+          "simpleDefinition": "In a way that harms someone or something else.",
+          "examples": [
+            "The editor cut the story at the expense of clarity.",
+            "Farms expanded at the expense of the forest."
+          ],
+          "synonyms": [
+            "to the detriment of",
+            "at a cost to"
+          ],
+          "synonymNote": "The cost can be lost time, quality or opportunity as well as money.",
+          "collocations": [
+            "at the expense of quality",
+            "at the expense of local residents"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "study:streets-phrase-3",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "headword": "in contrast to",
+      "variants": [
+        "in contrast with"
+      ],
+      "tags": [
+        "PHRASE:expression",
+        "LESSON:study-streets",
+        "TITLE:Before the first bus",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:transport"
+      ],
+      "cefr": "B2",
+      "status": "ready",
+      "senses": [
+        {
+          "id": "study:streets-meaning-3",
+          "sourceIds": [
+            "study:original"
+          ],
+          "partOfSpeech": "preposition",
+          "definition": "Used to introduce one side of a comparison that highlights a difference.",
+          "simpleDefinition": "Used to show how different two things are.",
+          "examples": [
+            "In contrast to last winter, this one has been mild.",
+            "The station was empty in contrast to the crowded square."
+          ],
+          "synonyms": [
+            "unlike",
+            "in contrast with"
+          ],
+          "synonymNote": "Both “to” and “with” can follow “in contrast” before a noun.",
+          "collocations": [
+            "in contrast to earlier findings",
+            "in contrast to the previous year"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "study:streets-phrase-4",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "headword": "give priority to",
+      "variants": [],
+      "tags": [
+        "PHRASE:collocation",
+        "LESSON:study-streets",
+        "TITLE:Before the first bus",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:transport"
+      ],
+      "cefr": "B2",
+      "status": "ready",
+      "senses": [
+        {
+          "id": "study:streets-meaning-4",
+          "sourceIds": [
+            "study:original"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To assign greater importance or earlier attention to someone or something.",
+          "simpleDefinition": "To deal with one person or thing before others.",
+          "examples": [
+            "The clinic will give priority to urgent cases.",
+            "The council gave priority to repairing the bridge."
+          ],
+          "synonyms": [
+            "put first",
+            "give preference to"
+          ],
+          "synonymNote": "“Give priority to” can be followed by a noun or an activity ending in -ing.",
+          "collocations": [
+            "give priority to safety",
+            "give priority to those most in need"
+          ],
+          "exampleForms": [
+            "gave priority to",
+            "giving priority to",
+            "gives priority to"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "study:speech-phrase-1",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "headword": "raise concerns",
+      "variants": [],
+      "tags": [
+        "PHRASE:collocation",
+        "LESSON:study-speech",
+        "TITLE:The missing replies",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "TOPIC:technology"
+      ],
+      "cefr": "C1",
+      "status": "ready",
+      "senses": [
+        {
+          "id": "study:speech-meaning-1",
+          "sourceIds": [
+            "study:original"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To give people a reason to doubt the safety or quality of something.",
+          "simpleDefinition": "To make people worry that something may be wrong.",
+          "examples": [
+            "A sudden drop in sales can raise concerns about a shop’s future.",
+            "The missing figures raised concerns about the report."
+          ],
+          "synonyms": [
+            "cause worry",
+            "prompt doubts"
+          ],
+          "synonymNote": "This sense describes the effect of a worrying event. A person can also raise concerns by speaking about a worry.",
+          "collocations": [
+            "raise concerns about safety",
+            "raise concerns over costs"
+          ],
+          "exampleForms": [
+            "raised concerns",
+            "raises concerns",
+            "raising concerns"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "study:speech-phrase-2",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "headword": "on the basis of",
+      "variants": [],
+      "tags": [
+        "PHRASE:expression",
+        "LESSON:study-speech",
+        "TITLE:The missing replies",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "TOPIC:technology"
+      ],
+      "cefr": "C1",
+      "status": "ready",
+      "senses": [
+        {
+          "id": "study:speech-meaning-2",
+          "sourceIds": [
+            "study:original"
+          ],
+          "partOfSpeech": "preposition",
+          "definition": "With a particular fact or piece of evidence as the grounds for a judgement.",
+          "simpleDefinition": "Using something as the reason for a decision or belief.",
+          "examples": [
+            "The coach chose the team on the basis of recent results.",
+            "We cannot judge a whole city on the basis of one street."
+          ],
+          "synonyms": [
+            "based on",
+            "on the strength of"
+          ],
+          "synonymNote": "This introduces the evidence someone used. That evidence may later turn out to be weak.",
+          "collocations": [
+            "on the basis of evidence",
+            "on the basis of a single test"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "study:speech-phrase-3",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "headword": "give rise to",
+      "variants": [],
+      "tags": [
+        "PHRASE:collocation",
+        "LESSON:study-speech",
+        "TITLE:The missing replies",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "TOPIC:technology"
+      ],
+      "cefr": "C1",
+      "status": "ready",
+      "senses": [
+        {
+          "id": "study:speech-meaning-3",
+          "sourceIds": [
+            "study:original"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To bring a situation, idea or problem into existence.",
+          "simpleDefinition": "To cause something new to happen or appear.",
+          "examples": [
+            "Poor signs can give rise to confusion.",
+            "The discovery gave rise to a new branch of research."
+          ],
+          "synonyms": [
+            "cause",
+            "lead to"
+          ],
+          "synonymNote": "A cause can give rise to something good or something bad.",
+          "collocations": [
+            "give rise to questions",
+            "give rise to a dispute"
+          ],
+          "exampleForms": [
+            "gives rise to",
+            "gave rise to",
+            "given rise to",
+            "giving rise to"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "study:speech-phrase-4",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "headword": "in light of",
+      "variants": [
+        "in the light of"
+      ],
+      "tags": [
+        "PHRASE:expression",
+        "LESSON:study-speech",
+        "TITLE:The missing replies",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "TOPIC:technology"
+      ],
+      "cefr": "C1",
+      "status": "ready",
+      "senses": [
+        {
+          "id": "study:speech-meaning-4",
+          "sourceIds": [
+            "study:original"
+          ],
+          "partOfSpeech": "preposition",
+          "definition": "Taking particular information into consideration when judging what to do.",
+          "simpleDefinition": "After thinking about a fact that matters to a decision.",
+          "examples": [
+            "In light of the forecast, the team postponed the climb.",
+            "The board changed its plans in light of new evidence."
+          ],
+          "synonyms": [
+            "considering",
+            "in view of"
+          ],
+          "synonymNote": "“In the light of” has the same meaning and is also common.",
+          "collocations": [
+            "in light of recent events",
+            "in light of the findings"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "study:method-phrase-1",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "headword": "draw a distinction",
+      "variants": [],
+      "tags": [
+        "PHRASE:collocation",
+        "LESSON:study-method",
+        "TITLE:The slow gallery",
+        "LEVEL:C1",
+        "TOPIC:academic"
+      ],
+      "cefr": "C1",
+      "status": "ready",
+      "senses": [
+        {
+          "id": "study:method-meaning-1",
+          "sourceIds": [
+            "study:original"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To separate two ideas that might otherwise be treated as the same.",
+          "simpleDefinition": "To point out how two things differ.",
+          "examples": [
+            "We need to draw a distinction between price and value.",
+            "The judge drew a distinction between an error and a lie."
+          ],
+          "synonyms": [
+            "distinguish",
+            "tell apart"
+          ],
+          "synonymNote": "Use “between A and B” to name the two things you are separating.",
+          "collocations": [
+            "draw a distinction between two ideas",
+            "draw a clear distinction"
+          ],
+          "exampleForms": [
+            "drew a distinction",
+            "draws a distinction",
+            "drawn a distinction",
+            "drawing a distinction"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "study:method-phrase-2",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "headword": "in the absence of",
+      "variants": [],
+      "tags": [
+        "PHRASE:expression",
+        "LESSON:study-method",
+        "TITLE:The slow gallery",
+        "LEVEL:C1",
+        "TOPIC:academic"
+      ],
+      "cefr": "C1",
+      "status": "ready",
+      "senses": [
+        {
+          "id": "study:method-meaning-2",
+          "sourceIds": [
+            "study:original"
+          ],
+          "partOfSpeech": "preposition",
+          "definition": "In circumstances where a particular thing or person is unavailable.",
+          "simpleDefinition": "When something is missing or unavailable.",
+          "examples": [
+            "In the absence of a map, we followed the river.",
+            "The meeting went ahead in the absence of the chair."
+          ],
+          "synonyms": [
+            "without",
+            "for lack of"
+          ],
+          "synonymNote": "“For lack of” usually describes a missing resource. “In the absence of” can also refer to a person.",
+          "collocations": [
+            "in the absence of evidence",
+            "in the absence of clear rules"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "study:method-phrase-3",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "headword": "be subject to",
+      "variants": [],
+      "tags": [
+        "PHRASE:collocation",
+        "LESSON:study-method",
+        "TITLE:The slow gallery",
+        "LEVEL:C1",
+        "TOPIC:academic"
+      ],
+      "cefr": "C1",
+      "status": "ready",
+      "senses": [
+        {
+          "id": "study:method-meaning-3",
+          "sourceIds": [
+            "study:original"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To be exposed to the possibility of a particular influence or problem.",
+          "simpleDefinition": "To face a risk that something will affect you.",
+          "examples": [
+            "A small sample may be subject to bias.",
+            "The coastal road is subject to flooding in winter."
+          ],
+          "synonyms": [
+            "be vulnerable to",
+            "be liable to experience"
+          ],
+          "synonymNote": "This use expresses a risk. In “subject to approval”, the phrase instead describes a condition.",
+          "collocations": [
+            "be subject to change",
+            "be subject to error"
+          ],
+          "exampleForms": [
+            "is subject to",
+            "are subject to",
+            "was subject to",
+            "were subject to",
+            "been subject to",
+            "being subject to"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "study:method-phrase-4",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "headword": "draw a conclusion",
+      "variants": [],
+      "tags": [
+        "PHRASE:collocation",
+        "LESSON:study-method",
+        "TITLE:The slow gallery",
+        "LEVEL:C1",
+        "TOPIC:academic"
+      ],
+      "cefr": "C1",
+      "status": "ready",
+      "senses": [
+        {
+          "id": "study:method-meaning-4",
+          "sourceIds": [
+            "study:original"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To reach a judgement by reasoning from the available evidence.",
+          "simpleDefinition": "To decide what the facts seem to show.",
+          "examples": [
+            "It is too early to draw a conclusion from one test.",
+            "After a second trial, we drew a conclusion that surprised us."
+          ],
+          "synonyms": [
+            "reach a conclusion",
+            "make an inference"
+          ],
+          "synonymNote": "“Draw a conclusion from” introduces the evidence that led to the judgement.",
+          "collocations": [
+            "draw a conclusion from the results",
+            "draw a firm conclusion"
+          ],
+          "exampleForms": [
+            "drew a conclusion",
+            "draws a conclusion",
+            "drawn a conclusion",
+            "drawing a conclusion"
+          ],
+          "status": "ready"
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "study:pools-reading",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "title": "A pond for six weeks",
+      "paragraphs": [
+        {
+          "id": "study:pools-reading-p1",
+          "text": "Every March, rain filled a shallow dip behind the old station at Fen End. About six weeks later, it was usually a patch of cracked mud. When the town bought the site, a group of neighbours suggested digging a permanent pond. Before paying for a digger, the parks team decided to make use of a box of photographs in the station office."
+        },
+        {
+          "id": "study:pools-reading-p2",
+          "text": "The station manager had taken a picture from the same window every Friday for nine years. In some pictures, small dark shapes covered the water. The team could identify them as birds only under certain conditions. The light had to be good and the birds close enough to the window. Even then, it was hard to tell one species from another."
+        },
+        {
+          "id": "study:pools-reading-p3",
+          "text": "In response to this problem, two volunteers spent the following spring on the bank with binoculars. They recorded six kinds of bird feeding in the mud as the water level fell. The nearest permanent pond attracted more birds in total, but only two of the six kinds seen at the station fed there."
+        },
+        {
+          "id": "study:pools-reading-p4",
+          "text": "The town has agreed to leave the dip alone for three more springs. A deeper pond might attract more birds, yet there is already a permanent pond nearby. In the long run, keeping two different feeding sites may offer more kinds of bird a place to eat. Repeating the count should show whether last spring was unusual."
+        }
+      ]
+    },
+    {
+      "id": "study:pools-cloze",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "title": "Rain in the school yard",
+      "paragraphs": [
+        {
+          "id": "study:pools-cloze-p1",
+          "text": "An empty strip beside a school kitchen flooded each time it rained. Rather than buy a new tank, the gardening club decided to [[1]] two old barrels from the shed. A tap at the bottom of each barrel would feed a narrow pipe."
+        },
+        {
+          "id": "study:pools-cloze-p2",
+          "text": "The club soon found that the system worked only under certain [[2]]. Both barrels had to stand on blocks above the vegetable beds. The caretaker built a second platform [[3]] complaints about the weak flow of water. The extra timber was costly, but the club expected to save money in the long [[4]]."
+        }
+      ]
+    },
+    {
+      "id": "study:streets-reading",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "title": "Before the first bus",
+      "paragraphs": [
+        {
+          "id": "study:streets-reading-p1",
+          "text": "At Northgate Market, the first bus arrives at seven. By then the fish sellers need ice, the baker needs flour and a queue of passengers reaches the corner. With room for just one vehicle beside the market, the council had to strike a balance between keeping the bus on time and getting supplies to the stalls."
+        },
+        {
+          "id": "study:streets-reading-p2",
+          "text": "During a trial that lasted a month, vans could stop by the market until eight. The number of late deliveries fell by half. That improvement came at the expense of passengers. Whenever a van occupied the space, the bus stopped across the main road. The nearest safe crossing was a five-minute walk away, and a few regular passengers began taking a taxi."
+        },
+        {
+          "id": "study:streets-reading-p3",
+          "text": "In contrast to the drivers, who wanted a longer delivery period, the stallholders asked for earlier deliveries. Most of their goods could arrive before seven if someone could sign for them. The market manager offered to unlock a store room at six and receive goods for several stalls at once."
+        },
+        {
+          "id": "study:streets-reading-p4",
+          "text": "The council will now give priority to buses from seven onwards. During the next trial, the manager will record when each stall actually receives its goods. Previously, a delivery counted as complete as soon as the van reached the market. A box of fish that sits in a store room for an hour may look punctual in the records and still arrive too late to sell."
+        }
+      ]
+    },
+    {
+      "id": "study:streets-cloze",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "title": "One room, two groups",
+      "paragraphs": [
+        {
+          "id": "study:streets-cloze-p1",
+          "text": "At East Bank Hall, a lunchtime choir and a group of chess players both wanted the larger room. The organiser hoped to strike a [[1]] between the two groups’ needs. Giving the choir every weekday would help the singers, but only [[2]] the chess players."
+        },
+        {
+          "id": "study:streets-cloze-p2",
+          "text": "[[3]] the choir, which needed a piano for every rehearsal, the chess club could meet in the café on quiet days. On tournament days, however, its tables took up the entire hall. The organiser agreed to give [[4]] to the chess club on those dates and book the choir into the hall on the remaining days."
+        }
+      ]
+    },
+    {
+      "id": "study:speech-reading",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "title": "The missing replies",
+      "paragraphs": [
+        {
+          "id": "study:speech-reading-p1",
+          "text": "Halfway through a public hearing on a new rail line, a resident asked whether the last service would still run on Sundays. The chair replied, “It won’t.” The published captions ended with the question. The missing reply was brief enough to escape a routine quality check, yet serious enough to raise concerns about the town’s new captioning service."
+        },
+        {
+          "id": "study:speech-reading-p2",
+          "text": "The contractor had been selected on the basis of a test using recordings of prepared speeches. Reviewers compared the captions with written copies of the speeches and counted the proportion of words captured correctly. The winning system scored 98 per cent. During the test each speaker had used a separate microphone, and nobody had interrupted."
+        },
+        {
+          "id": "study:speech-reading-p3",
+          "text": "At the hearing, several people spoke at once. In a sample of twenty exchanges, reviewers found that the system frequently dropped short replies when they overlapped with the next speaker. A handful of missing words could give rise to quite different interpretations of a decision. By contrast, omitting the same number of words from a repeated greeting rarely changed what a listener understood."
+        },
+        {
+          "id": "study:speech-reading-p4",
+          "text": "In light of these findings, the town has asked future bidders to caption an unscripted discussion. Reviewers will still count words, but a second panel will use only the captions to answer questions about the decisions made. An imperfect transcript that lets residents follow every decision could now outrank a more complete one. For a town publishing a record of its promises, that seems a sensible trade."
+        }
+      ]
+    },
+    {
+      "id": "study:speech-cloze",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "title": "Choosing a search tool",
+      "paragraphs": [
+        {
+          "id": "study:speech-cloze-p1",
+          "text": "A museum tested two search tools for its collection of letters. One search tool found every letter in a trial set, yet its results began to [[1]] when staff noticed that several dates had been invented. The supplier had rated the tool on the [[2]] of the number of documents it found."
+        },
+        {
+          "id": "study:speech-cloze-p2",
+          "text": "A false date could give [[3]] to a serious error in a family history. [[4]] the new evidence, the museum decided to check the accuracy of each date before buying either tool."
+        }
+      ]
+    },
+    {
+      "id": "study:method-reading",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "title": "The slow gallery",
+      "paragraphs": [
+        {
+          "id": "study:method-reading-p1",
+          "text": "The longest stop on a tour of Merrow Gallery used to be a bench facing the harbour. After the gallery replaced the labels beside its paintings with longer accounts of the artists’ lives, the average visit rose from 31 minutes to 43. A trustee took this as proof of a new interest in art. The curator felt obliged to draw a distinction between time in the building and time spent looking at paintings."
+        },
+        {
+          "id": "study:method-reading-p2",
+          "text": "The figures came from tickets scanned at the entrance and the exit. In the absence of records for individual rooms, there was no way to tell where the extra minutes had been spent. A café had opened by the bench on the very day the labels changed. Customers had to pass through the exit scanner after leaving the café."
+        },
+        {
+          "id": "study:method-reading-p3",
+          "text": "The trustee suggested asking visitors whether they had read more of the labels. The curator pointed out that the answers might be subject to bias. A visitor speaking to a member of the gallery staff might exaggerate the attention paid to the text out of politeness. Even a perfectly candid first-time visitor would have no earlier visit against which to judge a change."
+        },
+        {
+          "id": "study:method-reading-p4",
+          "text": "Before trying to draw a conclusion about the labels, the gallery will alternate short and long versions across several weeks, keeping the café open throughout. Observers will record time spent beside selected paintings. That should narrow the range of possible explanations for a longer stay. It will still take more than a stopwatch to establish whether a visitor has acquired a lasting interest in art."
+        }
+      ]
+    },
+    {
+      "id": "study:method-cloze",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "title": "Reading the timetable",
+      "paragraphs": [
+        {
+          "id": "study:method-cloze-p1",
+          "text": "A college wanted to know whether its new bus timetable had made evening classes easier to attend. To avoid counting every bus passenger as a student attending class, the researchers had to [[1]] between reaching the campus and reaching the classroom. In the [[2]] of classroom attendance records, all they could count were passengers getting off at the campus stop."
+        },
+        {
+          "id": "study:method-cloze-p2",
+          "text": "They considered an online survey, but the results might [[3]] bias if only regular passengers replied. The team decided it was too early to draw a [[4]] about the effect on attendance. A tutor agreed to keep a register during the next trial."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "study:pools-reading-q1",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "comprehension",
+      "origin": "original",
+      "title": "An unexpected resource",
+      "passageId": "study:pools-reading",
+      "passageRevision": 1,
+      "explanation": "The team checked an existing record of the site before deciding whether to change it.",
+      "evidenceParagraphIds": [
+        "study:pools-reading-p1"
+      ],
+      "senseIds": [
+        "study:pools-meaning-1"
+      ],
+      "tags": [
+        "LESSON:study-pools",
+        "TITLE:A pond for six weeks",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:environment",
+        "MODE:reading",
+        "ORDER:1"
+      ],
+      "prompt": "What did the parks team do before committing money to the neighbours’ plan?",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:pools-reading-q1-a",
+            "text": "They asked residents to photograph the dip."
+          },
+          {
+            "id": "study:pools-reading-q1-b",
+            "text": "They looked for clues in material they already had."
+          },
+          {
+            "id": "study:pools-reading-q1-c",
+            "text": "They calculated the cost of filling a pond."
+          },
+          {
+            "id": "study:pools-reading-q1-d",
+            "text": "They paid a contractor to inspect the site."
+          }
+        ],
+        "correctIds": [
+          "study:pools-reading-q1-b"
+        ]
+      },
+      "optionExplanations": {
+        "study:pools-reading-q1-a": "The photographs were already in the office.",
+        "study:pools-reading-q1-b": "The box of old pictures was available at no extra cost.",
+        "study:pools-reading-q1-c": "The text mentions the cost of digging, not a calculation of water costs.",
+        "study:pools-reading-q1-d": "They held off on hiring a digger."
+      },
+      "instructions": "Choose the answer best supported by the passage."
+    },
+    {
+      "id": "study:pools-reading-q2",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "short-answer",
+      "origin": "original",
+      "title": "A limit on the evidence",
+      "passageId": "study:pools-reading",
+      "passageRevision": 1,
+      "explanation": "The pictures were taken from the station. Distant shapes could not reliably be identified even on bright days.",
+      "evidenceParagraphIds": [
+        "study:pools-reading-p2"
+      ],
+      "senseIds": [
+        "study:pools-meaning-2"
+      ],
+      "tags": [
+        "LESSON:study-pools",
+        "TITLE:A pond for six weeks",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:environment",
+        "MODE:reading",
+        "ORDER:2"
+      ],
+      "prompt": "Besides good light, what did the birds need to be close to for the team to identify them as birds?",
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "study:pools-reading-q2-answer",
+            "prompt": "Your answer",
+            "accepted": [
+              "the window",
+              "window"
+            ],
+            "maxWords": 2,
+            "caseSensitive": false
+          }
+        ]
+      },
+      "instructions": "Use no more than TWO WORDS from the passage."
+    },
+    {
+      "id": "study:pools-reading-q3",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "true-false-not-given",
+      "origin": "original",
+      "title": "Comparing feeding sites",
+      "passageId": "study:pools-reading",
+      "passageRevision": 1,
+      "explanation": "The text distinguishes the total number of birds from the number of kinds they had in common.",
+      "evidenceParagraphIds": [
+        "study:pools-reading-p3"
+      ],
+      "senseIds": [
+        "study:pools-meaning-3"
+      ],
+      "tags": [
+        "LESSON:study-pools",
+        "TITLE:A pond for six weeks",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:environment",
+        "MODE:reading",
+        "ORDER:3"
+      ],
+      "prompt": "The permanent pond attracted fewer birds in total than the dip did.",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:pools-reading-q3-a",
+            "text": "True"
+          },
+          {
+            "id": "study:pools-reading-q3-b",
+            "text": "False"
+          },
+          {
+            "id": "study:pools-reading-q3-c",
+            "text": "Not Given"
+          }
+        ],
+        "correctIds": [
+          "study:pools-reading-q3-b"
+        ]
+      },
+      "optionExplanations": {
+        "study:pools-reading-q3-a": "Only two kinds were seen feeding at both sites. That is a count of shared kinds.",
+        "study:pools-reading-q3-b": "The permanent pond attracted more individual birds overall.",
+        "study:pools-reading-q3-c": "The author compares the totals directly, even without giving precise counts."
+      },
+      "instructions": "Does this statement agree with the information in the text?"
+    },
+    {
+      "id": "study:pools-reading-q4",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "comprehension",
+      "origin": "original",
+      "title": "A decision to wait",
+      "passageId": "study:pools-reading",
+      "passageRevision": 1,
+      "explanation": "Keeping a different habitat might help a wider variety of birds. More counts can test whether the first result holds.",
+      "evidenceParagraphIds": [
+        "study:pools-reading-p3",
+        "study:pools-reading-p4"
+      ],
+      "senseIds": [
+        "study:pools-meaning-4"
+      ],
+      "tags": [
+        "LESSON:study-pools",
+        "TITLE:A pond for six weeks",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:environment",
+        "MODE:reading",
+        "ORDER:4"
+      ],
+      "prompt": "Why does the writer support delaying the work?",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:pools-reading-q4-a",
+            "text": "The photographs establish a clear nine-year trend in species numbers."
+          },
+          {
+            "id": "study:pools-reading-q4-b",
+            "text": "A temporary pool always attracts more birds than a permanent one."
+          },
+          {
+            "id": "study:pools-reading-q4-c",
+            "text": "The sites may serve different birds, and that possibility deserves further study."
+          },
+          {
+            "id": "study:pools-reading-q4-d",
+            "text": "The town has promised to dig once it has saved enough money."
+          }
+        ],
+        "correctIds": [
+          "study:pools-reading-q4-c"
+        ]
+      },
+      "optionExplanations": {
+        "study:pools-reading-q4-a": "Most species could not be identified reliably from the pictures.",
+        "study:pools-reading-q4-b": "The nearby permanent pond drew more birds overall.",
+        "study:pools-reading-q4-c": "The limited overlap is promising, but the count covers just one spring.",
+        "study:pools-reading-q4-d": "The town has agreed to wait. It has made no promise to dig."
+      },
+      "instructions": "Choose the answer best supported by the passage."
+    },
+    {
+      "id": "study:pools-cloze-q1",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "multiple-choice-cloze",
+      "origin": "original",
+      "title": "A second life for old equipment",
+      "passageId": "study:pools-cloze",
+      "passageRevision": 1,
+      "explanation": "The barrels were already there and the club found a practical purpose for them.",
+      "evidenceParagraphIds": [
+        "study:pools-cloze-p1"
+      ],
+      "senseIds": [
+        "study:pools-meaning-1"
+      ],
+      "tags": [
+        "LESSON:study-pools",
+        "TITLE:A pond for six weeks",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:environment",
+        "MODE:cloze",
+        "ORDER:1"
+      ],
+      "prompt": "Rather than buy a new tank, the gardening club decided to ___ two old barrels from the shed.",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:pools-cloze-q1-a",
+            "text": "take charge of"
+          },
+          {
+            "id": "study:pools-cloze-q1-b",
+            "text": "get rid of"
+          },
+          {
+            "id": "study:pools-cloze-q1-c",
+            "text": "make use of"
+          },
+          {
+            "id": "study:pools-cloze-q1-d",
+            "text": "lose sight of"
+          }
+        ],
+        "correctIds": [
+          "study:pools-cloze-q1-c"
+        ]
+      },
+      "optionExplanations": {
+        "study:pools-cloze-q1-a": "This would mean accepting responsibility for the barrels, without saying how they would replace a tank.",
+        "study:pools-cloze-q1-b": "Discarding the barrels would leave nothing to hold the rain.",
+        "study:pools-cloze-q1-c": "The club plans to collect rain in the barrels it already has.",
+        "study:pools-cloze-q1-d": "Losing sight of the barrels would mean being unable to see them."
+      },
+      "instructions": "Choose the phrase that best fits gap 1."
+    },
+    {
+      "id": "study:pools-cloze-q2",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "open-cloze",
+      "origin": "original",
+      "title": "A working system",
+      "passageId": "study:pools-cloze",
+      "passageRevision": 1,
+      "explanation": "The next sentence describes what had to be true for the system to work. Use the plural noun in “under certain conditions”.",
+      "evidenceParagraphIds": [
+        "study:pools-cloze-p2"
+      ],
+      "senseIds": [
+        "study:pools-meaning-2"
+      ],
+      "tags": [
+        "LESSON:study-pools",
+        "TITLE:A pond for six weeks",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:environment",
+        "MODE:cloze",
+        "ORDER:2"
+      ],
+      "prompt": "The club soon found that the system worked only under certain {{study:pools-cloze-q2-answer}}.",
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "study:pools-cloze-q2-answer",
+            "prompt": "Gap 2",
+            "accepted": [
+              "conditions"
+            ],
+            "maxWords": 1,
+            "caseSensitive": false
+          }
+        ]
+      },
+      "instructions": "Write ONE WORD. Use a plural noun starting with “cond”."
+    },
+    {
+      "id": "study:pools-cloze-q3",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "multiple-choice-cloze",
+      "origin": "original",
+      "title": "Why the platform was built",
+      "passageId": "study:pools-cloze",
+      "passageRevision": 1,
+      "explanation": "The complaints led the caretaker to act. “In response to” introduces the event that prompted the action.",
+      "evidenceParagraphIds": [
+        "study:pools-cloze-p2"
+      ],
+      "senseIds": [
+        "study:pools-meaning-3"
+      ],
+      "tags": [
+        "LESSON:study-pools",
+        "TITLE:A pond for six weeks",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:environment",
+        "MODE:cloze",
+        "ORDER:3"
+      ],
+      "prompt": "The caretaker built a second platform ___ complaints about the weak flow of water.",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:pools-cloze-q3-a",
+            "text": "in response to"
+          },
+          {
+            "id": "study:pools-cloze-q3-b",
+            "text": "in exchange for"
+          },
+          {
+            "id": "study:pools-cloze-q3-c",
+            "text": "in place of"
+          },
+          {
+            "id": "study:pools-cloze-q3-d",
+            "text": "in comparison with"
+          }
+        ],
+        "correctIds": [
+          "study:pools-cloze-q3-a"
+        ]
+      },
+      "optionExplanations": {
+        "study:pools-cloze-q3-a": "The new platform was a practical answer to the complaints.",
+        "study:pools-cloze-q3-b": "This would make the complaints something received in a trade.",
+        "study:pools-cloze-q3-c": "A platform cannot stand in for complaints in this account.",
+        "study:pools-cloze-q3-d": "No comparison is being made between the platform and the complaints."
+      },
+      "instructions": "Choose the phrase that best fits gap 3."
+    },
+    {
+      "id": "study:pools-cloze-q4",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "open-cloze",
+      "origin": "original",
+      "title": "A future saving",
+      "passageId": "study:pools-cloze",
+      "passageRevision": 1,
+      "explanation": "The initial cost is set against a later saving. The fixed expression is “in the long run”.",
+      "evidenceParagraphIds": [
+        "study:pools-cloze-p2"
+      ],
+      "senseIds": [
+        "study:pools-meaning-4"
+      ],
+      "tags": [
+        "LESSON:study-pools",
+        "TITLE:A pond for six weeks",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:environment",
+        "MODE:cloze",
+        "ORDER:4"
+      ],
+      "prompt": "The extra timber was costly, but the club expected to save money in the long {{study:pools-cloze-q4-answer}}.",
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "study:pools-cloze-q4-answer",
+            "prompt": "Gap 4",
+            "accepted": [
+              "run"
+            ],
+            "maxWords": 1,
+            "caseSensitive": false
+          }
+        ]
+      },
+      "instructions": "Write ONE WORD. Use a three-letter noun beginning with r."
+    },
+    {
+      "id": "study:streets-reading-q1",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "comprehension",
+      "origin": "original",
+      "title": "A shared space",
+      "passageId": "study:streets-reading",
+      "passageRevision": 1,
+      "explanation": "Deliveries and buses need access to the same small space at much the same time.",
+      "evidenceParagraphIds": [
+        "study:streets-reading-p1"
+      ],
+      "senseIds": [
+        "study:streets-meaning-1"
+      ],
+      "tags": [
+        "LESSON:study-streets",
+        "TITLE:Before the first bus",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:transport",
+        "MODE:reading",
+        "ORDER:1"
+      ],
+      "prompt": "What makes it difficult to serve both groups at the market?",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:streets-reading-q1-a",
+            "text": "The bus route changes each morning."
+          },
+          {
+            "id": "study:streets-reading-q1-b",
+            "text": "The market sells too few goods to attract suppliers."
+          },
+          {
+            "id": "study:streets-reading-q1-c",
+            "text": "The council cannot find a larger bus."
+          },
+          {
+            "id": "study:streets-reading-q1-d",
+            "text": "Two sets of users need the same space early in the day."
+          }
+        ],
+        "correctIds": [
+          "study:streets-reading-q1-d"
+        ]
+      },
+      "optionExplanations": {
+        "study:streets-reading-q1-a": "The bus has a regular arrival time.",
+        "study:streets-reading-q1-b": "Several stalls need supplies early in the day.",
+        "study:streets-reading-q1-c": "The limit concerns how many vehicles can stop, not bus capacity.",
+        "study:streets-reading-q1-d": "Both demands overlap around seven, and only one vehicle can stop there."
+      },
+      "instructions": "Choose the answer best supported by the passage."
+    },
+    {
+      "id": "study:streets-reading-q2",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "true-false-not-given",
+      "origin": "original",
+      "title": "A change in travel habits",
+      "passageId": "study:streets-reading",
+      "passageRevision": 1,
+      "explanation": "The text identifies some passengers as regular users. It gives no information about their ages.",
+      "evidenceParagraphIds": [
+        "study:streets-reading-p2"
+      ],
+      "senseIds": [
+        "study:streets-meaning-2"
+      ],
+      "tags": [
+        "LESSON:study-streets",
+        "TITLE:Before the first bus",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:transport",
+        "MODE:reading",
+        "ORDER:2"
+      ],
+      "prompt": "The passengers who started taking taxis were mainly older people.",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:streets-reading-q2-a",
+            "text": "True"
+          },
+          {
+            "id": "study:streets-reading-q2-b",
+            "text": "False"
+          },
+          {
+            "id": "study:streets-reading-q2-c",
+            "text": "Not Given"
+          }
+        ],
+        "correctIds": [
+          "study:streets-reading-q2-c"
+        ]
+      },
+      "optionExplanations": {
+        "study:streets-reading-q2-a": "A long walk might be difficult for some older people, but the passage gives no ages.",
+        "study:streets-reading-q2-b": "There is no evidence that most were younger either.",
+        "study:streets-reading-q2-c": "How often someone uses the bus tells us nothing about their age."
+      },
+      "instructions": "Does this statement agree with the information in the text?"
+    },
+    {
+      "id": "study:streets-reading-q3",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "short-answer",
+      "origin": "original",
+      "title": "The traders’ request",
+      "passageId": "study:streets-reading",
+      "passageRevision": 1,
+      "explanation": "Drivers wanted extra time. The traders wanted goods to arrive sooner, while the road was still free.",
+      "evidenceParagraphIds": [
+        "study:streets-reading-p3"
+      ],
+      "senseIds": [
+        "study:streets-meaning-3"
+      ],
+      "tags": [
+        "LESSON:study-streets",
+        "TITLE:Before the first bus",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:transport",
+        "MODE:reading",
+        "ORDER:3"
+      ],
+      "prompt": "What did the stallholders want instead of a longer delivery period?",
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "study:streets-reading-q3-answer",
+            "prompt": "Your answer",
+            "accepted": [
+              "earlier deliveries"
+            ],
+            "maxWords": 2,
+            "caseSensitive": false
+          }
+        ]
+      },
+      "instructions": "Use TWO WORDS from the passage."
+    },
+    {
+      "id": "study:streets-reading-q4",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "comprehension",
+      "origin": "original",
+      "title": "A more useful measure",
+      "passageId": "study:streets-reading",
+      "passageRevision": 1,
+      "explanation": "A van can arrive on time even if its goods take too long to reach the seller. The new measure captures that delay.",
+      "evidenceParagraphIds": [
+        "study:streets-reading-p4"
+      ],
+      "senseIds": [
+        "study:streets-meaning-4"
+      ],
+      "tags": [
+        "LESSON:study-streets",
+        "TITLE:Before the first bus",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:transport",
+        "MODE:reading",
+        "ORDER:4"
+      ],
+      "prompt": "What weakness in the old records will the new measure address?",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:streets-reading-q4-a",
+            "text": "They could hide a delay between arrival and collection."
+          },
+          {
+            "id": "study:streets-reading-q4-b",
+            "text": "They did not show how many people had switched to taxis."
+          },
+          {
+            "id": "study:streets-reading-q4-c",
+            "text": "They failed to identify the names of van drivers."
+          },
+          {
+            "id": "study:streets-reading-q4-d",
+            "text": "They treated deliveries before seven as late."
+          }
+        ],
+        "correctIds": [
+          "study:streets-reading-q4-a"
+        ]
+      },
+      "optionExplanations": {
+        "study:streets-reading-q4-a": "The new time is recorded when the stall gets its goods.",
+        "study:streets-reading-q4-b": "The manager will track goods, not the travel choices of passengers.",
+        "study:streets-reading-q4-c": "No new register of drivers is proposed.",
+        "study:streets-reading-q4-d": "The problem is the point at which a delivery was counted as complete."
+      },
+      "instructions": "Choose the answer best supported by the passage."
+    },
+    {
+      "id": "study:streets-cloze-q1",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "open-cloze",
+      "origin": "original",
+      "title": "Meeting two needs",
+      "passageId": "study:streets-cloze",
+      "passageRevision": 1,
+      "explanation": "“Strike a balance between” means finding an arrangement that works for both sides. The shared booking does that.",
+      "evidenceParagraphIds": [
+        "study:streets-cloze-p1"
+      ],
+      "senseIds": [
+        "study:streets-meaning-1"
+      ],
+      "tags": [
+        "LESSON:study-streets",
+        "TITLE:Before the first bus",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:transport",
+        "MODE:cloze",
+        "ORDER:1"
+      ],
+      "prompt": "The organiser hoped to strike a {{study:streets-cloze-q1-answer}} between the two groups’ needs.",
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "study:streets-cloze-q1-answer",
+            "prompt": "Gap 1",
+            "accepted": [
+              "balance"
+            ],
+            "maxWords": 1,
+            "caseSensitive": false
+          }
+        ]
+      },
+      "instructions": "Write ONE WORD. Use a noun beginning with b."
+    },
+    {
+      "id": "study:streets-cloze-q2",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "multiple-choice-cloze",
+      "origin": "original",
+      "title": "Who loses out?",
+      "passageId": "study:streets-cloze",
+      "passageRevision": 1,
+      "explanation": "The singers would gain time by taking it away from the chess group. “At the expense of” introduces the group that loses out.",
+      "evidenceParagraphIds": [
+        "study:streets-cloze-p1"
+      ],
+      "senseIds": [
+        "study:streets-meaning-2"
+      ],
+      "tags": [
+        "LESSON:study-streets",
+        "TITLE:Before the first bus",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:transport",
+        "MODE:cloze",
+        "ORDER:2"
+      ],
+      "prompt": "Giving the choir every weekday would help the singers, but only ___ the chess players.",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:streets-cloze-q2-a",
+            "text": "for the benefit of"
+          },
+          {
+            "id": "study:streets-cloze-q2-b",
+            "text": "at the expense of"
+          },
+          {
+            "id": "study:streets-cloze-q2-c",
+            "text": "with the support of"
+          },
+          {
+            "id": "study:streets-cloze-q2-d",
+            "text": "in the interests of"
+          }
+        ],
+        "correctIds": [
+          "study:streets-cloze-q2-b"
+        ]
+      },
+      "optionExplanations": {
+        "study:streets-cloze-q2-a": "The singers would benefit, while the chess players would lose their room.",
+        "study:streets-cloze-q2-b": "The arrangement helps one group and harms another.",
+        "study:streets-cloze-q2-c": "Neither group has agreed to give the choir all the time.",
+        "study:streets-cloze-q2-d": "A decision in the chess players’ interests would help them."
+      },
+      "instructions": "Choose the phrase that best fits gap 2."
+    },
+    {
+      "id": "study:streets-cloze-q3",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "multiple-choice-cloze",
+      "origin": "original",
+      "title": "A difference in equipment",
+      "passageId": "study:streets-cloze",
+      "passageRevision": 1,
+      "explanation": "The two groups differ in how easily they can change rooms. “In contrast to” signals this difference.",
+      "evidenceParagraphIds": [
+        "study:streets-cloze-p2"
+      ],
+      "senseIds": [
+        "study:streets-meaning-3"
+      ],
+      "tags": [
+        "LESSON:study-streets",
+        "TITLE:Before the first bus",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:transport",
+        "MODE:cloze",
+        "ORDER:3"
+      ],
+      "prompt": "___ the choir, which needed a piano for every rehearsal, the chess club could meet in the café on quiet days.",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:streets-cloze-q3-a",
+            "text": "In addition to"
+          },
+          {
+            "id": "study:streets-cloze-q3-b",
+            "text": "On behalf of"
+          },
+          {
+            "id": "study:streets-cloze-q3-c",
+            "text": "In contrast to"
+          },
+          {
+            "id": "study:streets-cloze-q3-d",
+            "text": "In the same way as"
+          }
+        ],
+        "correctIds": [
+          "study:streets-cloze-q3-c"
+        ]
+      },
+      "optionExplanations": {
+        "study:streets-cloze-q3-a": "This suggests both groups could move, although the piano ties the choir to the hall.",
+        "study:streets-cloze-q3-b": "The chess players would be acting as representatives of the choir.",
+        "study:streets-cloze-q3-c": "One group needs a particular instrument, while the other can switch rooms.",
+        "study:streets-cloze-q3-d": "The description stresses a difference in flexibility."
+      },
+      "instructions": "Choose the phrase that best fits gap 3."
+    },
+    {
+      "id": "study:streets-cloze-q4",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "open-cloze",
+      "origin": "original",
+      "title": "Tournament bookings",
+      "passageId": "study:streets-cloze",
+      "passageRevision": 1,
+      "explanation": "The chess club gets the first claim on the room for tournaments. The expression is “give priority to”.",
+      "evidenceParagraphIds": [
+        "study:streets-cloze-p2"
+      ],
+      "senseIds": [
+        "study:streets-meaning-4"
+      ],
+      "tags": [
+        "LESSON:study-streets",
+        "TITLE:Before the first bus",
+        "LEVEL:B2",
+        "TOPIC:academic",
+        "TOPIC:transport",
+        "MODE:cloze",
+        "ORDER:4"
+      ],
+      "prompt": "The organiser agreed to give {{study:streets-cloze-q4-answer}} to the chess club on those dates and book the choir into the hall on the remaining days.",
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "study:streets-cloze-q4-answer",
+            "prompt": "Gap 4",
+            "accepted": [
+              "priority"
+            ],
+            "maxWords": 1,
+            "caseSensitive": false
+          }
+        ]
+      },
+      "instructions": "Write ONE WORD. Use the eight-letter noun starting with “pri”."
+    },
+    {
+      "id": "study:speech-reading-q1",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "comprehension",
+      "origin": "original",
+      "title": "The opening exchange",
+      "passageId": "study:speech-reading",
+      "passageRevision": 1,
+      "explanation": "The dropped reply contains very few words, but without it a reader cannot tell whether the Sunday service will run.",
+      "evidenceParagraphIds": [
+        "study:speech-reading-p1"
+      ],
+      "senseIds": [
+        "study:speech-meaning-1"
+      ],
+      "tags": [
+        "LESSON:study-speech",
+        "TITLE:The missing replies",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "TOPIC:technology",
+        "MODE:reading",
+        "ORDER:1"
+      ],
+      "prompt": "What does the opening exchange illustrate?",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:speech-reading-q1-a",
+            "text": "The chair gave an ambiguous answer about the rail line."
+          },
+          {
+            "id": "study:speech-reading-q1-b",
+            "text": "A missing question can make a reply impossible to interpret."
+          },
+          {
+            "id": "study:speech-reading-q1-c",
+            "text": "A small omission can remove the information a reader needs most."
+          },
+          {
+            "id": "study:speech-reading-q1-d",
+            "text": "The system had difficulty recognising the word “Sunday”."
+          }
+        ],
+        "correctIds": [
+          "study:speech-reading-q1-c"
+        ]
+      },
+      "optionExplanations": {
+        "study:speech-reading-q1-a": "The spoken answer was clear. It disappeared from the captions.",
+        "study:speech-reading-q1-b": "The question survived. The reply was missing.",
+        "study:speech-reading-q1-c": "The mistake erased the substance of the decision in a short exchange.",
+        "study:speech-reading-q1-d": "The captioned question already contained the reference to Sundays."
+      },
+      "instructions": "Choose the answer best supported by the passage."
+    },
+    {
+      "id": "study:speech-reading-q2",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "true-false-not-given",
+      "origin": "original",
+      "title": "The selection test",
+      "passageId": "study:speech-reading",
+      "passageRevision": 1,
+      "explanation": "The percentage comes from the prepared speeches. The review of the hearing does not give an overall word score.",
+      "evidenceParagraphIds": [
+        "study:speech-reading-p2",
+        "study:speech-reading-p3"
+      ],
+      "senseIds": [
+        "study:speech-meaning-2"
+      ],
+      "tags": [
+        "LESSON:study-speech",
+        "TITLE:The missing replies",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "TOPIC:technology",
+        "MODE:reading",
+        "ORDER:2"
+      ],
+      "prompt": "The winning system correctly captured 98 per cent of the words spoken at the hearing.",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:speech-reading-q2-a",
+            "text": "True"
+          },
+          {
+            "id": "study:speech-reading-q2-b",
+            "text": "False"
+          },
+          {
+            "id": "study:speech-reading-q2-c",
+            "text": "Not Given"
+          }
+        ],
+        "correctIds": [
+          "study:speech-reading-q2-c"
+        ]
+      },
+      "optionExplanations": {
+        "study:speech-reading-q2-a": "The number belongs to a different recording and a different test.",
+        "study:speech-reading-q2-b": "The missing replies show errors but do not establish that the overall rate differed from 98 per cent.",
+        "study:speech-reading-q2-c": "The hearing sample is described without a word-accuracy percentage."
+      },
+      "instructions": "Does this statement agree with the information in the text?"
+    },
+    {
+      "id": "study:speech-reading-q3",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "comprehension",
+      "origin": "original",
+      "title": "Different kinds of error",
+      "passageId": "study:speech-reading",
+      "passageRevision": 1,
+      "explanation": "Losing the same number of words can have very different consequences. A repeated greeting carries little new information.",
+      "evidenceParagraphIds": [
+        "study:speech-reading-p3"
+      ],
+      "senseIds": [
+        "study:speech-meaning-3"
+      ],
+      "tags": [
+        "LESSON:study-speech",
+        "TITLE:The missing replies",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "TOPIC:technology",
+        "MODE:reading",
+        "ORDER:3"
+      ],
+      "prompt": "Why does the writer mention a repeated greeting?",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:speech-reading-q3-a",
+            "text": "To suggest that polite exchanges should be removed from captions."
+          },
+          {
+            "id": "study:speech-reading-q3-b",
+            "text": "To show why a count of missing words can misrepresent the harm done."
+          },
+          {
+            "id": "study:speech-reading-q3-c",
+            "text": "To identify the most common reason for overlapping speech."
+          },
+          {
+            "id": "study:speech-reading-q3-d",
+            "text": "To establish that longer speeches are more difficult to caption."
+          }
+        ],
+        "correctIds": [
+          "study:speech-reading-q3-b"
+        ]
+      },
+      "optionExplanations": {
+        "study:speech-reading-q3-a": "The comparison concerns the effect of an error, not a rule about editing.",
+        "study:speech-reading-q3-b": "An equal word count conceals the difference between a lost greeting and a lost decision.",
+        "study:speech-reading-q3-c": "The greeting is an example of a low-impact omission. Its frequency is not discussed.",
+        "study:speech-reading-q3-d": "The writer compares the importance of the missing material, not the length of speeches."
+      },
+      "instructions": "Choose the answer best supported by the passage."
+    },
+    {
+      "id": "study:speech-reading-q4",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "yes-no-not-given",
+      "origin": "original",
+      "title": "The writer’s judgement",
+      "passageId": "study:speech-reading",
+      "passageRevision": 1,
+      "explanation": "“A sensible trade” expresses approval of judging captions partly by what residents can learn from them.",
+      "evidenceParagraphIds": [
+        "study:speech-reading-p4"
+      ],
+      "senseIds": [
+        "study:speech-meaning-4"
+      ],
+      "tags": [
+        "LESSON:study-speech",
+        "TITLE:The missing replies",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "TOPIC:technology",
+        "MODE:reading",
+        "ORDER:4"
+      ],
+      "prompt": "The writer would accept a lower word score if the captions conveyed the decisions more reliably.",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:speech-reading-q4-a",
+            "text": "Yes"
+          },
+          {
+            "id": "study:speech-reading-q4-b",
+            "text": "No"
+          },
+          {
+            "id": "study:speech-reading-q4-c",
+            "text": "Not Given"
+          }
+        ],
+        "correctIds": [
+          "study:speech-reading-q4-a"
+        ]
+      },
+      "optionExplanations": {
+        "study:speech-reading-q4-a": "The writer endorses the possibility that a less complete but more useful transcript could win.",
+        "study:speech-reading-q4-b": "Keeping a word count does not mean the writer considers it the only measure.",
+        "study:speech-reading-q4-c": "The final sentence gives an explicit judgement on the trade."
+      },
+      "instructions": "Does this statement agree with the writer’s view?"
+    },
+    {
+      "id": "study:speech-cloze-q1",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "multiple-choice-cloze",
+      "origin": "original",
+      "title": "A remarkable result",
+      "passageId": "study:speech-cloze",
+      "passageRevision": 1,
+      "explanation": "“Yet” sets up a problem despite the high retrieval rate. Invented dates give staff a reason to doubt the tool.",
+      "evidenceParagraphIds": [
+        "study:speech-cloze-p1"
+      ],
+      "senseIds": [
+        "study:speech-meaning-1"
+      ],
+      "tags": [
+        "LESSON:study-speech",
+        "TITLE:The missing replies",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "TOPIC:technology",
+        "MODE:cloze",
+        "ORDER:1"
+      ],
+      "prompt": "One search tool found every letter in a trial set, yet its results began to ___ when staff noticed that several dates had been invented.",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:speech-cloze-q1-a",
+            "text": "settle the matter"
+          },
+          {
+            "id": "study:speech-cloze-q1-b",
+            "text": "build confidence"
+          },
+          {
+            "id": "study:speech-cloze-q1-c",
+            "text": "meet expectations"
+          },
+          {
+            "id": "study:speech-cloze-q1-d",
+            "text": "raise concerns"
+          }
+        ],
+        "correctIds": [
+          "study:speech-cloze-q1-d"
+        ]
+      },
+      "optionExplanations": {
+        "study:speech-cloze-q1-a": "Invented dates leave a new issue unresolved.",
+        "study:speech-cloze-q1-b": "This is a positive reaction to an unreliable result.",
+        "study:speech-cloze-q1-c": "Invented dates call the apparent success into question.",
+        "study:speech-cloze-q1-d": "The false dates make staff worry about reliability."
+      },
+      "instructions": "Choose the phrase that best fits gap 1."
+    },
+    {
+      "id": "study:speech-cloze-q2",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "open-cloze",
+      "origin": "original",
+      "title": "A narrow measure",
+      "passageId": "study:speech-cloze",
+      "passageRevision": 1,
+      "explanation": "“On the basis of” introduces the evidence used for the rating. Here the only measure was the number of documents found.",
+      "evidenceParagraphIds": [
+        "study:speech-cloze-p1"
+      ],
+      "senseIds": [
+        "study:speech-meaning-2"
+      ],
+      "tags": [
+        "LESSON:study-speech",
+        "TITLE:The missing replies",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "TOPIC:technology",
+        "MODE:cloze",
+        "ORDER:2"
+      ],
+      "prompt": "The supplier had rated the tool on the {{study:speech-cloze-q2-answer}} of the number of documents it found.",
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "study:speech-cloze-q2-answer",
+            "prompt": "Gap 2",
+            "accepted": [
+              "basis"
+            ],
+            "maxWords": 1,
+            "caseSensitive": false
+          }
+        ]
+      },
+      "instructions": "Write ONE WORD. Use the five-letter noun beginning with b."
+    },
+    {
+      "id": "study:speech-cloze-q3",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "open-cloze",
+      "origin": "original",
+      "title": "A possible consequence",
+      "passageId": "study:speech-cloze",
+      "passageRevision": 1,
+      "explanation": "“Give rise to” means cause. The false date could lead a reader to put events in the wrong order.",
+      "evidenceParagraphIds": [
+        "study:speech-cloze-p2"
+      ],
+      "senseIds": [
+        "study:speech-meaning-3"
+      ],
+      "tags": [
+        "LESSON:study-speech",
+        "TITLE:The missing replies",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "TOPIC:technology",
+        "MODE:cloze",
+        "ORDER:3"
+      ],
+      "prompt": "A false date could give {{study:speech-cloze-q3-answer}} to a serious error in a family history.",
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "study:speech-cloze-q3-answer",
+            "prompt": "Gap 3",
+            "accepted": [
+              "rise"
+            ],
+            "maxWords": 1,
+            "caseSensitive": false
+          }
+        ]
+      },
+      "instructions": "Write ONE WORD. Use a noun beginning with r."
+    },
+    {
+      "id": "study:speech-cloze-q4",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "multiple-choice-cloze",
+      "origin": "original",
+      "title": "A revised plan",
+      "passageId": "study:speech-cloze",
+      "passageRevision": 1,
+      "explanation": "The museum changed its plan after considering the errors. “In light of” links the revised plan to that information.",
+      "evidenceParagraphIds": [
+        "study:speech-cloze-p2"
+      ],
+      "senseIds": [
+        "study:speech-meaning-4"
+      ],
+      "tags": [
+        "LESSON:study-speech",
+        "TITLE:The missing replies",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "TOPIC:technology",
+        "MODE:cloze",
+        "ORDER:4"
+      ],
+      "prompt": "___ the new evidence, the museum decided to check the accuracy of each date before buying either tool.",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:speech-cloze-q4-a",
+            "text": "In place of"
+          },
+          {
+            "id": "study:speech-cloze-q4-b",
+            "text": "In light of"
+          },
+          {
+            "id": "study:speech-cloze-q4-c",
+            "text": "In defiance of"
+          },
+          {
+            "id": "study:speech-cloze-q4-d",
+            "text": "In the absence of"
+          }
+        ],
+        "correctIds": [
+          "study:speech-cloze-q4-b"
+        ]
+      },
+      "optionExplanations": {
+        "study:speech-cloze-q4-a": "The checks follow from the evidence. They do not replace it.",
+        "study:speech-cloze-q4-b": "The discovery is the reason for reviewing the dates.",
+        "study:speech-cloze-q4-c": "The museum is taking the evidence seriously, not deliberately resisting it.",
+        "study:speech-cloze-q4-d": "The errors supply relevant evidence, so it is available."
+      },
+      "instructions": "Choose the phrase that best fits gap 4."
+    },
+    {
+      "id": "study:method-reading-q1",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "comprehension",
+      "origin": "original",
+      "title": "What the numbers mean",
+      "passageId": "study:method-reading",
+      "passageRevision": 1,
+      "explanation": "The recorded interval increased by twelve minutes. The figures alone say nothing about individual behaviour or its cause.",
+      "evidenceParagraphIds": [
+        "study:method-reading-p1"
+      ],
+      "senseIds": [
+        "study:method-meaning-1"
+      ],
+      "tags": [
+        "LESSON:study-method",
+        "TITLE:The slow gallery",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "MODE:reading",
+        "ORDER:1"
+      ],
+      "prompt": "Which claim follows directly from the change in average visit length?",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:method-reading-q1-a",
+            "text": "The recorded mean time inside rose by twelve minutes."
+          },
+          {
+            "id": "study:method-reading-q1-b",
+            "text": "Every visitor spent twelve more minutes beside the paintings."
+          },
+          {
+            "id": "study:method-reading-q1-c",
+            "text": "The longer labels caused a rise in reading time."
+          },
+          {
+            "id": "study:method-reading-q1-d",
+            "text": "The bench ceased to be the longest stop."
+          }
+        ],
+        "correctIds": [
+          "study:method-reading-q1-a"
+        ]
+      },
+      "optionExplanations": {
+        "study:method-reading-q1-a": "The difference between the two averages is twelve minutes.",
+        "study:method-reading-q1-b": "An average increase tells us neither where the time went nor what each person did.",
+        "study:method-reading-q1-c": "Neither the cause nor time spent reading was measured.",
+        "study:method-reading-q1-d": "A longer total visit does not identify the longest individual stop."
+      },
+      "instructions": "Choose the answer best supported by the passage."
+    },
+    {
+      "id": "study:method-reading-q2",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "short-answer",
+      "origin": "original",
+      "title": "A competing explanation",
+      "passageId": "study:method-reading",
+      "passageRevision": 1,
+      "explanation": "The café opened when the labels changed, and the exit scan took place after customers left it.",
+      "evidenceParagraphIds": [
+        "study:method-reading-p2"
+      ],
+      "senseIds": [
+        "study:method-meaning-2"
+      ],
+      "tags": [
+        "LESSON:study-method",
+        "TITLE:The slow gallery",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "MODE:reading",
+        "ORDER:2"
+      ],
+      "prompt": "What new facility could have kept visitors inside the scanned area for longer?",
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "study:method-reading-q2-answer",
+            "prompt": "Your answer",
+            "accepted": [
+              "a café",
+              "café",
+              "the café",
+              "a cafe",
+              "cafe",
+              "the cafe"
+            ],
+            "maxWords": 2,
+            "caseSensitive": false
+          }
+        ]
+      },
+      "instructions": "Use no more than TWO WORDS from the passage."
+    },
+    {
+      "id": "study:method-reading-q3",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "comprehension",
+      "origin": "original",
+      "title": "A perfectly honest visitor",
+      "passageId": "study:method-reading",
+      "passageRevision": 1,
+      "explanation": "The writer separates two problems. A visitor may give a flattering answer or may simply lack an earlier visit for comparison.",
+      "evidenceParagraphIds": [
+        "study:method-reading-p3"
+      ],
+      "senseIds": [
+        "study:method-meaning-3"
+      ],
+      "tags": [
+        "LESSON:study-method",
+        "TITLE:The slow gallery",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "MODE:reading",
+        "ORDER:3"
+      ],
+      "prompt": "Why mention a candid first-time visitor after discussing politeness?",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:method-reading-q3-a",
+            "text": "To suggest that new visitors are less polite than returning visitors."
+          },
+          {
+            "id": "study:method-reading-q3-b",
+            "text": "To explain why staff cannot read the answers."
+          },
+          {
+            "id": "study:method-reading-q3-c",
+            "text": "To establish that a larger survey would remove the bias."
+          },
+          {
+            "id": "study:method-reading-q3-d",
+            "text": "To show that an honest answer may still lack a basis for comparison."
+          }
+        ],
+        "correctIds": [
+          "study:method-reading-q3-d"
+        ]
+      },
+      "optionExplanations": {
+        "study:method-reading-q3-a": "The visitor is described as honest only to set aside one possible source of bias.",
+        "study:method-reading-q3-b": "The difficulty lies in making a comparison, not interpreting handwriting.",
+        "study:method-reading-q3-c": "Adding visitors cannot give a first-time visitor an earlier experience.",
+        "study:method-reading-q3-d": "A new visitor cannot compare the present labels with those on an earlier visit."
+      },
+      "instructions": "Choose the answer best supported by the passage."
+    },
+    {
+      "id": "study:method-reading-q4",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "yes-no-not-given",
+      "origin": "original",
+      "title": "Limits of the next trial",
+      "passageId": "study:method-reading",
+      "passageRevision": 1,
+      "explanation": "The final sentence rejects the idea that measuring time alone can demonstrate sustained interest.",
+      "evidenceParagraphIds": [
+        "study:method-reading-p4"
+      ],
+      "senseIds": [
+        "study:method-meaning-4"
+      ],
+      "tags": [
+        "LESSON:study-method",
+        "TITLE:The slow gallery",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "MODE:reading",
+        "ORDER:4"
+      ],
+      "prompt": "The writer believes that time measured beside paintings will be sufficient to establish lasting interest.",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:method-reading-q4-a",
+            "text": "Yes"
+          },
+          {
+            "id": "study:method-reading-q4-b",
+            "text": "No"
+          },
+          {
+            "id": "study:method-reading-q4-c",
+            "text": "Not Given"
+          }
+        ],
+        "correctIds": [
+          "study:method-reading-q4-b"
+        ]
+      },
+      "optionExplanations": {
+        "study:method-reading-q4-a": "The writer expects the new measure to narrow the possible explanations, not settle the broader question.",
+        "study:method-reading-q4-b": "The reference to needing more than a stopwatch expressly limits what the trial can establish.",
+        "study:method-reading-q4-c": "The final sentence directly addresses this claim."
+      },
+      "instructions": "Does this statement agree with the writer’s view?"
+    },
+    {
+      "id": "study:method-cloze-q1",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "multiple-choice-cloze",
+      "origin": "original",
+      "title": "Two different outcomes",
+      "passageId": "study:method-cloze",
+      "passageRevision": 1,
+      "explanation": "The two events are easy to confuse. “Draw a distinction between” identifies why one measure cannot stand for the other.",
+      "evidenceParagraphIds": [
+        "study:method-cloze-p1"
+      ],
+      "senseIds": [
+        "study:method-meaning-1"
+      ],
+      "tags": [
+        "LESSON:study-method",
+        "TITLE:The slow gallery",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "MODE:cloze",
+        "ORDER:1"
+      ],
+      "prompt": "To avoid counting every bus passenger as a student attending class, the researchers had to ___ between reaching the campus and reaching the classroom.",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:method-cloze-q1-a",
+            "text": "reach an agreement"
+          },
+          {
+            "id": "study:method-cloze-q1-b",
+            "text": "draw a distinction"
+          },
+          {
+            "id": "study:method-cloze-q1-c",
+            "text": "strike a balance"
+          },
+          {
+            "id": "study:method-cloze-q1-d",
+            "text": "establish a link"
+          }
+        ],
+        "correctIds": [
+          "study:method-cloze-q1-b"
+        ]
+      },
+      "optionExplanations": {
+        "study:method-cloze-q1-a": "An agreement would require parties with positions to negotiate. These are two events.",
+        "study:method-cloze-q1-b": "A passenger can get off the bus without attending a class. The researchers need to separate the two events.",
+        "study:method-cloze-q1-c": "That would mean meeting competing needs. The issue here is which outcome the data measure.",
+        "study:method-cloze-q1-d": "The available records cannot establish a link to classroom attendance, and the point is to separate the outcomes."
+      },
+      "instructions": "Choose the phrase that best fits gap 1."
+    },
+    {
+      "id": "study:method-cloze-q2",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "open-cloze",
+      "origin": "original",
+      "title": "A missing record",
+      "passageId": "study:method-cloze",
+      "passageRevision": 1,
+      "explanation": "“In the absence of” means without. Counting passengers was the only option because the classroom records were missing.",
+      "evidenceParagraphIds": [
+        "study:method-cloze-p1"
+      ],
+      "senseIds": [
+        "study:method-meaning-2"
+      ],
+      "tags": [
+        "LESSON:study-method",
+        "TITLE:The slow gallery",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "MODE:cloze",
+        "ORDER:2"
+      ],
+      "prompt": "In the {{study:method-cloze-q2-answer}} of classroom attendance records, all they could count were passengers getting off at the campus stop.",
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "study:method-cloze-q2-answer",
+            "prompt": "Gap 2",
+            "accepted": [
+              "absence"
+            ],
+            "maxWords": 1,
+            "caseSensitive": false
+          }
+        ]
+      },
+      "instructions": "Write ONE WORD. Use the noun formed from absent."
+    },
+    {
+      "id": "study:method-cloze-q3",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "multiple-choice-cloze",
+      "origin": "original",
+      "title": "A potential survey problem",
+      "passageId": "study:method-cloze",
+      "passageRevision": 1,
+      "explanation": "Only one kind of passenger might reply. “Be subject to bias” means that the results could be affected by this uneven response.",
+      "evidenceParagraphIds": [
+        "study:method-cloze-p2"
+      ],
+      "senseIds": [
+        "study:method-meaning-3"
+      ],
+      "tags": [
+        "LESSON:study-method",
+        "TITLE:The slow gallery",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "MODE:cloze",
+        "ORDER:3"
+      ],
+      "prompt": "They considered an online survey, but the results might ___ bias if only regular passengers replied.",
+      "interaction": {
+        "kind": "choice",
+        "multiple": false,
+        "options": [
+          {
+            "id": "study:method-cloze-q3-a",
+            "text": "be free from"
+          },
+          {
+            "id": "study:method-cloze-q3-b",
+            "text": "make up for"
+          },
+          {
+            "id": "study:method-cloze-q3-c",
+            "text": "be subject to"
+          },
+          {
+            "id": "study:method-cloze-q3-d",
+            "text": "put an end to"
+          }
+        ],
+        "correctIds": [
+          "study:method-cloze-q3-c"
+        ]
+      },
+      "optionExplanations": {
+        "study:method-cloze-q3-a": "A narrow group of respondents increases the risk of bias.",
+        "study:method-cloze-q3-b": "A survey of regular passengers alone would do little to correct bias.",
+        "study:method-cloze-q3-c": "The results could be distorted if occasional passengers were missing.",
+        "study:method-cloze-q3-d": "Leaving out occasional passengers would not remove bias."
+      },
+      "instructions": "Choose the phrase that best fits gap 3."
+    },
+    {
+      "id": "study:method-cloze-q4",
+      "revision": 1,
+      "sourceIds": [
+        "study:original"
+      ],
+      "type": "open-cloze",
+      "origin": "original",
+      "title": "A cautious judgement",
+      "passageId": "study:method-cloze",
+      "passageRevision": 1,
+      "explanation": "“Draw a conclusion about” means decide what the evidence shows. The passenger counts give no direct evidence about attendance.",
+      "evidenceParagraphIds": [
+        "study:method-cloze-p2"
+      ],
+      "senseIds": [
+        "study:method-meaning-4"
+      ],
+      "tags": [
+        "LESSON:study-method",
+        "TITLE:The slow gallery",
+        "LEVEL:C1",
+        "TOPIC:academic",
+        "MODE:cloze",
+        "ORDER:4"
+      ],
+      "prompt": "The team decided it was too early to draw a {{study:method-cloze-q4-answer}} about the effect on attendance.",
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "study:method-cloze-q4-answer",
+            "prompt": "Gap 4",
+            "accepted": [
+              "conclusion"
+            ],
+            "maxWords": 1,
+            "caseSensitive": false
+          }
+        ]
+      },
+      "instructions": "Write ONE WORD. Use the noun formed from conclude."
+    }
+  ]
+}

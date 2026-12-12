@@ -1,0 +1,412 @@
+{
+  "source": "Carnegie Mellon Pronouncing Dictionary",
+  "url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict",
+  "sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+  "license": "notices/cmudict-LICENSE.txt",
+  "entries": {
+    "accept:verb": [
+      "/əkˈsɛpt/",
+      "AH0 K S EH1 P T"
+    ],
+    "advice:noun": [
+      "/ədˈvaɪs/",
+      "AH0 D V AY1 S"
+    ],
+    "advise:verb": [
+      "/ədˈvaɪz/",
+      "AH0 D V AY1 Z"
+    ],
+    "afternoon:noun": [
+      "/ˌæf.tɚˈnuːn/",
+      "AE2 F T ER0 N UW1 N"
+    ],
+    "answer:noun": [
+      "/ˈæn.sɚ/",
+      "AE1 N S ER0"
+    ],
+    "answer:verb": [
+      "/ˈæn.sɚ/",
+      "AE1 N S ER0"
+    ],
+    "antigen:noun": [
+      "/ˈæn.tə.dʒən/",
+      "AE1 N T AH0 JH AH0 N"
+    ],
+    "apple:noun": [
+      "/ˈæp.əl/",
+      "AE1 P AH0 L"
+    ],
+    "banana:noun": [
+      "/bəˈnæ.nə/",
+      "B AH0 N AE1 N AH0"
+    ],
+    "basal:adjective": [
+      "/ˈbeɪ.səl/",
+      "B EY1 S AH0 L"
+    ],
+    "be:verb": [
+      "/biː/",
+      "B IY1"
+    ],
+    "because:conjunction": [
+      "/bɪˈkʌz/",
+      "B IH0 K AH1 Z"
+    ],
+    "better:adjective": [
+      "/ˈbɛt.ɚ/",
+      "B EH1 T ER0"
+    ],
+    "bias:noun": [
+      "/ˈbaɪ.əs/",
+      "B AY1 AH0 S"
+    ],
+    "bias:verb": [
+      "/ˈbaɪ.əs/",
+      "B AY1 AH0 S"
+    ],
+    "bigger:adjective": [
+      "/ˈbɪɡ.ɚ/",
+      "B IH1 G ER0"
+    ],
+    "boarding:noun": [
+      "/ˈbɔɹ.dɪŋ/",
+      "B AO1 R D IH0 NG"
+    ],
+    "business:noun": [
+      "/ˈbɪz.nəs/",
+      "B IH1 Z N AH0 S"
+    ],
+    "charge:noun": [
+      "/tʃɑɹdʒ/",
+      "CH AA1 R JH"
+    ],
+    "charge:verb": [
+      "/tʃɑɹdʒ/",
+      "CH AA1 R JH"
+    ],
+    "close:adjective": [
+      "/kloʊs/",
+      "K L OW1 S"
+    ],
+    "close:adverb": [
+      "/kloʊs/",
+      "K L OW1 S"
+    ],
+    "close:verb": [
+      "/kloʊz/",
+      "K L OW1 Z"
+    ],
+    "content:adjective": [
+      "/kənˈtɛnt/",
+      "K AH0 N T EH1 N T"
+    ],
+    "content:verb": [
+      "/kənˈtɛnt/",
+      "K AH0 N T EH1 N T"
+    ],
+    "could:verb": [
+      "/kʊd/",
+      "K UH1 D"
+    ],
+    "counterclaim:noun": [
+      "/ˈkaʊn.tɚˌkleɪm/",
+      "K AW1 N T ER0 K L EY2 M"
+    ],
+    "debt:noun": [
+      "/dɛt/",
+      "D EH1 T"
+    ],
+    "desert:verb": [
+      "/dɪˈzɝt/",
+      "D IH0 Z ER1 T"
+    ],
+    "discern:verb": [
+      "/dɪˈsɝn/",
+      "D IH0 S ER1 N"
+    ],
+    "do:verb": [
+      "/duː/",
+      "D UW1"
+    ],
+    "doubt:noun": [
+      "/daʊt/",
+      "D AW1 T"
+    ],
+    "doubt:verb": [
+      "/daʊt/",
+      "D AW1 T"
+    ],
+    "dramatically:adverb": [
+      "/dɹəˈmæt.ɪ.kli/",
+      "D R AH0 M AE1 T IH0 K L IY0"
+    ],
+    "equity:noun": [
+      "/ˈɛk.wə.ti/",
+      "EH1 K W AH0 T IY0"
+    ],
+    "everybody:pronoun": [
+      "/ˈɛv.ɹiˌbɑ.di/",
+      "EH1 V R IY0 B AA2 D IY0"
+    ],
+    "fewest:determiner": [
+      "/ˈfjuː.əst/",
+      "F Y UW1 AH0 S T"
+    ],
+    "growing:adjective": [
+      "/ˈɡɹoʊ.ɪŋ/",
+      "G R OW1 IH0 NG"
+    ],
+    "guidebook:noun": [
+      "/ˈɡaɪdˌbʊk/",
+      "G AY1 D B UH2 K"
+    ],
+    "honest:adjective": [
+      "/ˈɑ.nəst/",
+      "AA1 N AH0 S T"
+    ],
+    "hotel:noun": [
+      "/hoʊˈtɛl/",
+      "HH OW0 T EH1 L"
+    ],
+    "importance:noun": [
+      "/ˌɪmˈpɔɹ.təns/",
+      "IH2 M P AO1 R T AH0 N S"
+    ],
+    "island:noun": [
+      "/ˈaɪ.lənd/",
+      "AY1 L AH0 N D"
+    ],
+    "knife:noun": [
+      "/naɪf/",
+      "N AY1 F"
+    ],
+    "lead:adjective": [
+      "/liːd/",
+      "L IY1 D"
+    ],
+    "lead:verb": [
+      "/liːd/",
+      "L IY1 D"
+    ],
+    "live:adjective": [
+      "/ˈlaɪv/",
+      "L AY1 V"
+    ],
+    "live:adverb": [
+      "/ˈlaɪv/",
+      "L AY1 V"
+    ],
+    "live:verb": [
+      "/ˈlɪv/",
+      "L IH1 V"
+    ],
+    "localized:adjective": [
+      "/ˈloʊ.kəˌlaɪzd/",
+      "L OW1 K AH0 L AY2 Z D"
+    ],
+    "minute:adjective": [
+      "/maɪˈnuːt/",
+      "M AY0 N UW1 T"
+    ],
+    "minute:noun": [
+      "/ˈmɪn.ət/",
+      "M IH1 N AH0 T"
+    ],
+    "object:noun": [
+      "/ˈɑb.dʒɛkt/",
+      "AA1 B JH EH0 K T"
+    ],
+    "object:verb": [
+      "/əbˈdʒɛkt/",
+      "AH0 B JH EH1 K T"
+    ],
+    "ordinance:noun": [
+      "/ˈɔɹ.də.nəns/",
+      "AO1 R D AH0 N AH0 N S"
+    ],
+    "outflow:noun": [
+      "/ˈaʊtˌfloʊ/",
+      "AW1 T F L OW2"
+    ],
+    "permit:noun": [
+      "/ˈpɝˌmɪt/",
+      "P ER1 M IH2 T"
+    ],
+    "permit:verb": [
+      "/pɚˈmɪt/",
+      "P ER0 M IH1 T"
+    ],
+    "present:adjective": [
+      "/ˈpɹɛz.ənt/",
+      "P R EH1 Z AH0 N T"
+    ],
+    "present:noun": [
+      "/ˈpɹɛz.ənt/",
+      "P R EH1 Z AH0 N T"
+    ],
+    "present:verb": [
+      "/pɹiˈzɛnt/",
+      "P R IY0 Z EH1 N T"
+    ],
+    "produce:noun": [
+      "/ˈpɹoʊ.duːs/",
+      "P R OW1 D UW0 S"
+    ],
+    "produce:verb": [
+      "/pɹəˈduːs/",
+      "P R AH0 D UW1 S"
+    ],
+    "progress:noun": [
+      "/ˈpɹɑˌɡɹɛs/",
+      "P R AA1 G R EH2 S"
+    ],
+    "progress:verb": [
+      "/pɹəˈɡɹɛs/",
+      "P R AH0 G R EH1 S"
+    ],
+    "project:noun": [
+      "/ˈpɹɑdʒ.ɛkt/",
+      "P R AA1 JH EH0 K T"
+    ],
+    "project:verb": [
+      "/pɹəˈdʒɛkt/",
+      "P R AH0 JH EH1 K T"
+    ],
+    "pure:adjective": [
+      "/pjʊɹ/",
+      "P Y UH1 R"
+    ],
+    "queue:noun": [
+      "/kjuː/",
+      "K Y UW1"
+    ],
+    "queue:verb": [
+      "/kjuː/",
+      "K Y UW1"
+    ],
+    "rebel:noun": [
+      "/ˈɹɛb.əl/",
+      "R EH1 B AH0 L"
+    ],
+    "rebel:verb": [
+      "/ɹɪˈbɛl/",
+      "R IH0 B EH1 L"
+    ],
+    "receipt:noun": [
+      "/ɹɪˈsiːt/",
+      "R IH0 S IY1 T"
+    ],
+    "recipe:noun": [
+      "/ˈɹɛs.ə.pi/",
+      "R EH1 S AH0 P IY0"
+    ],
+    "record:noun": [
+      "/ˈɹɛk.ɚd/",
+      "R EH1 K ER0 D"
+    ],
+    "record:verb": [
+      "/ɹɪˈkɔɹd/",
+      "R IH0 K AO1 R D"
+    ],
+    "refuse:verb": [
+      "/ɹɪˈfjuːz/",
+      "R IH0 F Y UW1 Z"
+    ],
+    "representation:noun": [
+      "/ˌɹɛp.ɹə.zɛnˈteɪ.ʃən/",
+      "R EH2 P R AH0 Z EH0 N T EY1 SH AH0 N"
+    ],
+    "restate:verb": [
+      "/ɹiˈsteɪt/",
+      "R IY0 S T EY1 T"
+    ],
+    "school:noun": [
+      "/skuːl/",
+      "S K UW1 L"
+    ],
+    "school:verb": [
+      "/skuːl/",
+      "S K UW1 L"
+    ],
+    "should:verb": [
+      "/ʃʊd/",
+      "SH UH1 D"
+    ],
+    "son:noun": [
+      "/sʌn/",
+      "S AH1 N"
+    ],
+    "substantially:adverb": [
+      "/səbˈstæn.ʃə.li/",
+      "S AH0 B S T AE1 N SH AH0 L IY0"
+    ],
+    "thought:noun": [
+      "/θɔːt/",
+      "TH AO1 T"
+    ],
+    "thread:noun": [
+      "/ˈθɹɛd/",
+      "TH R EH1 D"
+    ],
+    "thread:verb": [
+      "/ˈθɹɛd/",
+      "TH R EH1 D"
+    ],
+    "through:adverb": [
+      "/θɹuː/",
+      "TH R UW1"
+    ],
+    "through:preposition": [
+      "/θɹuː/",
+      "TH R UW1"
+    ],
+    "to:preposition": [
+      "/tuː/",
+      "T UW1"
+    ],
+    "use:noun": [
+      "/juːs/",
+      "Y UW1 S"
+    ],
+    "use:verb": [
+      "/juːz/",
+      "Y UW1 Z"
+    ],
+    "vacancy:noun": [
+      "/ˈveɪ.kən.si/",
+      "V EY1 K AH0 N S IY0"
+    ],
+    "vacant:adjective": [
+      "/ˈveɪ.kənt/",
+      "V EY1 K AH0 N T"
+    ],
+    "when:adverb": [
+      "/wɛn/",
+      "W EH1 N"
+    ],
+    "when:conjunction": [
+      "/wɛn/",
+      "W EH1 N"
+    ],
+    "where:adverb": [
+      "/wɛɹ/",
+      "W EH1 R"
+    ],
+    "white:adjective": [
+      "/waɪt/",
+      "W AY1 T"
+    ],
+    "would:verb": [
+      "/wʊd/",
+      "W UH1 D"
+    ],
+    "write:verb": [
+      "/ɹaɪt/",
+      "R AY1 T"
+    ],
+    "zoo:noun": [
+      "/zuː/",
+      "Z UW1"
+    ]
+  }
+}

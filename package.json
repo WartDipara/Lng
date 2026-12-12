@@ -1,6 +1,6 @@
 {
   "name": "english-in-practice",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "main": "index.js",
   "private": true,
   "type": "module",
@@ -26,7 +26,12 @@
     "export": "expo export --platform android",
     "format": "prettier --write App.tsx \"src/**/*.ts\" \"mobile/**/*.ts\" \"mobile/**/*.tsx\" \"scripts/*.ts\" \"tests/*.ts\" README.md ARCHITECTURE.md VOCABULARY.md",
     "format:check": "prettier --check App.tsx \"src/**/*.ts\" \"mobile/**/*.ts\" \"mobile/**/*.tsx\" \"scripts/*.ts\" \"tests/*.ts\" README.md ARCHITECTURE.md VOCABULARY.md",
-    "verify:library": "node scripts/verify-vocabulary-library.ts"
+    "verify:library": "node scripts/verify-vocabulary-library.ts",
+    "verify:mobile": "node scripts/verify-mobile-layout.ts",
+    "collect:learner": "python scripts/build_learner_vocabulary.py",
+    "collect:sources": "python scripts/collect_learner_sources.py",
+    "collect:enrichment": "python scripts/collect_enrichment_sources.py && python scripts/audit_ecdict_full.py && python scripts/enrich_learner_vocabulary.py",
+    "build:learner": "python scripts/build_learner_vocabulary.py --offline"
   },
   "dependencies": {
     "@expo/metro-runtime": "~58.0.17",

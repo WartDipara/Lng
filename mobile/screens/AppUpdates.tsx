@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Modal, Platform, ScrollView, Text, View } from 'react-native';
-import Constants from 'expo-constants';
+import app from '../../app.json' with { type: 'json' };
 import { Button, Card, Heading, useUI } from '../components/UI';
 import { updater, type UpdateProgress } from '../updates/native';
 import { checkAppUpdate, type AppUpdate } from '../../src/app-update.ts';
@@ -144,7 +144,7 @@ export function AppUpdatesScreen() {
       <Heading title="App updates" subtitle="Keep your learning up to date." />
       <Card>
         <Text style={ui.h2}>
-          Version {installed?.version ?? Constants.expoConfig?.version ?? 'unknown'}
+          Version {installed?.version ?? app.expo.version}
         </Text>
         <Text style={ui.body}>
           Check for a newer version. You choose whether to download an update. Android will ask you

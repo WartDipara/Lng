@@ -1,33 +1,17 @@
 # English in Practice
 
-An offline Android app for vocabulary, spelling and Use of English practice.
-Includes practice sets, progress charts, a mistake notebook, notes, dark mode,
-and incremental JSON content imports. No account required.
+An offline Android app for vocabulary, spelling and Use of English.
+**Practice → Lessons** connects reading, cloze and phrase practice.
+**Words → Phrases** lets you build expressions and recall them from memory.
+Includes a notebook, progress charts and incremental JSON imports. No account required.
 
 ## Download & update
 
-Download **English-in-Practice.apk** from [GitHub Releases](https://github.com/WartDipara/Lng/releases).
+Check **Profile → App updates** or download **English-in-Practice.apk** from [GitHub Releases](https://github.com/WartDipara/Lng/releases).
 Install newer versions over the existing app **without uninstalling or clearing data**.
-In builds with in-app updates, use **Profile → App updates → Check for update**.
-A newer release prompts you before downloading; Android confirms installation.
-Older builds need one manual APK update to gain this feature.
-Use **Profile → Library & settings → Content & backups** to export your records before changing phones.
+Use **Profile → Library & backups** to export your records before changing phones.
 
 ## Build & release
-
-For live layout development, use Node.js 24+ and run:
-
-```sh
-npm ci
-npm run prepare:mobile
-npm run dev
-```
-
-Open `http://localhost:8081` for the React Native Web preview. Saved component
-changes refresh immediately without an APK build. Prepare assets again only when
-content or its generator changes. Use browser responsive mode for phone layouts;
-web preview data is separate from the installed Android app. Native safe areas,
-keyboard behavior and system font scaling still need device checks.
 
 ```sh
 npm ci
@@ -47,8 +31,15 @@ Keep the existing signing key and `ANDROID_KEYSTORE_BASE64` repository secret.
 Content schemas and example JSON packs are in `schemas/` and `examples/`.
 Practice questions are original exercises, not official IELTS past papers.
 
-See [Architecture and maintenance](ARCHITECTURE.md) for module responsibilities,
-configuration ownership, persistence contracts and the focused-test workflow.
+## Vocabulary sources
 
-See [Vocabulary collection](VOCABULARY.md) for the expanded corpus, source pins,
-English-only conversion rules and rebuild commands.
+`npm run collect` downloads and verifies official NGSL/NAWL/BSL, spoken,
+fitness and medical word lists, then joins source-attributed WordNet meanings.
+`npm run build:data` rebuilds from verified local snapshots without a network.
+`npm run collect:enrichment` collects pinned public dictionaries and word lists,
+then extracts source-aligned Wiktionary meanings and examples. Run `build:data`
+afterward. Downloads are development-only; the app uses the compact offline data.
+Use `npm run collect -- --refresh` only after reviewing publisher changes.
+The importable result is `data/learner-vocabulary.pack.json`; source hashes,
+topic rules and coverage gaps are recorded in `data/learner-collection-report.json`
+and the accompanying source lock/audit. Dataset attribution is in `data/notices/`.

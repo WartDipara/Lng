@@ -18,6 +18,9 @@ output/
 /ios/
 mobile/assets/
 data/vocabulary.json
+data/learner-vocabulary.pack.json
+data/learner-quality-backlog.json.gz
+data/learner-source-coverage.json.gz
 data/mobile-packs/
 data/rejected-rows.json
 data/verification-report.json

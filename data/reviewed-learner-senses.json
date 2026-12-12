@@ -1,0 +1,4577 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "senses": [
+    {
+      "headword": "apple",
+      "key": "fruit",
+      "partOfSpeech": "noun",
+      "definition": "A round fruit with red, green, or yellow skin and firm flesh inside.",
+      "examples": [
+        "She cut an apple into slices for her lunch.",
+        "This green apple tastes quite sour."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "passport",
+      "key": "travel-document",
+      "partOfSpeech": "noun",
+      "definition": "An official document that shows who you are and which country you belong to when you travel abroad.",
+      "examples": [
+        "The officer checked my passport at the airport.",
+        "You must renew your passport before it expires."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "reservation",
+      "key": "booking",
+      "partOfSpeech": "noun",
+      "definition": "An arrangement to keep a room, seat, or table available for you at a particular time.",
+      "examples": [
+        "I made a reservation for two people at the restaurant.",
+        "The hotel could not find our reservation."
+      ],
+      "synonyms": [
+        "booking"
+      ]
+    },
+    {
+      "headword": "visa",
+      "key": "entry-permission",
+      "partOfSpeech": "noun",
+      "definition": "Official permission to enter or stay in a country, usually for a limited time.",
+      "examples": [
+        "She needs a visa to study in that country.",
+        "My visa allows me to stay for three months."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "algorithm",
+      "key": "steps",
+      "partOfSpeech": "noun",
+      "definition": "A set of clear steps for solving a problem or doing a task, often used by a computer.",
+      "examples": [
+        "The algorithm sorts the names from A to Z.",
+        "We changed the algorithm to find the shortest route more quickly."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "photosynthesis",
+      "key": "light-to-food",
+      "partOfSpeech": "noun",
+      "definition": "The process by which plants use light to make food from water and carbon dioxide, releasing oxygen.",
+      "examples": [
+        "Plants need light for photosynthesis.",
+        "During photosynthesis, a plant takes in carbon dioxide from the air."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "polymer",
+      "key": "repeated-units",
+      "partOfSpeech": "noun",
+      "definition": "A substance whose molecules are long chains of smaller units joined together.",
+      "examples": [
+        "Nylon is a polymer used to make strong fibres.",
+        "The team developed a polymer that breaks down in water."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "negligence",
+      "key": "failure-of-care",
+      "partOfSpeech": "noun",
+      "definition": "Failure to take the care that a situation requires, especially when this harms someone.",
+      "examples": [
+        "The court found that the driver's negligence caused the crash.",
+        "Leaving the emergency exit locked was an act of negligence."
+      ],
+      "synonyms": [
+        "carelessness"
+      ],
+      "synonymNote": "Carelessness is a general word. Negligence often concerns a duty to take care, especially in law."
+    },
+    {
+      "headword": "mitigate",
+      "key": "reduce-harm",
+      "partOfSpeech": "verb",
+      "definition": "To make something harmful, painful, or serious less severe.",
+      "examples": [
+        "The new flood barriers should mitigate damage to nearby homes.",
+        "Planting trees can help mitigate the heat in crowded streets."
+      ],
+      "synonyms": [
+        "alleviate",
+        "lessen"
+      ],
+      "synonymNote": "Alleviate often describes pain or suffering. Mitigate often describes harm, risk, or a bad effect."
+    },
+    {
+      "headword": "hypothesis",
+      "key": "testable-explanation",
+      "partOfSpeech": "noun",
+      "definition": "A possible explanation that can be tested to see whether the evidence supports it.",
+      "examples": [
+        "The experiment tested the hypothesis that light affects plant growth.",
+        "Our results did not support the original hypothesis."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "dividend",
+      "key": "profit-payment",
+      "partOfSpeech": "noun",
+      "definition": "A payment that a company makes to its shareholders from its profits.",
+      "examples": [
+        "The company paid a dividend of twenty cents per share.",
+        "The board cut the dividend after profits fell."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "plaintiff",
+      "key": "civil-claimant",
+      "partOfSpeech": "noun",
+      "definition": "A person or organisation that brings a case against someone in a civil court.",
+      "examples": [
+        "The plaintiff asked the court to award money for the damage.",
+        "The judge listened to evidence from the plaintiff."
+      ],
+      "synonyms": [
+        "claimant"
+      ],
+      "synonymNote": "Claimant is used instead of plaintiff in some legal systems. A claimant can also be someone asking for a benefit or payment."
+    },
+    {
+      "headword": "antibiotic",
+      "key": "bacteria-medicine",
+      "partOfSpeech": "noun",
+      "definition": "A medicine that kills bacteria or stops them growing, used to treat bacterial infections.",
+      "examples": [
+        "The doctor prescribed an antibiotic for the bacterial infection.",
+        "This antibiotic does not treat infections caused by viruses."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "turbine",
+      "key": "rotating-machine",
+      "partOfSpeech": "noun",
+      "definition": "A machine with blades that turn when moving air, water, or gas pushes against them.",
+      "examples": [
+        "Water from the dam flows through a turbine to generate electricity.",
+        "The wind turbine stopped turning when the wind dropped."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "ecosystem",
+      "key": "living-system",
+      "partOfSpeech": "noun",
+      "definition": "All the living things in an area and the physical surroundings they interact with.",
+      "examples": [
+        "Pollution can damage the whole river ecosystem.",
+        "In a forest ecosystem, fallen leaves provide food for many small organisms."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "abaxial",
+      "key": "away-from-axis",
+      "partOfSpeech": "adjective",
+      "definition": "Facing away from the centre line of a plant or body part; on a leaf, usually describing the lower surface.",
+      "examples": [
+        "The abaxial surface of this leaf is pale green.",
+        "The researcher counted the tiny hairs on the abaxial side of the leaf."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "abducent",
+      "key": "moving-away",
+      "partOfSpeech": "adjective",
+      "definition": "Causing movement away from a central line, as when the eye turns away from the nose.",
+      "examples": [
+        "The abducent nerve helps turn the eye outwards.",
+        "Damage to the abducent nerve can make it difficult to look to one side."
+      ],
+      "synonyms": [
+        "abducting"
+      ]
+    },
+    {
+      "headword": "inflation",
+      "key": "rising-prices",
+      "partOfSpeech": "noun",
+      "definition": "A general rise in prices over time, which means money buys less than before.",
+      "examples": [
+        "High inflation has made food and rent more expensive.",
+        "Her pay rose more slowly than inflation last year."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "itinerary",
+      "key": "travel-plan",
+      "partOfSpeech": "noun",
+      "definition": "A plan of a journey that lists the places you will visit and when you will go there.",
+      "examples": [
+        "Our itinerary includes two days in Rome.",
+        "She emailed me the itinerary before we left for the airport."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "ambiguous",
+      "key": "unclear-meaning",
+      "partOfSpeech": "adjective",
+      "definition": "Having more than one possible meaning, so that the intended meaning is unclear.",
+      "examples": [
+        "The instructions were ambiguous, so we asked the teacher to explain them.",
+        "His ambiguous reply did not tell us whether he agreed."
+      ],
+      "synonyms": [
+        "unclear"
+      ],
+      "synonymNote": "Unclear has a wider meaning. Ambiguous specifically suggests two or more possible interpretations."
+    },
+    {
+      "headword": "day",
+      "key": "24-hours",
+      "partOfSpeech": "noun",
+      "definition": "A period of twenty-four hours.",
+      "examples": [
+        "The journey took a whole day.",
+        "The clock loses a minute every day."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "found",
+      "key": "establish",
+      "partOfSpeech": "verb",
+      "definition": "To start an organisation, business, or settlement.",
+      "examples": [
+        "They plan to found a charity that supports young musicians.",
+        "She hopes to found her own company after graduation."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "national",
+      "key": "whole-country",
+      "partOfSpeech": "adjective",
+      "definition": "Relating to a whole country or its people.",
+      "examples": [
+        "The election received national attention.",
+        "The national government announced a new transport plan."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "society",
+      "key": "people-together",
+      "partOfSpeech": "noun",
+      "definition": "People living together in an organised community, with shared rules and institutions.",
+      "examples": [
+        "Education plays an important part in society.",
+        "Changes in technology affect every level of society."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "white",
+      "key": "colour",
+      "partOfSpeech": "adjective",
+      "definition": "Having the colour of fresh snow or milk.",
+      "examples": [
+        "He wore a white shirt to the interview.",
+        "We painted the bedroom walls white."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "night",
+      "key": "dark-hours",
+      "partOfSpeech": "noun",
+      "definition": "The time when it is dark outside, between evening and morning.",
+      "examples": [
+        "It rained heavily during the night.",
+        "The stars were clearly visible that night."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "below",
+      "key": "lower-position",
+      "partOfSpeech": "preposition",
+      "definition": "At or in a position lower than something else.",
+      "examples": [
+        "The valley lies below the village.",
+        "Write your name below the date."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "son",
+      "key": "male-child",
+      "partOfSpeech": "noun",
+      "definition": "Someone's male child.",
+      "examples": [
+        "Their son starts school in September.",
+        "She took her son to the library."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "red",
+      "key": "colour",
+      "partOfSpeech": "adjective",
+      "definition": "Having the colour of blood or a ripe tomato.",
+      "examples": [
+        "The traffic light turned red.",
+        "She chose a red coat for winter."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "sea",
+      "key": "salt-water",
+      "partOfSpeech": "noun",
+      "definition": "The large area of salt water that covers much of the Earth's surface.",
+      "examples": [
+        "We could see the sea from our hotel window.",
+        "The fishing boat returned from the sea before dark."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "leave",
+      "key": "go-away",
+      "partOfSpeech": "verb",
+      "definition": "To go away from a place or person.",
+      "examples": [
+        "We need to leave the house before seven.",
+        "Please close the door when you leave."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "temperature",
+      "key": "degree-of-heat",
+      "partOfSpeech": "noun",
+      "definition": "A measure of how hot or cold something is.",
+      "examples": [
+        "The temperature dropped below freezing overnight.",
+        "Check the water temperature before giving the baby a bath."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "importance",
+      "key": "value",
+      "partOfSpeech": "noun",
+      "definition": "The quality of mattering or having a strong effect on something.",
+      "examples": [
+        "The teacher stressed the importance of checking our work.",
+        "The discovery was of great importance to medical research."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "presence",
+      "key": "being-there",
+      "partOfSpeech": "noun",
+      "definition": "The state of being in a particular place.",
+      "examples": [
+        "Her presence at the meeting surprised us.",
+        "The test showed the presence of bacteria in the water."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "morning",
+      "key": "early-day",
+      "partOfSpeech": "noun",
+      "definition": "The early part of the day, from around sunrise until noon.",
+      "examples": [
+        "I usually read the news in the morning.",
+        "The train arrived early on Monday morning."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "industrial",
+      "key": "industry",
+      "partOfSpeech": "adjective",
+      "definition": "Connected with factories or the production of goods.",
+      "examples": [
+        "The town grew around a large industrial area.",
+        "Industrial waste polluted the nearby river."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "staff",
+      "key": "employees",
+      "partOfSpeech": "noun",
+      "definition": "The people who work for an organisation or business.",
+      "examples": [
+        "The hospital needs more staff on night shifts.",
+        "All staff must attend the safety training."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "useful",
+      "key": "helpful",
+      "partOfSpeech": "adjective",
+      "definition": "Helping you do something or achieve what you want.",
+      "examples": [
+        "This map is useful for finding quiet walking routes.",
+        "She gave me some useful advice about the interview."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "faith",
+      "key": "trust",
+      "partOfSpeech": "noun",
+      "definition": "Strong trust or confidence in someone or something.",
+      "examples": [
+        "She has faith in her ability to finish the course.",
+        "The repeated delays damaged public faith in the project."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "scientific",
+      "key": "science",
+      "partOfSpeech": "adjective",
+      "definition": "Connected with science or with methods that test ideas using evidence.",
+      "examples": [
+        "There is no scientific evidence to support that claim.",
+        "The students learned how to design a scientific experiment."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "forward",
+      "key": "towards-front",
+      "partOfSpeech": "adverb",
+      "definition": "Towards the front or in the direction that you are facing.",
+      "examples": [
+        "Please move forward so others can enter the bus.",
+        "He leaned forward to hear her answer."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "growing",
+      "key": "increasing",
+      "partOfSpeech": "adjective",
+      "definition": "Becoming larger or greater in number or amount.",
+      "examples": [
+        "There is growing demand for affordable housing.",
+        "The school needs more classrooms for its growing number of pupils."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "husband",
+      "key": "married-man",
+      "partOfSpeech": "noun",
+      "definition": "The man that someone is married to.",
+      "examples": [
+        "Her husband works at the local hospital.",
+        "She and her husband share the cooking."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "merely",
+      "key": "only",
+      "partOfSpeech": "adverb",
+      "definition": "Only; used to show that something is no more than what you say.",
+      "examples": [
+        "I was merely asking a question.",
+        "The repairs merely delayed the need to replace the roof."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "urban",
+      "key": "towns-cities",
+      "partOfSpeech": "adjective",
+      "definition": "Relating to a town or city.",
+      "examples": [
+        "Urban areas often have better public transport than small villages.",
+        "The study compared urban and rural schools."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "everyone",
+      "key": "all-people",
+      "partOfSpeech": "pronoun",
+      "definition": "Every person in a group or every person generally.",
+      "examples": [
+        "Everyone in the class passed the test.",
+        "There is enough food for everyone."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "brother",
+      "key": "male-sibling",
+      "partOfSpeech": "noun",
+      "definition": "A boy or man who has one or both parents in common with you.",
+      "examples": [
+        "My brother taught me how to ride a bike.",
+        "She visits her younger brother every weekend."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "practical",
+      "key": "real-use",
+      "partOfSpeech": "adjective",
+      "definition": "Suitable for real situations and useful for doing something.",
+      "examples": [
+        "We need a practical solution that we can afford.",
+        "The course provides practical advice on managing a small business."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "smith",
+      "key": "metal-worker",
+      "partOfSpeech": "noun",
+      "definition": "A person who makes or repairs things made of metal.",
+      "examples": [
+        "The smith heated the iron before shaping it with a hammer.",
+        "We watched a smith make a small silver ring."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "attack",
+      "key": "try-to-hurt",
+      "partOfSpeech": "verb",
+      "definition": "To try to hurt or damage someone or something using force.",
+      "examples": [
+        "A frightened animal may attack if it cannot escape.",
+        "A sudden noise made the dog turn and attack the intruder."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "wish",
+      "key": "want-unreal",
+      "partOfSpeech": "verb",
+      "definition": "To want a situation to be different from the way it is.",
+      "examples": [
+        "I wish I had more time to read.",
+        "We wish you could stay longer."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "running",
+      "key": "sport",
+      "partOfSpeech": "noun",
+      "definition": "The activity or sport of moving quickly on foot.",
+      "examples": [
+        "Running helps her relax after work.",
+        "He gave up running while his injured knee healed."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "accept",
+      "key": "agree-to-take",
+      "partOfSpeech": "verb",
+      "definition": "To agree to receive something that someone offers you.",
+      "examples": [
+        "She decided to accept the job offer.",
+        "This machine does not accept coins."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "spring",
+      "key": "season",
+      "partOfSpeech": "noun",
+      "definition": "The season between winter and summer, when many plants start to grow again.",
+      "examples": [
+        "The trees produce new leaves in spring.",
+        "We plan to visit the garden next spring."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "van",
+      "key": "vehicle",
+      "partOfSpeech": "noun",
+      "definition": "A road vehicle with a covered space at the back for carrying goods or people.",
+      "examples": [
+        "The delivery van stopped outside our house.",
+        "We hired a van to move the furniture."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "recently",
+      "key": "not-long-ago",
+      "partOfSpeech": "adverb",
+      "definition": "Not long before now.",
+      "examples": [
+        "They recently moved to a smaller flat.",
+        "Have you spoken to your old teacher recently?"
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "moreover",
+      "key": "additional-point",
+      "partOfSpeech": "adverb",
+      "definition": "Used to add another point that supports what you have just said.",
+      "examples": [
+        "The flat is too small; moreover, the rent is very high.",
+        "The new process saves time; moreover, it uses less water."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "advantage",
+      "key": "helpful-feature",
+      "partOfSpeech": "noun",
+      "definition": "Something that makes it easier to succeed or gives you a better position than someone else.",
+      "examples": [
+        "Experience gave her an advantage over the other applicants.",
+        "One advantage of this route is that it avoids the busy road."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "rural",
+      "key": "countryside",
+      "partOfSpeech": "adjective",
+      "definition": "Relating to the countryside rather than a town or city.",
+      "examples": [
+        "Many rural villages have only one bus a day.",
+        "She grew up in a rural area surrounded by farms."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "royal",
+      "key": "king-or-queen",
+      "partOfSpeech": "adjective",
+      "definition": "Connected with a king, queen, or their family.",
+      "examples": [
+        "The royal family attended the ceremony.",
+        "Visitors can tour part of the royal palace."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "wood",
+      "key": "tree-material",
+      "partOfSpeech": "noun",
+      "definition": "The hard material inside the trunk and branches of a tree.",
+      "examples": [
+        "The table is made of solid wood.",
+        "Dry wood burns more easily than wet wood."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "appearance",
+      "key": "how-it-looks",
+      "partOfSpeech": "noun",
+      "definition": "The way a person or thing looks.",
+      "examples": [
+        "The new windows changed the appearance of the house.",
+        "You cannot judge the quality of fruit by its appearance alone."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "experimental",
+      "key": "testing-ideas",
+      "partOfSpeech": "adjective",
+      "definition": "Used for testing an idea or method to find out whether it works.",
+      "examples": [
+        "The team built an experimental engine.",
+        "The treatment is still at an experimental stage."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "spiritual",
+      "key": "inner-life",
+      "partOfSpeech": "adjective",
+      "definition": "Connected with the human spirit, deep beliefs, or religious life rather than physical things.",
+      "examples": [
+        "Prayer is an important part of her spiritual life.",
+        "The walk gave him a sense of spiritual peace."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "agent",
+      "key": "representative",
+      "partOfSpeech": "noun",
+      "definition": "A person who acts for another person or organisation, often in business.",
+      "examples": [
+        "Our agent arranged the sale of the house.",
+        "The writer asked her agent to review the contract."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "station",
+      "key": "railway-place",
+      "partOfSpeech": "noun",
+      "definition": "A place where trains stop so that passengers can get on or off.",
+      "examples": [
+        "Meet me outside the station at six.",
+        "The train stopped at every station along the route."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "safety",
+      "key": "freedom-from-danger",
+      "partOfSpeech": "noun",
+      "definition": "The state of being protected from danger or harm.",
+      "examples": [
+        "The workers wore helmets for safety.",
+        "The passengers reached safety before the fire spread."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "guide",
+      "key": "show-the-way",
+      "partOfSpeech": "verb",
+      "definition": "To show someone the way to a place.",
+      "examples": [
+        "A ranger will guide us through the forest.",
+        "Signs guide visitors to the nearest exit."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "user",
+      "key": "person-using",
+      "partOfSpeech": "noun",
+      "definition": "A person who uses a product, service, or system.",
+      "examples": [
+        "Each user can choose a different password.",
+        "The app saves the user's notes on the phone."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "finding",
+      "key": "research-result",
+      "partOfSpeech": "noun",
+      "definition": "A fact or result discovered through study or investigation.",
+      "examples": [
+        "The main finding was that sleep improved memory.",
+        "This finding supports the results of the earlier study."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "doctor",
+      "key": "medical-person",
+      "partOfSpeech": "noun",
+      "definition": "A person trained and qualified to treat illnesses and injuries.",
+      "examples": [
+        "The doctor examined his injured ankle.",
+        "She made an appointment to see her doctor."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "primarily",
+      "key": "mainly",
+      "partOfSpeech": "adverb",
+      "definition": "Mainly or more than anything else.",
+      "examples": [
+        "The room is used primarily for meetings.",
+        "The project failed primarily because it ran out of money."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "television",
+      "key": "broadcast-medium",
+      "partOfSpeech": "noun",
+      "definition": "A system that sends programmes with moving images and sound for people to watch.",
+      "examples": [
+        "We watched the match on television.",
+        "The interview will be shown on television tonight."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "consciousness",
+      "key": "awareness",
+      "partOfSpeech": "noun",
+      "definition": "The state of being awake and aware of yourself or your surroundings.",
+      "examples": [
+        "He regained consciousness a few minutes after the fall.",
+        "The patient showed no signs of consciousness."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "youth",
+      "key": "young-life",
+      "partOfSpeech": "noun",
+      "definition": "The period of life when a person is young.",
+      "examples": [
+        "She spent her youth in a small coastal town.",
+        "In his youth, he dreamed of becoming a pilot."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "equally",
+      "key": "same-amount",
+      "partOfSpeech": "adverb",
+      "definition": "To the same degree or in the same amount.",
+      "examples": [
+        "They divided the money equally between the two children.",
+        "Both routes are equally safe."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "composition",
+      "key": "what-it-contains",
+      "partOfSpeech": "noun",
+      "definition": "The parts or substances that something is made of, and how much of each it contains.",
+      "examples": [
+        "The chemical composition of the water changed after the spill.",
+        "The team studied the composition of the soil."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "pure",
+      "key": "not-mixed",
+      "partOfSpeech": "adjective",
+      "definition": "Not mixed with any other substance.",
+      "examples": [
+        "The ring is made of pure gold.",
+        "Pure water contains no dissolved salts."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "trouble",
+      "key": "difficulty",
+      "partOfSpeech": "noun",
+      "definition": "Problems or difficulty.",
+      "examples": [
+        "We had trouble starting the car in the cold.",
+        "Please call if you get into trouble."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "representation",
+      "key": "acting-for-others",
+      "partOfSpeech": "noun",
+      "definition": "The act of speaking or acting on behalf of another person or group.",
+      "examples": [
+        "The workers asked for union representation at the meeting.",
+        "Everyone accused of a crime should have access to legal representation."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "valley",
+      "key": "low-land",
+      "partOfSpeech": "noun",
+      "definition": "An area of low land between hills or mountains, often with a river running through it.",
+      "examples": [
+        "A narrow river runs through the valley.",
+        "The village lies in a valley below the mountains."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "discuss",
+      "key": "talk-about",
+      "partOfSpeech": "verb",
+      "definition": "To talk about a subject with someone, sharing ideas or information.",
+      "examples": [
+        "We need to discuss the cost before making a decision.",
+        "The students met to discuss their project."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "rapidly",
+      "key": "quickly",
+      "partOfSpeech": "adverb",
+      "definition": "Very quickly or at a fast rate.",
+      "examples": [
+        "The river rose rapidly after the storm.",
+        "The company expanded rapidly during its first year."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "rapid",
+      "key": "fast",
+      "partOfSpeech": "adjective",
+      "definition": "Happening or moving very quickly.",
+      "examples": [
+        "The town experienced rapid growth.",
+        "Rapid changes in temperature can damage the material."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "respectively",
+      "key": "in-given-order",
+      "partOfSpeech": "adverb",
+      "definition": "In the same order as the people or things just mentioned.",
+      "examples": [
+        "Mia and Leo are twelve and ten years old, respectively.",
+        "The red and blue lines show income and costs, respectively."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "profit",
+      "key": "money-left",
+      "partOfSpeech": "noun",
+      "definition": "The money left after a business has paid the costs of earning it.",
+      "examples": [
+        "The shop made a small profit last month.",
+        "Higher fuel costs reduced the airline's profit."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "determination",
+      "key": "not-giving-up",
+      "partOfSpeech": "noun",
+      "definition": "A strong decision to keep trying until you achieve something.",
+      "examples": [
+        "Her determination helped her finish the difficult course.",
+        "He showed great determination after losing the first match."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "criminal",
+      "key": "person-committing-crime",
+      "partOfSpeech": "noun",
+      "definition": "A person who has committed a crime.",
+      "examples": [
+        "The police caught the criminal near the station.",
+        "The criminal was sentenced after the trial."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "personnel",
+      "key": "employees",
+      "partOfSpeech": "noun",
+      "definition": "The people who work for an organisation, especially a large one.",
+      "examples": [
+        "Only authorised personnel may enter the laboratory.",
+        "The hospital needs more trained personnel."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "motor",
+      "key": "power-machine",
+      "partOfSpeech": "noun",
+      "definition": "A machine that turns electrical or other energy into movement.",
+      "examples": [
+        "An electric motor drives the pump.",
+        "The fan stopped because its motor had failed."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "efficiency",
+      "key": "little-waste",
+      "partOfSpeech": "noun",
+      "definition": "The ability to get a useful result while wasting little time, energy, or material.",
+      "examples": [
+        "Better insulation improves the energy efficiency of a building.",
+        "The new system increased efficiency by reducing repeated work."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "shot",
+      "key": "firing",
+      "partOfSpeech": "noun",
+      "definition": "The act of firing a gun, or the sound it makes.",
+      "examples": [
+        "We heard a shot from the other side of the hill.",
+        "The guard fired a warning shot into the air."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "shot",
+      "key": "photograph",
+      "partOfSpeech": "noun",
+      "definition": "A photograph or a particular view captured by a camera.",
+      "examples": [
+        "I took a shot of the harbour at sunset.",
+        "The opening shot shows a train crossing a bridge."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "settlement",
+      "key": "agreement",
+      "partOfSpeech": "noun",
+      "definition": "An agreement that ends a dispute, often involving a payment.",
+      "examples": [
+        "The two companies reached a settlement before the trial.",
+        "The settlement requires the landlord to repay the deposit."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "colonial",
+      "key": "colony-rule",
+      "partOfSpeech": "adjective",
+      "definition": "Connected with a country or territory controlled by another country.",
+      "examples": [
+        "The museum explains the island's colonial history.",
+        "Many old laws date from the colonial period."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "height",
+      "key": "how-tall",
+      "partOfSpeech": "noun",
+      "definition": "The distance from the bottom of something to its top.",
+      "examples": [
+        "The height of the wall is two metres.",
+        "Measure the child's height without shoes."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "doctrine",
+      "key": "set-of-beliefs",
+      "partOfSpeech": "noun",
+      "definition": "A belief or set of beliefs taught by a religious, political, or other group.",
+      "examples": [
+        "The doctrine of free speech influenced the debate.",
+        "The book explains the church's doctrine on marriage."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "commonly",
+      "key": "often",
+      "partOfSpeech": "adverb",
+      "definition": "Often or in many places or situations.",
+      "examples": [
+        "This plant is commonly found beside rivers.",
+        "The word is commonly used in informal conversation."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "ahead",
+      "key": "further-forward",
+      "partOfSpeech": "adverb",
+      "definition": "Further forward in space or along a route.",
+      "examples": [
+        "The road ahead is blocked by a fallen tree.",
+        "She walked ahead to find the entrance."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "song",
+      "key": "music-with-words",
+      "partOfSpeech": "noun",
+      "definition": "A piece of music with words that are sung.",
+      "examples": [
+        "She sang a song she had learned at school.",
+        "The audience joined in during the last song."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "poverty",
+      "key": "lack-of-basics",
+      "partOfSpeech": "noun",
+      "definition": "The condition of not having enough money or resources to meet basic needs.",
+      "examples": [
+        "Many families were pushed into poverty after losing their jobs.",
+        "The programme aims to reduce child poverty."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "typically",
+      "key": "usually",
+      "partOfSpeech": "adverb",
+      "definition": "Usually, or in a way that is normal for a particular person or thing.",
+      "examples": [
+        "The journey typically takes about an hour.",
+        "Desert plants typically lose very little water."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "poet",
+      "key": "poem-writer",
+      "partOfSpeech": "noun",
+      "definition": "A person who writes poems.",
+      "examples": [
+        "The poet read her newest poem to the audience.",
+        "He became interested in the work of a nineteenth-century poet."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "partly",
+      "key": "not-completely",
+      "partOfSpeech": "adverb",
+      "definition": "To some degree, but not completely.",
+      "examples": [
+        "The road was partly covered by snow.",
+        "The delay was partly caused by bad weather."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "manufacturing",
+      "key": "making-goods",
+      "partOfSpeech": "noun",
+      "definition": "The activity of making goods, especially in large amounts in factories.",
+      "examples": [
+        "The town has lost many jobs in manufacturing.",
+        "The company moved its manufacturing operations to a larger factory."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "biological",
+      "key": "living-things",
+      "partOfSpeech": "adjective",
+      "definition": "Connected with living things or the processes that take place in them.",
+      "examples": [
+        "Growth and repair are biological processes.",
+        "The team collected biological samples from the lake."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "naturally",
+      "key": "without-human-action",
+      "partOfSpeech": "adverb",
+      "definition": "Through natural processes rather than human action.",
+      "examples": [
+        "Gold occurs naturally in some river deposits.",
+        "The wound healed naturally over several weeks."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "oxygen",
+      "key": "chemical-element",
+      "partOfSpeech": "noun",
+      "definition": "A chemical element that forms a gas in the air and is needed by people and many other living things to survive.",
+      "examples": [
+        "Fish obtain oxygen from the water through their gills.",
+        "A flame goes out when it runs out of oxygen."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "electron",
+      "key": "negative-particle",
+      "partOfSpeech": "noun",
+      "definition": "A very small particle with a negative electric charge, found in atoms.",
+      "examples": [
+        "An atom becomes positively charged when it loses an electron.",
+        "Each electron carries the same amount of electric charge."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "oral",
+      "key": "spoken",
+      "partOfSpeech": "adjective",
+      "definition": "Spoken rather than written.",
+      "examples": [
+        "The exam includes an oral presentation.",
+        "The agreement was oral, so no document was signed."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "neck",
+      "key": "body-part",
+      "partOfSpeech": "noun",
+      "definition": "The part of the body that joins the head to the shoulders.",
+      "examples": [
+        "She wore a scarf around her neck.",
+        "He turned his head slowly because his neck was stiff."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "translation",
+      "key": "language-change",
+      "partOfSpeech": "noun",
+      "definition": "The act of changing spoken or written words into another language, or the result of doing this.",
+      "examples": [
+        "The translation kept the meaning of the original poem.",
+        "She checked the English translation against the French text."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "organic",
+      "key": "carbon-chemistry",
+      "partOfSpeech": "adjective",
+      "definition": "Relating to the branch of chemistry that studies most compounds of carbon.",
+      "examples": [
+        "Methane is a simple organic compound.",
+        "The students studied organic chemistry in the laboratory."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "atmosphere",
+      "key": "gas-around-planet",
+      "partOfSpeech": "noun",
+      "definition": "The layer of gases that surrounds a planet.",
+      "examples": [
+        "Most weather happens in the lowest part of the atmosphere.",
+        "The spacecraft entered the atmosphere at high speed."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "statistical",
+      "key": "data-analysis",
+      "partOfSpeech": "adjective",
+      "definition": "Connected with collecting, comparing, or analysing numerical data.",
+      "examples": [
+        "The researchers used statistical methods to compare the groups.",
+        "The report includes a statistical summary of the survey results."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "originally",
+      "key": "at-first",
+      "partOfSpeech": "adverb",
+      "definition": "At first, before something changed.",
+      "examples": [
+        "The building was originally a school.",
+        "We originally planned to stay for two nights."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "plasma",
+      "key": "blood-fluid",
+      "partOfSpeech": "noun",
+      "definition": "The liquid part of blood that carries blood cells and dissolved substances.",
+      "examples": [
+        "Plasma carries proteins and nutrients around the body.",
+        "Blood cells float in a pale yellow liquid called plasma."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "equity",
+      "key": "property-value",
+      "partOfSpeech": "noun",
+      "definition": "The value of a property after subtracting the money still owed on it.",
+      "examples": [
+        "They built up equity in their home by paying off the mortgage.",
+        "Falling house prices reduced the owner's equity."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "testament",
+      "key": "will",
+      "partOfSpeech": "noun",
+      "definition": "A legal document stating what should happen to a person's property after they die.",
+      "examples": [
+        "She named her niece in her last will and testament.",
+        "The lawyer prepared a testament setting out how the estate should be divided."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "renal",
+      "key": "kidneys",
+      "partOfSpeech": "adjective",
+      "definition": "Relating to the kidneys, the organs that remove waste from the blood and make urine.",
+      "examples": [
+        "The tests showed a decline in renal function.",
+        "The renal artery carries blood to the kidney."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "pulmonary",
+      "key": "lungs",
+      "partOfSpeech": "adjective",
+      "definition": "Relating to the lungs.",
+      "examples": [
+        "The doctor measured the patient's pulmonary function.",
+        "The pulmonary artery carries blood from the heart towards the lungs."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "median",
+      "key": "middle-value",
+      "partOfSpeech": "noun",
+      "definition": "The middle number in a sorted set of numbers, or the average of the two middle numbers when the set has an even number of values.",
+      "examples": [
+        "The median of two, five, and nine is five.",
+        "One very high salary can raise the average without changing the median."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "metabolic",
+      "key": "body-chemical-processes",
+      "partOfSpeech": "adjective",
+      "definition": "Relating to the chemical processes that living things use to maintain life, including getting and using energy.",
+      "examples": [
+        "Exercise changes the body's metabolic demands.",
+        "The study measured the metabolic rate of resting animals."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "antigen",
+      "key": "immune-target",
+      "partOfSpeech": "noun",
+      "definition": "A substance or structure that the immune system can recognise, often causing it to produce a response.",
+      "examples": [
+        "The antibody binds to a particular antigen on the virus.",
+        "The test looks for a bacterial antigen in the sample."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "carcinoma",
+      "key": "lining-cell-cancer",
+      "partOfSpeech": "noun",
+      "definition": "A cancer that starts in cells covering the outside of the body or lining its organs.",
+      "examples": [
+        "The biopsy showed that the growth was a carcinoma.",
+        "Some types of skin cancer are forms of carcinoma."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "lesion",
+      "key": "damaged-tissue",
+      "partOfSpeech": "noun",
+      "definition": "An area of tissue that has been damaged or changed by disease or injury.",
+      "examples": [
+        "The scan showed a small lesion in the liver.",
+        "The doctor examined the skin lesion under a bright light."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "litigation",
+      "key": "court-dispute",
+      "partOfSpeech": "noun",
+      "definition": "The process of taking a legal dispute to court.",
+      "examples": [
+        "Both sides wanted to avoid expensive litigation.",
+        "The company faced litigation over the broken contract."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "retrieval",
+      "key": "getting-stored-data",
+      "partOfSpeech": "noun",
+      "definition": "The process of finding and getting information that has been stored.",
+      "examples": [
+        "The index makes document retrieval faster.",
+        "The team tested data retrieval after restoring the backup."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "basal",
+      "key": "at-the-base",
+      "partOfSpeech": "adjective",
+      "definition": "Located at or connected with the base of something.",
+      "examples": [
+        "The plant has a ring of basal leaves close to the ground.",
+        "The microscope showed damage to the basal layer of the skin."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "ordinance",
+      "key": "local-law",
+      "partOfSpeech": "noun",
+      "definition": "A law or rule made by a local government.",
+      "examples": [
+        "The city passed an ordinance limiting late-night noise.",
+        "A local ordinance requires shops to keep the pavement clear."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "integer",
+      "key": "whole-number",
+      "partOfSpeech": "noun",
+      "definition": "A number with no fractional part, such as a negative whole number, zero, or a positive whole number.",
+      "examples": [
+        "The value must be an integer, so three point five is not allowed.",
+        "Zero is an integer, but one half is not."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "substantive",
+      "key": "rights-and-duties",
+      "partOfSpeech": "adjective",
+      "definition": "In law, dealing with people's rights and duties rather than the procedures used to enforce them.",
+      "examples": [
+        "Substantive law defines which acts count as crimes.",
+        "The course compares substantive rules with court procedures."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "cervical",
+      "key": "neck",
+      "partOfSpeech": "adjective",
+      "definition": "Relating to the neck.",
+      "examples": [
+        "The cervical spine supports the head.",
+        "The scan showed an injury to a cervical vertebra."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "affinity",
+      "key": "chemical-attraction",
+      "partOfSpeech": "noun",
+      "definition": "The tendency of one substance to bind to another.",
+      "examples": [
+        "Haemoglobin has a strong affinity for oxygen.",
+        "The drug has a high affinity for this receptor."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "impairment",
+      "key": "reduced-function",
+      "partOfSpeech": "noun",
+      "definition": "A loss or reduction of the ability of a body part or mental function to work normally.",
+      "examples": [
+        "The school provides support for pupils with hearing impairment.",
+        "The test checks for signs of memory impairment."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "repression",
+      "key": "forceful-control",
+      "partOfSpeech": "noun",
+      "definition": "The use of force or severe restrictions to stop people expressing ideas or opposing those in power.",
+      "examples": [
+        "The report described the repression of peaceful protests.",
+        "Many writers left the country during a period of political repression."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "proximal",
+      "key": "near-attachment",
+      "partOfSpeech": "adjective",
+      "definition": "Closer to the point where a body part is attached or begins.",
+      "examples": [
+        "The shoulder is proximal to the elbow.",
+        "The fracture was near the proximal end of the bone."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "localized",
+      "key": "limited-area",
+      "partOfSpeech": "adjective",
+      "definition": "Limited to a small or particular area.",
+      "examples": [
+        "The damage was localized to one corner of the roof.",
+        "The infection remained localized around the cut."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "cubic",
+      "key": "third-power",
+      "partOfSpeech": "adjective",
+      "definition": "In mathematics, involving a number or variable raised to the third power.",
+      "examples": [
+        "A cubic equation contains a term with the variable raised to the third power.",
+        "The graph of a cubic function can have two turning points."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "caste",
+      "key": "insect-group",
+      "partOfSpeech": "noun",
+      "definition": "A group of social insects with a particular role or body form within a colony.",
+      "examples": [
+        "The worker caste gathers food for the ant colony.",
+        "The soldier caste has larger jaws than the other ants."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "adjuration",
+      "key": "solemn-appeal",
+      "partOfSpeech": "noun",
+      "definition": "A serious and urgent request asking someone to do something.",
+      "examples": [
+        "The speaker ended with an adjuration to protect the children.",
+        "His adjuration to tell the truth moved the witness."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "bulge",
+      "key": "outward-swelling",
+      "partOfSpeech": "noun",
+      "definition": "A rounded part that sticks out from a surface.",
+      "examples": [
+        "The keys made a small bulge in his pocket.",
+        "The Earth has a slight bulge around the equator."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "psychiatrist",
+      "key": "mental-health-doctor",
+      "partOfSpeech": "noun",
+      "definition": "A medical doctor who specialises in diagnosing and treating mental health conditions.",
+      "examples": [
+        "The psychiatrist discussed treatment options with the patient.",
+        "Her doctor referred her to a psychiatrist for further assessment."
+      ],
+      "synonyms": [],
+      "topics": [
+        "medicine"
+      ]
+    },
+    {
+      "headword": "parade",
+      "key": "public-procession",
+      "partOfSpeech": "noun",
+      "definition": "An organised group of people or vehicles moving through a public place, often as part of a celebration.",
+      "examples": [
+        "Crowds lined the street to watch the parade.",
+        "A marching band led the parade through the town."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "turbid",
+      "key": "cloudy-liquid",
+      "partOfSpeech": "adjective",
+      "definition": "Describing a liquid that is cloudy because small particles are mixed into it.",
+      "examples": [
+        "Heavy rain made the river water turbid.",
+        "The sample became turbid when fine clay was stirred into it."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "demoralize",
+      "key": "lose-confidence",
+      "partOfSpeech": "verb",
+      "definition": "To make someone lose confidence, hope, or the desire to keep trying.",
+      "examples": [
+        "Repeated failures can demoralize a team.",
+        "The manager feared that more job cuts would demoralize the staff."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "hull",
+      "key": "ship-body",
+      "partOfSpeech": "noun",
+      "definition": "The main outer body of a ship or boat, which keeps water out and helps it float.",
+      "examples": [
+        "The boat struck a rock and damaged its hull.",
+        "Workers inspected the hull for cracks."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "cheesy",
+      "key": "tasteless-style",
+      "partOfSpeech": "adjective",
+      "definition": "Informally, too sentimental or lacking good taste in a way that seems cheap or silly.",
+      "examples": [
+        "The film ended with a cheesy love song.",
+        "He made a cheesy joke that caused everyone to groan."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "aboral",
+      "key": "away-from-mouth",
+      "partOfSpeech": "adjective",
+      "definition": "Located away from or opposite the mouth of an animal.",
+      "examples": [
+        "The upper surface of a starfish is its aboral surface.",
+        "The researcher examined the aboral side of the animal."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "accretion",
+      "key": "gradual-build-up",
+      "partOfSpeech": "noun",
+      "definition": "Gradual growth as more material is added to the outside of something.",
+      "examples": [
+        "The island grew through the accretion of sand along its shore.",
+        "The planet formed by the accretion of smaller pieces of matter."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "actual possession",
+      "key": "direct-control",
+      "partOfSpeech": "noun",
+      "definition": "In law, direct physical control of an object or property.",
+      "examples": [
+        "The keys were in the tenant's actual possession.",
+        "The court asked whether the defendant had actual possession of the goods."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "attorney general",
+      "key": "chief-law-officer",
+      "partOfSpeech": "noun",
+      "definition": "The main legal officer of a country or state, whose exact duties depend on its laws.",
+      "examples": [
+        "The attorney general announced an investigation into the company.",
+        "The state attorney general challenged the new rule in court."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "average out",
+      "key": "reach-average",
+      "partOfSpeech": "verb",
+      "definition": "To produce a particular average when several amounts are considered together.",
+      "examples": [
+        "The weekly costs average out at about fifty pounds.",
+        "Some trips are longer, but they average out at two hours."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "brachiate",
+      "key": "swing-by-arms",
+      "partOfSpeech": "verb",
+      "definition": "To move through trees by hanging from the arms and swinging from one support to another.",
+      "examples": [
+        "Gibbons brachiate between branches high above the ground.",
+        "The animal can brachiate across a wide gap using its long arms."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "bring around",
+      "key": "persuade",
+      "partOfSpeech": "verb",
+      "definition": "To persuade someone to change their opinion or agree with you.",
+      "examples": [
+        "We hope to bring around the few members who still oppose the plan.",
+        "The clear evidence helped bring around the remaining doubters."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "capitalization",
+      "key": "capital-letters",
+      "partOfSpeech": "noun",
+      "definition": "The use of capital letters in writing.",
+      "examples": [
+        "Check the capitalization of names in your essay.",
+        "The editor corrected the capitalization of the title."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "come up",
+      "key": "arise",
+      "partOfSpeech": "verb",
+      "definition": "To appear or become a subject that needs attention.",
+      "examples": [
+        "The issue may come up at tomorrow's meeting.",
+        "Please call me if any problems come up."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "connivance",
+      "key": "knowing-cooperation",
+      "partOfSpeech": "noun",
+      "definition": "Secret help or deliberate failure to stop something wrong, even though you know it is happening.",
+      "examples": [
+        "The goods were stolen with the connivance of a warehouse employee.",
+        "The fraud continued because of the manager's connivance."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "counterclaim",
+      "key": "opposing-legal-claim",
+      "partOfSpeech": "noun",
+      "definition": "A legal claim made against someone who has already brought a claim against you.",
+      "examples": [
+        "The builder filed a counterclaim for unpaid work.",
+        "The court considered both the original claim and the counterclaim."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "cybernate",
+      "key": "computer-control",
+      "partOfSpeech": "verb",
+      "definition": "To control a process or operation by computer.",
+      "examples": [
+        "The engineers planned to cybernate the assembly process.",
+        "The factory decided to cybernate the control of its machines."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "deceleration",
+      "key": "slowing-down",
+      "partOfSpeech": "noun",
+      "definition": "A reduction in speed.",
+      "examples": [
+        "The passengers felt a sudden deceleration when the driver braked.",
+        "The test measured the car's deceleration on a wet road."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "deliverable",
+      "key": "project-output",
+      "partOfSpeech": "noun",
+      "definition": "A specific item or result that a project must produce.",
+      "examples": [
+        "The first deliverable is a working version of the app.",
+        "Each deliverable has a deadline and an acceptance check."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "distend",
+      "key": "swell-out",
+      "partOfSpeech": "verb",
+      "definition": "To swell or make something swell, usually because of pressure from inside.",
+      "examples": [
+        "Gas can distend the stomach.",
+        "Too much air will distend the thin rubber bag."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "downy",
+      "key": "soft-hairs",
+      "partOfSpeech": "adjective",
+      "definition": "Covered with very soft, fine feathers or hairs.",
+      "examples": [
+        "The chick had a covering of downy feathers.",
+        "The plant's young leaves felt soft and downy."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "enthalpy",
+      "key": "energy-quantity",
+      "partOfSpeech": "noun",
+      "definition": "An energy quantity equal to a system's internal energy plus its pressure multiplied by its volume.",
+      "examples": [
+        "The engineer used enthalpy values to compare the steam before and after heating.",
+        "For this calculation, enthalpy equals internal energy plus pressure times volume."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "factor in",
+      "key": "include-in-calculation",
+      "partOfSpeech": "verb",
+      "definition": "To include something when making a calculation, plan, or decision.",
+      "examples": [
+        "Remember to factor in the cost of delivery.",
+        "We need to factor in extra time for traffic."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "fingertip",
+      "key": "finger-end",
+      "partOfSpeech": "noun",
+      "definition": "The end part of a finger, especially the sensitive pad on the inner side.",
+      "examples": [
+        "She touched the screen with her fingertip.",
+        "A small cut on his fingertip made typing uncomfortable."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "interim",
+      "key": "temporary",
+      "partOfSpeech": "adjective",
+      "definition": "Lasting for a limited time until a permanent arrangement is made.",
+      "examples": [
+        "The school appointed an interim head teacher.",
+        "They reached an interim agreement while talks continued."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "iterate",
+      "key": "repeat-process",
+      "partOfSpeech": "verb",
+      "definition": "In computing, to go through items in a group one at a time.",
+      "examples": [
+        "The program will iterate over the rows in the table.",
+        "We can iterate through the list to count the empty entries."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "laterally",
+      "key": "sideways",
+      "partOfSpeech": "adverb",
+      "definition": "Towards, from, or along the side.",
+      "examples": [
+        "The crab moved laterally across the sand.",
+        "The load shifted laterally when the truck turned."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "layover",
+      "key": "travel-stop",
+      "partOfSpeech": "noun",
+      "definition": "A short stay at an intermediate place during a journey, often while waiting for another flight.",
+      "examples": [
+        "We had a three-hour layover in Singapore.",
+        "The long layover gave us time to eat before the next flight."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "mass energy",
+      "key": "energy-of-mass",
+      "partOfSpeech": "noun",
+      "definition": "The energy that an object has because of its mass, even when the object is at rest.",
+      "examples": [
+        "The physicist calculated the mass energy of a single electron.",
+        "To find the mass energy of a particle at rest, multiply its mass by the speed of light squared."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "moot",
+      "key": "no-practical-effect",
+      "partOfSpeech": "adjective",
+      "definition": "No longer important to decide because circumstances have changed.",
+      "examples": [
+        "After the event was cancelled, the question of tickets became moot.",
+        "The new agreement made the earlier dispute moot."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "navel",
+      "key": "belly-button",
+      "partOfSpeech": "noun",
+      "definition": "The small mark on the front of the belly where the cord connecting a baby to its mother was attached before birth.",
+      "examples": [
+        "The scar was just above her navel.",
+        "The doctor examined the skin around the baby's navel."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "noncritical",
+      "key": "not-essential",
+      "partOfSpeech": "adjective",
+      "definition": "Not essential to the main purpose or operation of something.",
+      "examples": [
+        "The update postponed several noncritical tasks.",
+        "The team can replace the noncritical parts later."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "obligate",
+      "key": "require",
+      "partOfSpeech": "verb",
+      "definition": "To make someone legally or morally required to do something.",
+      "examples": [
+        "The contract will obligate the seller to repair the roof.",
+        "Accepting the grant does not obligate you to work for the sponsor."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "outflow",
+      "key": "flowing-out",
+      "partOfSpeech": "noun",
+      "definition": "The movement of liquid, money, or something else out of a place.",
+      "examples": [
+        "The pipe carries the outflow from the tank.",
+        "The report showed a large outflow of money from the fund."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "ping",
+      "key": "brief-message",
+      "partOfSpeech": "verb",
+      "definition": "Informally, to send someone a short message, usually to get their attention or ask a question.",
+      "examples": [
+        "Ping me when the file is ready.",
+        "I will ping the designer to ask about the new icon."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "plainly",
+      "key": "clearly",
+      "partOfSpeech": "adverb",
+      "definition": "In a way that is clear and easy to see or understand.",
+      "examples": [
+        "She stated plainly that the deadline would not change.",
+        "The damage was plainly visible in the photograph."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "quantum jump",
+      "key": "sudden-state-change",
+      "partOfSpeech": "noun",
+      "definition": "A sudden change of a quantum system from one allowed state to another, such as between energy levels.",
+      "examples": [
+        "The atom made a quantum jump to a lower energy level.",
+        "A detector recorded the light associated with the quantum jump."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "re-examine",
+      "key": "inspect-again",
+      "partOfSpeech": "verb",
+      "definition": "To look at or consider something again, often to check an earlier conclusion.",
+      "examples": [
+        "The police will re-examine the evidence.",
+        "We need to re-examine our plan after the budget cut."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "rebate",
+      "key": "money-returned",
+      "partOfSpeech": "noun",
+      "definition": "Money returned to someone after a payment, often as part of a discount or tax adjustment.",
+      "examples": [
+        "The supplier offered a rebate after we bought the equipment.",
+        "She received a tax rebate because she had paid too much."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "restate",
+      "key": "say-again",
+      "partOfSpeech": "verb",
+      "definition": "To say something again, often more clearly or using different words.",
+      "examples": [
+        "Could you restate the question in simpler language?",
+        "The final paragraph should restate the main argument."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "return ticket",
+      "key": "out-and-back-ticket",
+      "partOfSpeech": "noun",
+      "definition": "A ticket that pays for travel to a place and back again.",
+      "examples": [
+        "A return ticket costs less than two separate single tickets.",
+        "I bought a return ticket from London to York."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "round trip",
+      "key": "out-and-back-journey",
+      "partOfSpeech": "noun",
+      "definition": "A journey to a place and back to where you started.",
+      "examples": [
+        "The round trip to the village took four hours.",
+        "We drove two hundred kilometres on the round trip."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "sequester",
+      "key": "capture-and-store",
+      "partOfSpeech": "verb",
+      "definition": "To capture or separate a substance and keep it stored away from its surroundings.",
+      "examples": [
+        "Trees sequester carbon as they grow.",
+        "The project aims to sequester carbon dioxide deep underground."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "soft copy",
+      "key": "electronic-document",
+      "partOfSpeech": "noun",
+      "definition": "An electronic version of a document that can be viewed or stored on a computer or other device.",
+      "examples": [
+        "Please email me a soft copy of the report.",
+        "I kept a soft copy on my laptop instead of printing it."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "stillness",
+      "key": "no-movement",
+      "partOfSpeech": "noun",
+      "definition": "The state of having little or no movement.",
+      "examples": [
+        "The stillness of the lake made the mountain's reflection clear.",
+        "A sudden movement broke the stillness of the room."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "stopover",
+      "key": "journey-break",
+      "partOfSpeech": "noun",
+      "definition": "A stay at a place during a journey before continuing to the final destination.",
+      "examples": [
+        "We planned a two-day stopover in Tokyo.",
+        "The stopover gave us a chance to visit relatives."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "substantially",
+      "key": "considerably",
+      "partOfSpeech": "adverb",
+      "definition": "By a large amount or to a large degree.",
+      "examples": [
+        "The repairs cost substantially more than we expected.",
+        "The new method reduced processing time substantially."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "tail end",
+      "key": "last-part",
+      "partOfSpeech": "noun",
+      "definition": "The final part of something.",
+      "examples": [
+        "We arrived at the tail end of the meeting.",
+        "The shops were quiet at the tail end of the holiday season."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "tincture",
+      "key": "alcohol-extract",
+      "partOfSpeech": "noun",
+      "definition": "A liquid made by dissolving or soaking a substance in alcohol, often to extract substances from a plant.",
+      "examples": [
+        "The laboratory prepared a tincture from the dried leaves.",
+        "The label stated the alcohol content of the tincture."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "trial judge",
+      "key": "judge-at-trial",
+      "partOfSpeech": "noun",
+      "definition": "The judge who is responsible for conducting a trial in court.",
+      "examples": [
+        "The trial judge explained the legal rules to the jury.",
+        "The trial judge ruled that the document could be used as evidence."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "argue",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To give reasons for or against an idea.",
+      "examples": [
+        "I would argue that the cheaper route is safer.",
+        "Both sides had a chance to argue their case."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "newspaper",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A publication that regularly reports the news, in print or online.",
+      "examples": [
+        "The local newspaper reported the closure of the bridge.",
+        "I read the newspaper on the train."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "everybody",
+      "key": "primary-use",
+      "partOfSpeech": "pronoun",
+      "definition": "Every person in a group.",
+      "examples": [
+        "Does everybody have a copy of the map?",
+        "The bus waited until everybody was seated."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "afternoon",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The part of the day between noon and evening.",
+      "examples": [
+        "We spent the afternoon at the beach.",
+        "My train leaves at three in the afternoon."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "dollar",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A unit of money used in the United States, Canada, Australia and several other countries.",
+      "examples": [
+        "Each ticket costs one dollar.",
+        "I found a dollar in my coat pocket."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "taxi",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A car with a driver you pay to take you where you want to go.",
+      "examples": [
+        "We took a taxi to the airport.",
+        "Can you call a taxi for six o'clock?"
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "quick",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Taking very little time.",
+      "examples": [
+        "We had a quick lunch before the meeting.",
+        "Thanks for your quick reply."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "football",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A game in which two teams try to kick a ball into the other team's goal, also called soccer.",
+      "examples": [
+        "They played football in the park after school.",
+        "Our school football team won the cup."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "neighbor",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "Someone who lives near you.",
+      "examples": [
+        "Our neighbor offered to water the plants.",
+        "A new neighbor moved in next door."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "studio",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A room or building where music or other sounds are recorded.",
+      "examples": [
+        "The band spent a week in the studio.",
+        "We hired a recording studio for the afternoon."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "friendly",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Kind and pleasant towards other people.",
+      "examples": [
+        "The staff were friendly and helpful.",
+        "A friendly smile put me at ease."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "permit",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "An official document that gives you permission to do something.",
+      "examples": [
+        "You need a permit to park here.",
+        "My work permit expires in June."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "investor",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A person or organisation that puts money into something in the hope of making a profit.",
+      "examples": [
+        "The company found an investor to fund its expansion.",
+        "An investor bought a small share of the business."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "engine",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A machine that produces power to make something move.",
+      "examples": [
+        "The car engine would not start.",
+        "She turned off the engine before getting out."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "honor",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A reason to feel proud because you have been chosen for something special.",
+      "examples": [
+        "It was an honor to represent my school.",
+        "She had the honor of opening the new library."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "discount",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A reduction in the usual price.",
+      "examples": [
+        "Students get a discount on train tickets.",
+        "The shop offered a ten percent discount."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "voter",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "Someone who votes or has the right to vote in an election.",
+      "examples": [
+        "Each voter can choose one candidate.",
+        "She registered as a voter last month."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "producer",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A person or company that grows or makes something to sell.",
+      "examples": [
+        "The farm is a major producer of milk.",
+        "We buy the oil directly from a local producer."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "politician",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "Someone who works in politics, especially as an elected representative.",
+      "examples": [
+        "The politician answered questions about housing.",
+        "She worked as a teacher before becoming a politician."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "hi",
+      "key": "primary-use",
+      "partOfSpeech": "interjection",
+      "definition": "An informal word used to greet someone.",
+      "examples": [
+        "Hi, how was your journey?",
+        "I stopped to say hi to a friend."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "effectively",
+      "key": "primary-use",
+      "partOfSpeech": "adverb",
+      "definition": "In a way that achieves the result you want.",
+      "examples": [
+        "This filter removes dust very effectively.",
+        "The team worked together effectively despite the delay."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "discipline",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The ability to make yourself do what you need to do, even when it is difficult.",
+      "examples": [
+        "Learning a language takes patience and discipline.",
+        "She had the discipline to practise every morning."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "negotiation",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A discussion in which people try to reach an agreement.",
+      "examples": [
+        "The price is open to negotiation.",
+        "After weeks of negotiation, both sides accepted the deal."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "defend",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To protect someone or something from harm.",
+      "examples": [
+        "The shell helps defend the turtle from predators.",
+        "Some birds defend their nests by making loud calls."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "nearby",
+      "key": "primary-use",
+      "partOfSpeech": "adverb",
+      "definition": "A short distance away.",
+      "examples": [
+        "Is there a pharmacy nearby?",
+        "My grandparents live nearby, so we visit often."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "manufacturer",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A company that makes goods, usually in a factory.",
+      "examples": [
+        "The manufacturer replaced the faulty battery.",
+        "We ordered these parts directly from the manufacturer."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "breathe",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To take air into your lungs and let it out again.",
+      "examples": [
+        "Open the window so we can breathe more easily.",
+        "It was hard to breathe in the smoky room."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "update",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To change something so it includes the latest information.",
+      "examples": [
+        "Please update your address before placing an order.",
+        "I need to update the timetable after the route change."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "plot",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The main events in a story and how they fit together.",
+      "examples": [
+        "The plot follows two sisters looking for their father.",
+        "I enjoyed the film despite its predictable plot."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "integrate",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To combine things so that they work together as a whole.",
+      "examples": [
+        "The school plans to integrate music into science lessons.",
+        "Can we integrate the new calendar with our existing software?"
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "unemployment",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The situation in which people who want jobs cannot find work.",
+      "examples": [
+        "Unemployment rose after the factory closed.",
+        "The government announced a plan to reduce youth unemployment."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "dominate",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To have more power or influence than others in a situation.",
+      "examples": [
+        "Two companies dominate the local market.",
+        "Do not let one person dominate the discussion."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "retirement",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The time when someone stops working, usually because of their age.",
+      "examples": [
+        "She plans to travel after retirement.",
+        "He started saving for retirement in his twenties."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "tooth",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "One of the hard white parts in your mouth that you use to bite and chew.",
+      "examples": [
+        "The child lost her first tooth yesterday.",
+        "I chipped a tooth on a hard sweet."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "arrival",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The act of reaching a place.",
+      "examples": [
+        "We called home on arrival at the hotel.",
+        "Bad weather delayed the arrival of our train."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "mood",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The way someone feels at a particular time.",
+      "examples": [
+        "The good news put me in a cheerful mood.",
+        "He was in no mood to talk."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "coverage",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The way a subject or event is reported in the news.",
+      "examples": [
+        "The election received extensive media coverage.",
+        "We watched live coverage of the race."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "crew",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The people who work together on a ship or aircraft.",
+      "examples": [
+        "The cabin crew helped passengers find their seats.",
+        "The captain thanked the crew for their hard work."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "truck",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A large road vehicle used to carry goods.",
+      "examples": [
+        "A truck delivered the building materials.",
+        "We loaded the furniture onto the truck."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "fascinate",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To interest someone so much that they want to learn more.",
+      "examples": [
+        "Old maps fascinate me because they show how cities change.",
+        "The colours of butterflies never cease to fascinate her."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "guilty",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Responsible for a crime or wrongdoing.",
+      "examples": [
+        "The jury found him guilty of theft.",
+        "She pleaded guilty to the charge."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "mom",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "An informal word for your mother, especially in American English.",
+      "examples": [
+        "My mom taught me to swim.",
+        "I called my mom after the interview."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "obligation",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "Something you must do because of a rule, promise or duty.",
+      "examples": [
+        "The company has a legal obligation to protect customer data.",
+        "You can try the service without any obligation to buy."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "initially",
+      "key": "primary-use",
+      "partOfSpeech": "adverb",
+      "definition": "At the beginning, before something changed.",
+      "examples": [
+        "The shop initially sold only books.",
+        "I was initially nervous but soon felt at home."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "constantly",
+      "key": "primary-use",
+      "partOfSpeech": "adverb",
+      "definition": "All the time or very often.",
+      "examples": [
+        "The price of fuel is constantly changing.",
+        "My phone was constantly ringing during lunch."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "badly",
+      "key": "primary-use",
+      "partOfSpeech": "adverb",
+      "definition": "In a way that is poor or unsuccessful.",
+      "examples": [
+        "Our team played badly in the first half.",
+        "The report was so badly written that I had to read it twice."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "furniture",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "Items such as tables, beds and chairs that people use in a room.",
+      "examples": [
+        "We moved the furniture to paint the walls.",
+        "The flat came with very little furniture."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "demonstration",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "An event where someone shows how something works.",
+      "examples": [
+        "The chef gave a demonstration of how to make pasta.",
+        "We watched a live demonstration of the new machine."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "adviser",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "Someone whose job is to give advice on a particular subject.",
+      "examples": [
+        "A careers adviser helped me choose a course.",
+        "Ask your academic adviser about the entry requirements."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "competitor",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A person or business trying to succeed against others in the same market or contest.",
+      "examples": [
+        "Our closest competitor has cut its prices.",
+        "Every competitor must finish the course before sunset."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "vegetable",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A plant or part of a plant, such as a carrot or cabbage, eaten as food.",
+      "examples": [
+        "Which vegetable would you like with your rice?",
+        "A carrot is a root vegetable."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "pink",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Having a colour between red and white.",
+      "examples": [
+        "The sky turned pink at sunset.",
+        "She wore a pale pink scarf."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "vice",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A bad habit that someone enjoys despite knowing it may harm them.",
+      "examples": [
+        "He gave up smoking but kept one vice, gambling.",
+        "Staying up too late is my one remaining vice."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "bloody",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Covered or stained with blood.",
+      "examples": [
+        "He held a cloth against his bloody nose.",
+        "The nurse replaced the bloody bandage."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "briefly",
+      "key": "primary-use",
+      "partOfSpeech": "adverb",
+      "definition": "For a short time.",
+      "examples": [
+        "We spoke briefly after the lecture.",
+        "The sun appeared briefly between the clouds."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "disturb",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To interrupt someone who is working, resting or sleeping.",
+      "examples": [
+        "Please do not disturb the baby.",
+        "I switched off my phone so it would not disturb anyone."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "dealer",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "Someone who buys and sells a particular type of goods.",
+      "examples": [
+        "We bought the car from a local dealer.",
+        "An art dealer helped her sell the painting."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "burden",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A responsibility or problem that is difficult to deal with.",
+      "examples": [
+        "High rent is a heavy burden for many families.",
+        "Sharing the work eased the burden on the team."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "shareholder",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A person or organisation that owns part of a company through shares.",
+      "examples": [
+        "Each shareholder received a copy of the annual report.",
+        "The bank became the company's largest shareholder."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "involvement",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The act of taking part in an activity or event.",
+      "examples": [
+        "Parents welcomed the chance for greater involvement in school life.",
+        "She denied any involvement in the decision."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "digital",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Using information stored or processed as numbers, usually by a computer.",
+      "examples": [
+        "We keep a digital copy of every invoice.",
+        "The camera saves photos as digital files."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "characterize",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To describe the main qualities of someone or something.",
+      "examples": [
+        "How would you characterize the mood of the crowd?",
+        "It would be unfair to characterize the whole project as a failure."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "exact",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Correct in every detail.",
+      "examples": [
+        "I cannot remember the exact date.",
+        "Please give me the exact address."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "spin",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To turn quickly around a central point.",
+      "examples": [
+        "The wheels began to spin on the ice.",
+        "Watch the dancer spin on one foot."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "infant",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A baby or very young child.",
+      "examples": [
+        "The infant fell asleep in her arms.",
+        "The clinic checks each infant's weight."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "specialize",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To focus your work or studies on one particular subject.",
+      "examples": [
+        "She wants to specialize in children's literature.",
+        "These engineers specialize in bridge design."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "virus",
+      "key": "infectious-agent",
+      "partOfSpeech": "noun",
+      "definition": "A tiny infectious agent that makes copies of itself inside living cells.",
+      "examples": [
+        "A virus caused the illness.",
+        "The immune system recognised the virus."
+      ],
+      "synonyms": [],
+      "topics": [
+        "medicine"
+      ]
+    },
+    {
+      "headword": "keen",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Very interested in or eager to do something.",
+      "examples": [
+        "She is keen to learn Italian.",
+        "My brother is a keen gardener."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "preference",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A stronger liking for one thing than for another.",
+      "examples": [
+        "Do you have a preference for a window or aisle seat?",
+        "She expressed a preference for the earlier train."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "counsel",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "Advice about what to do, especially in a difficult situation.",
+      "examples": [
+        "She sought counsel from a trusted friend.",
+        "His wise counsel helped us resolve the dispute."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "counter",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A long flat surface where customers are served in a shop or office.",
+      "examples": [
+        "Please pay at the counter.",
+        "The clerk placed my receipt on the counter."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "impressive",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Making you admire something because it is unusually good or skilful.",
+      "examples": [
+        "The team achieved an impressive result.",
+        "Her command of three languages was impressive."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "coal",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A hard black or brown material dug from the ground and burned for fuel.",
+      "examples": [
+        "The power station used to burn coal.",
+        "Miners carried coal out of the tunnel."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "illustration",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A picture that helps explain or decorate a text.",
+      "examples": [
+        "The book includes an illustration of the human heart.",
+        "Look at the illustration beside the instructions."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "buyer",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A person or organisation that buys something.",
+      "examples": [
+        "The buyer asked to see the house again.",
+        "We finally found a buyer for our old car."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "rail",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "One of the long metal bars on which train wheels run.",
+      "examples": [
+        "Workers replaced a damaged rail near the station.",
+        "The train stopped after a crack was found in the rail."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "roughly",
+      "key": "primary-use",
+      "partOfSpeech": "adverb",
+      "definition": "Approximately, without giving an exact amount.",
+      "examples": [
+        "The walk takes roughly twenty minutes.",
+        "The two bags weigh roughly the same."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "genetic",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Connected with genes, which carry information passed from parents to their children.",
+      "examples": [
+        "Eye colour is influenced by genetic factors.",
+        "The twins share much of their genetic information."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "embrace",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To hold someone closely in your arms, often to show affection.",
+      "examples": [
+        "She opened her arms to embrace her daughter.",
+        "We watched the two old friends embrace."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "publisher",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A person or company that prepares books or other material for the public.",
+      "examples": [
+        "The author sent her manuscript to a publisher.",
+        "The publisher agreed to print another edition."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "deficit",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The amount by which spending is greater than income.",
+      "examples": [
+        "The club ended the year with a small deficit.",
+        "The council cut costs to reduce its budget deficit."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "injure",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To cause physical harm to someone.",
+      "examples": [
+        "A fall from this height could injure a child.",
+        "Did you injure your ankle during the race?"
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "twist",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To turn something around, often while holding one end still.",
+      "examples": [
+        "Twist the cap to open the bottle.",
+        "Twist the two wires together gently."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "disagree",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To have a different opinion from someone else.",
+      "examples": [
+        "We disagree about the best way to solve the problem.",
+        "I disagree with your conclusion."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "mixture",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "Two or more things combined together.",
+      "examples": [
+        "Stir the mixture until it is smooth.",
+        "The soil is a mixture of sand and clay."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "dramatically",
+      "key": "primary-use",
+      "partOfSpeech": "adverb",
+      "definition": "In a large or striking way.",
+      "examples": [
+        "Ticket prices fell dramatically after the holiday.",
+        "The town has changed dramatically since I lived there."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "shelf",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A flat board used to hold books or other objects.",
+      "examples": [
+        "The cups are on the top shelf.",
+        "I put the book back on the shelf."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "abortion",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A medical procedure or treatment that ends a pregnancy.",
+      "examples": [
+        "The clinic provides abortion care.",
+        "The report examined access to abortion services."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "curious",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Wanting to find out more about something.",
+      "examples": [
+        "I was curious about the old building.",
+        "The children were curious to see what was inside."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "pot",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A deep container used for cooking.",
+      "examples": [
+        "The soup is simmering in a large pot.",
+        "Fill the pot with cold water."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "cow",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "An adult female animal of the cattle family.",
+      "examples": [
+        "The cow stood beside her calf.",
+        "A farmer was milking a cow in the barn."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "whilst",
+      "key": "primary-use",
+      "partOfSpeech": "conjunction",
+      "definition": "A word used especially in British English to mean during the time that something happens.",
+      "examples": [
+        "Please wait here whilst I check your booking.",
+        "She listened to music whilst she cooked."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "potentially",
+      "key": "primary-use",
+      "partOfSpeech": "adverb",
+      "definition": "Possibly, if certain conditions are met.",
+      "examples": [
+        "The discovery could potentially save lives.",
+        "The test revealed a potentially serious problem."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "pride",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A feeling of satisfaction about something you or someone close to you has done.",
+      "examples": [
+        "She took pride in her work.",
+        "His face shone with pride as his son collected the award."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "inquiry",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A request for information.",
+      "examples": [
+        "Thank you for your inquiry about the course.",
+        "I made an inquiry at the ticket office."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "neglect",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To fail to give someone or something the care or attention they need.",
+      "examples": [
+        "Do not neglect your health during exams.",
+        "Busy managers sometimes neglect the needs of new staff."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "jail",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A place where people are held while waiting for trial or serving a sentence.",
+      "examples": [
+        "He spent six months in jail.",
+        "Her lawyer visited her in jail."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "piano",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A large musical instrument with keys that make small hammers strike strings.",
+      "examples": [
+        "She played the piano at the concert.",
+        "The old piano needs tuning."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "ski",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To move over snow on long narrow pieces of equipment attached to your boots.",
+      "examples": [
+        "We learned to ski on a gentle slope.",
+        "Can you ski down that hill?"
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "bless",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To ask for God's help or protection for someone or something.",
+      "examples": [
+        "Our neighbours asked the priest to bless their new home.",
+        "May God bless you and your family."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "airline",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A company that carries passengers or goods by plane.",
+      "examples": [
+        "The airline cancelled our flight because of fog.",
+        "Which airline are you flying with?"
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "racial",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Connected with the way people are grouped or treated according to their race.",
+      "examples": [
+        "The law bans racial discrimination at work.",
+        "Students discussed racial equality in class."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "stimulate",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To cause something to become more active or to grow.",
+      "examples": [
+        "The teacher used pictures to stimulate discussion.",
+        "Lower prices may stimulate demand."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "stair",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "One of the steps used to go up or down between floors.",
+      "examples": [
+        "The bottom stair creaks when I step on it.",
+        "She sat on the top stair to tie her shoes."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "romantic",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Showing or creating feelings of love between two people.",
+      "examples": [
+        "They planned a romantic dinner by the sea.",
+        "He wrote her a romantic letter."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "firmly",
+      "key": "primary-use",
+      "partOfSpeech": "adverb",
+      "definition": "With a strong, steady hold or pressure.",
+      "examples": [
+        "Hold the ladder firmly while I climb.",
+        "Press the lid down firmly until it clicks."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "interior",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The inside part of something.",
+      "examples": [
+        "The car has a spacious interior.",
+        "The building's interior was badly damaged by smoke."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "immigrant",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "Someone who has moved to another country to live there.",
+      "examples": [
+        "Her father arrived in Canada as a young immigrant.",
+        "The centre helps each new immigrant find language classes."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "complexity",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The quality of having many connected parts that are hard to understand or manage.",
+      "examples": [
+        "We underestimated the complexity of the task.",
+        "The diagram shows the complexity of the transport network."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "weekly",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Happening once a week or every week.",
+      "examples": [
+        "Our weekly meeting is on Monday.",
+        "The library runs a weekly reading group."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "quietly",
+      "key": "primary-use",
+      "partOfSpeech": "adverb",
+      "definition": "Making very little noise.",
+      "examples": [
+        "She closed the door quietly.",
+        "Please speak quietly while the baby sleeps."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "veteran",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "Someone who has served in the armed forces.",
+      "examples": [
+        "The veteran described his years in the navy.",
+        "A local veteran spoke at the ceremony."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "grammar",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The rules that explain how words change and fit together in a language.",
+      "examples": [
+        "The lesson focused on English grammar.",
+        "I checked my grammar before sending the email."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "reasonably",
+      "key": "primary-use",
+      "partOfSpeech": "adverb",
+      "definition": "To a fairly good or acceptable degree.",
+      "examples": [
+        "The room was reasonably clean.",
+        "We were reasonably confident that the plan would work."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "uncertainty",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A state of not knowing what will happen or what is true.",
+      "examples": [
+        "The delay caused uncertainty about our travel plans.",
+        "There is still uncertainty over the total cost."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "swear",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To make a serious promise that something is true or that you will do something.",
+      "examples": [
+        "I swear I left the keys on the table.",
+        "Witnesses must swear to tell the truth or make a formal promise."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "refugee",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "Someone who has fled their country because of serious danger, such as war or persecution.",
+      "examples": [
+        "She arrived as a refugee after the war began.",
+        "The centre helped a young refugee find a place to live."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "monthly",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Happening or paid once a month.",
+      "examples": [
+        "The club charges a small monthly fee.",
+        "Our monthly newsletter comes out on the first Friday."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "institutional",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Connected with a large organisation and the way it operates.",
+      "examples": [
+        "The university changed its institutional policies.",
+        "The project needs institutional support to continue."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "ownership",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The state or right of having something as your own.",
+      "examples": [
+        "The receipt serves as proof of ownership.",
+        "The business is now under new ownership."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "pale",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Having less colour than usual, especially in the face.",
+      "examples": [
+        "You look pale after that long journey.",
+        "Her face went pale when she heard the news."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "alongside",
+      "key": "primary-use",
+      "partOfSpeech": "preposition",
+      "definition": "Next to someone or something, often facing the same direction.",
+      "examples": [
+        "A narrow path runs alongside the river.",
+        "The boat pulled up alongside the pier."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "darkness",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A state in which there is little or no light.",
+      "examples": [
+        "The power cut left us in darkness.",
+        "My eyes slowly adjusted to the darkness."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "listener",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A person who listens to someone or something.",
+      "examples": [
+        "A radio listener called to request a song.",
+        "A good listener gives others time to finish speaking."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "module",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A separate part of a course that focuses on one subject.",
+      "examples": [
+        "I chose a module on modern poetry.",
+        "The final module includes a short research project."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "autumn",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The season between summer and winter, also called fall.",
+      "examples": [
+        "The leaves turn red in autumn.",
+        "We plan to move house next autumn."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "attachment",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A file sent with an email or other message.",
+      "examples": [
+        "The photograph arrived as an email attachment.",
+        "I forgot to include the attachment in my message."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "grin",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To smile broadly, often showing your teeth.",
+      "examples": [
+        "He began to grin when he saw the surprise.",
+        "I could not help but grin at the joke."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "backpack",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A bag carried on your back with straps over both shoulders.",
+      "examples": [
+        "I packed my lunch in my backpack.",
+        "Her backpack was too heavy for the long walk."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "baggage",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The bags and cases you take with you on a journey.",
+      "examples": [
+        "How much baggage can I take on the flight?",
+        "Our baggage arrived on the next plane."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "boarding",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The process of getting onto a plane, bus, train or ship before it leaves.",
+      "examples": [
+        "Boarding starts thirty minutes before departure.",
+        "Have your ticket ready for boarding."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "boarding pass",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A paper or electronic document that allows you to get on a plane for a particular flight.",
+      "examples": [
+        "I saved my boarding pass on my phone.",
+        "Please show your boarding pass at the gate."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "campsite",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A place where people can put up tents and stay overnight.",
+      "examples": [
+        "The campsite has showers and drinking water.",
+        "We found a quiet campsite near the lake."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "cancellation",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A decision that something planned or booked will no longer happen.",
+      "examples": [
+        "Heavy snow caused the cancellation of our flight.",
+        "The hotel charges a fee for late cancellation."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "check-in",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The process of reporting your arrival at a hotel or confirming that you will take a flight.",
+      "examples": [
+        "Online check-in opens the day before departure.",
+        "The hotel offers early check-in for an extra fee."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "compass",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A device that shows directions, usually with a needle that points north.",
+      "examples": [
+        "We used a compass to find our way through the woods.",
+        "The compass needle pointed north."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "consulate",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "An office abroad where a government helps its citizens and deals with matters such as visas.",
+      "examples": [
+        "She contacted the consulate after losing her passport.",
+        "The consulate accepted my visa application."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "departure",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The act of leaving a place, especially to start a journey.",
+      "examples": [
+        "Please arrive an hour before departure.",
+        "The screen showed a new departure time for our train."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "detour",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A longer or different route taken to avoid a problem or visit another place.",
+      "examples": [
+        "The road was closed, so we took a detour.",
+        "A short detour brought us to a waterfall."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "exchange rate",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The amount of one currency you can get for a unit of another.",
+      "examples": [
+        "Check the exchange rate before changing your money.",
+        "The bank offered a better exchange rate than the airport desk."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "excursion",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A short trip for pleasure, often as part of a group.",
+      "examples": [
+        "We booked a boat excursion to the island.",
+        "The class went on an excursion to the science museum."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "ferry",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A boat or ship that regularly carries people or vehicles across water.",
+      "examples": [
+        "The last ferry leaves the island at six.",
+        "We took our car across the bay on a ferry."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "guidebook",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A book that gives travellers information about a place.",
+      "examples": [
+        "The guidebook recommended a small museum near the harbour.",
+        "I found a map of the old town in my guidebook."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "highway",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A main road, especially one connecting towns or cities.",
+      "examples": [
+        "The highway runs along the coast.",
+        "Traffic on the highway slowed near the bridge."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "hiking",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The activity of going for long walks, usually in the countryside.",
+      "examples": [
+        "We spent the weekend hiking in the mountains.",
+        "Hiking is my favourite way to explore a national park."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "hostel",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A low-cost place to stay where travellers often share bedrooms or bathrooms.",
+      "examples": [
+        "We booked two beds in a hostel.",
+        "The hostel has a kitchen where guests can cook."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "motorcycle",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A vehicle with an engine and two wheels that you ride by sitting on top of it.",
+      "examples": [
+        "She rode her motorcycle to work.",
+        "The motorcycle was parked beside the gate."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "one-way",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Allowing travel in one direction only.",
+      "examples": [
+        "We drove down a one-way street.",
+        "A one-way ticket does not include the trip back."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "pavement",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "In British English, the path beside a road where people walk.",
+      "examples": [
+        "We waited on the pavement for the bus.",
+        "A bicycle blocked the narrow pavement."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "pier",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A structure that extends from the shore over water, often where boats stop.",
+      "examples": [
+        "The ferry pulled up beside the pier.",
+        "We walked to the end of the pier."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "railroad",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "An American English word for a system of tracks and trains that carries people or goods.",
+      "examples": [
+        "The railroad connected the two towns.",
+        "We waited at the railroad crossing for a train to pass."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "railway",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A system of tracks and trains used to carry people or goods.",
+      "examples": [
+        "The new railway links the city to the airport.",
+        "A storm damaged the railway line."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "roundabout",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A road junction where traffic moves in one direction around a central island.",
+      "examples": [
+        "Take the second exit at the roundabout.",
+        "We drove around the roundabout twice before finding our exit."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "runway",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A long strip of ground where planes take off and land.",
+      "examples": [
+        "The plane landed on a wet runway.",
+        "Workers cleared snow from the runway."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "sightseeing",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The activity of visiting interesting places as a tourist.",
+      "examples": [
+        "We spent our first day sightseeing in Rome.",
+        "The hotel arranges sightseeing tours of the city."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "suitcase",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A case with a handle for carrying clothes and other belongings when you travel.",
+      "examples": [
+        "I packed my suitcase the night before the flight.",
+        "My suitcase was too large for the overhead locker."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "tram",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A vehicle that carries passengers along tracks in city streets.",
+      "examples": [
+        "We took the tram to the market.",
+        "The tram stopped outside the museum."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "be",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To have a particular quality, identity or state.",
+      "examples": [
+        "You can be proud of your work.",
+        "She hopes to be a teacher."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "of",
+      "key": "primary-use",
+      "partOfSpeech": "preposition",
+      "definition": "Used to show what something belongs to or forms part of.",
+      "examples": [
+        "The roof of the house needs repairs.",
+        "I read the first page of the book."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "to",
+      "key": "primary-use",
+      "partOfSpeech": "preposition",
+      "definition": "Used to show the place someone or something moves towards.",
+      "examples": [
+        "We walked to the station.",
+        "She drove to the nearest village."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "have",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To own or possess something.",
+      "examples": [
+        "Do you have a bicycle?",
+        "We have a small garden behind the house."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "not",
+      "key": "primary-use",
+      "partOfSpeech": "adverb",
+      "definition": "Used to make a statement negative or to say that something is untrue.",
+      "examples": [
+        "The shop is not open today.",
+        "I did not hear the alarm."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "do",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To carry out an action or task.",
+      "examples": [
+        "I need to do my homework.",
+        "What can we do to help?"
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "if",
+      "key": "primary-use",
+      "partOfSpeech": "conjunction",
+      "definition": "Used to introduce a condition that must be true for something else to happen.",
+      "examples": [
+        "If it rains, we will stay indoors.",
+        "Call me if the train is late."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "because",
+      "key": "primary-use",
+      "partOfSpeech": "conjunction",
+      "definition": "Used to introduce the reason for something.",
+      "examples": [
+        "We left early because the road was busy.",
+        "The match was cancelled because it was raining."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "when",
+      "key": "primary-use",
+      "partOfSpeech": "adverb",
+      "definition": "Used to ask at what time something happens.",
+      "examples": [
+        "When does the next train leave?",
+        "Do you know when the library opens?"
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "where",
+      "key": "primary-use",
+      "partOfSpeech": "adverb",
+      "definition": "Used to ask about a place or position.",
+      "examples": [
+        "Where did you put the keys?",
+        "Please tell me where the meeting is."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "now",
+      "key": "primary-use",
+      "partOfSpeech": "adverb",
+      "definition": "At the present time.",
+      "examples": [
+        "We live in the city now.",
+        "I need to leave right now."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "then",
+      "key": "primary-use",
+      "partOfSpeech": "adverb",
+      "definition": "At that time in the past or future.",
+      "examples": [
+        "We lived near the sea back then.",
+        "Come at noon and I will be ready by then."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "very",
+      "key": "primary-use",
+      "partOfSpeech": "adverb",
+      "definition": "Used to make the meaning of an adjective or adverb stronger.",
+      "examples": [
+        "The soup is very hot.",
+        "She spoke very softly."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "one",
+      "key": "primary-use",
+      "partOfSpeech": "numeral",
+      "definition": "The number that comes after zero and before two.",
+      "examples": [
+        "I have one brother and two sisters.",
+        "Only one seat was still free."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "people",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "More than one person.",
+      "examples": [
+        "Six people were waiting outside.",
+        "Many people walk to work here."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "thing",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "An object whose name you do not know or do not need to say.",
+      "examples": [
+        "What is that little metal thing on the desk?",
+        "The only thing in my bag was a pen."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "customs",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The place at a border or airport where officials check the goods travellers bring into a country.",
+      "examples": [
+        "We went through customs after collecting our bags.",
+        "I declared the goods at customs."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "coach",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A comfortable bus used for longer journeys, especially in British English.",
+      "examples": [
+        "We took a coach from London to Oxford.",
+        "The coach stopped halfway so we could stretch our legs."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "platform",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The raised area beside a railway track where people wait for or get on trains.",
+      "examples": [
+        "Our train leaves from platform six.",
+        "We waited on the platform until the train arrived."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "reception",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The desk or area in a hotel where guests check in and ask for help.",
+      "examples": [
+        "Ask at reception for a map of the city.",
+        "I left my room key at the reception desk."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "dock",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A place in a harbour where boats stop to let people or goods on and off.",
+      "examples": [
+        "The ferry pulled away from the dock.",
+        "We waited on the dock with our luggage."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "flight",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A journey through the air, especially on a plane.",
+      "examples": [
+        "Our flight to Madrid leaves at noon.",
+        "The flight took just under two hours."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "luggage",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The bags and cases you take on a journey.",
+      "examples": [
+        "We left our luggage at the hotel.",
+        "How much luggage can I bring on board?"
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "ticket",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A paper or electronic record that lets you travel or enter a place.",
+      "examples": [
+        "I bought a ticket for the morning train.",
+        "Show your ticket at the entrance."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "goods",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "Things that are made to be sold or traded.",
+      "examples": [
+        "The shop sells goods made by local artists.",
+        "The company transports goods by rail."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "programming",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The activity of writing instructions for computers.",
+      "examples": [
+        "I learned programming by building a small game.",
+        "The course covers the basics of computer programming."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "progress",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "Movement towards a goal or a better situation.",
+      "examples": [
+        "She has made steady progress in English.",
+        "We check our progress at the end of each week."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "better",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Of higher quality or more suitable than something else.",
+      "examples": [
+        "This route is better for cyclists.",
+        "We found a better way to organise the files."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "best",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Of the highest quality or most suitable among the choices.",
+      "examples": [
+        "This is the best meal I have had all week.",
+        "Which time is best for you?"
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "worse",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Of lower quality or less pleasant than something else.",
+      "examples": [
+        "The traffic was worse than yesterday.",
+        "The weather got worse as the evening went on."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "worst",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Of the lowest quality or most unpleasant among the choices.",
+      "examples": [
+        "That was the worst storm of the year.",
+        "Monday is the worst day for traffic here."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "fewer",
+      "key": "primary-use",
+      "partOfSpeech": "determiner",
+      "definition": "A smaller number of people or things.",
+      "examples": [
+        "Fewer students missed class this week.",
+        "The new design uses fewer parts."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "fewest",
+      "key": "primary-use",
+      "partOfSpeech": "determiner",
+      "definition": "The smallest number of people or things in a comparison.",
+      "examples": [
+        "Which route has the fewest stops?",
+        "Friday had the fewest visitors of any day that week."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "bigger",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Larger in size or amount.",
+      "examples": [
+        "We need a bigger table for six people.",
+        "The new library is bigger than the old one."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "eldest",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "The oldest member of a group, especially within a family.",
+      "examples": [
+        "My eldest sister lives in Bristol.",
+        "He is the eldest of three children."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "later",
+      "key": "primary-use",
+      "partOfSpeech": "adverb",
+      "definition": "After the time being discussed.",
+      "examples": [
+        "I will call you back later.",
+        "The train arrived ten minutes later."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "nearer",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "At a shorter distance from someone or something.",
+      "examples": [
+        "Is there a nearer bus stop?",
+        "Our new home is nearer to the school."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "lower",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Closer to the ground or further down than something else.",
+      "examples": [
+        "Keep heavy boxes on the lower shelf.",
+        "The path leads to a lower part of the valley."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "lighter",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Weighing less than someone or something else.",
+      "examples": [
+        "This suitcase is much lighter than mine.",
+        "I chose a lighter backpack for the trip."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "madder",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "More angry than before or than someone else.",
+      "examples": [
+        "Each excuse made him even madder.",
+        "She was madder about the lie than the mistake."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "bacteria",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "Tiny living things made of a single cell, some helpful and some able to cause disease.",
+      "examples": [
+        "Some bacteria help us digest food.",
+        "The scientist looked at bacteria under a microscope."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "fungus",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A living thing such as a mushroom, mould or yeast that gets food by absorbing substances from its surroundings.",
+      "examples": [
+        "A white fungus grew on the old log.",
+        "Yeast is a fungus used in baking."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "shingles",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "An illness that causes a painful rash when the virus that causes chickenpox becomes active again.",
+      "examples": [
+        "The doctor recognised the rash as shingles.",
+        "She developed shingles many years after having chickenpox."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "bearing",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A part of a machine that supports a moving piece and helps it move smoothly.",
+      "examples": [
+        "A worn bearing made the wheel noisy.",
+        "The mechanic replaced the bearing in the motor."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "streaming",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "Playing sound or video over a network while it is still being sent to your device.",
+      "examples": [
+        "Video streaming uses more data than reading email.",
+        "Our streaming service added several new films."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "summons",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "An official order to appear in court.",
+      "examples": [
+        "She received a summons to appear in court.",
+        "The summons stated the date of the hearing."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "blues",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A style of music that grew from African American traditions in the southern United States.",
+      "examples": [
+        "The guitarist played the blues in a small club.",
+        "She learned to sing the blues from her grandmother."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "instructions",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "Information that tells you how to do something, often step by step.",
+      "examples": [
+        "Read the instructions before you begin.",
+        "The box came with clear instructions for assembly."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "genetics",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The study of genes and how living things pass traits to their young.",
+      "examples": [
+        "She studies genetics at university.",
+        "The course explains how genetics can affect eye colour."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "statistics",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The study of how to collect and analyse numerical information and draw conclusions from it.",
+      "examples": [
+        "We used statistics to compare the survey results.",
+        "She took a course in statistics before starting her research."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "ablate",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To remove material from a surface, for example by heating it.",
+      "examples": [
+        "The heat can ablate the outer layer of the shield.",
+        "A laser can ablate a thin coating without cutting the metal underneath."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "abort",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To stop an activity before it is finished, often because something has gone wrong.",
+      "examples": [
+        "The crew had to abort the launch because of strong winds.",
+        "You can abort the download by pressing Cancel."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "broad",
+      "key": "primary-use",
+      "partOfSpeech": "adjective",
+      "definition": "Measuring a large distance from one side to the other.",
+      "examples": [
+        "A broad river divides the town.",
+        "The path leads to a broad sandy beach."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "shoe",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A covering for one foot, usually with a firm bottom, worn for protection.",
+      "examples": [
+        "A stone got inside my shoe.",
+        "I found my missing shoe under the bed."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "above",
+      "key": "primary-use",
+      "partOfSpeech": "preposition",
+      "definition": "In a higher position than something else.",
+      "examples": [
+        "A clock hung above the door.",
+        "The plane flew above the clouds."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "cell",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "The smallest living unit of an organism.",
+      "examples": [
+        "A plant cell has a wall around its outer membrane.",
+        "The students drew a single cell as it appeared under the microscope."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "mean",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To express or stand for a particular idea.",
+      "examples": [
+        "What does this word mean in English?",
+        "A red light can mean that you must stop."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "bank",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A business where people keep money, make payments and borrow money.",
+      "examples": [
+        "I opened a savings account at the bank.",
+        "The bank approved a loan for our new home."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "interest",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "Money paid for borrowing money, or money earned by keeping savings in an account.",
+      "examples": [
+        "The bank pays interest on my savings.",
+        "They paid less interest after repaying the loan early."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "charge",
+      "key": "primary-use",
+      "partOfSpeech": "verb",
+      "definition": "To ask someone to pay a particular price for goods or a service.",
+      "examples": [
+        "How much do you charge for delivery?",
+        "The museum does not charge visitors for entry."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "battery",
+      "key": "primary-use",
+      "partOfSpeech": "noun",
+      "definition": "A device that stores energy and supplies electricity to power something.",
+      "examples": [
+        "My phone battery ran out during the journey.",
+        "We put a new battery in the clock."
+      ],
+      "synonyms": []
+    },
+    {
+      "headword": "virus",
+      "key": "computer-malware",
+      "partOfSpeech": "noun",
+      "definition": "A harmful computer program that can copy itself into other files or programs.",
+      "examples": [
+        "The scanner found a virus in a downloaded file.",
+        "A computer virus damaged several documents."
+      ],
+      "synonyms": [],
+      "topics": [
+        "technology"
+      ]
+    },
+    {
+      "headword": "land",
+      "key": "aircraft-arrival",
+      "partOfSpeech": "verb",
+      "definition": "To come down onto the ground or water after flying.",
+      "examples": [
+        "Our plane will land in Paris at noon.",
+        "Thick fog made it difficult for the pilot to land."
+      ],
+      "synonyms": [],
+      "topics": [
+        "travel"
+      ]
+    }
+  ]
+}

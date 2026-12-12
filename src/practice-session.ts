@@ -10,7 +10,8 @@ export function hasAnswer(answer: unknown): boolean {
 export function completeAnswer(question: Question, answer: unknown): boolean {
   const i = question.interaction;
   if (!hasAnswer(answer)) return false;
-  if (i.kind === 'choice') return Array.isArray(answer) && answer.length > 0;
+  if (i.kind === 'choice') return Array.isArray(answer) && answer.length === i.correctIds.length &&
+    new Set(answer).size === answer.length && answer.every(id => i.options.some(option => option.id === id));
   if (i.kind === 'ordering') return Array.isArray(answer) && answer.length === i.items.length;
   const fields = answer as Record<string, unknown>;
   return (i.kind === 'text' ? i.fields : i.prompts).every((f) => hasAnswer(fields[f.id]));

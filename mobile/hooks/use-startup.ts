@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Platform } from 'react-native';
-import Constants from 'expo-constants';
+import app from '../../app.json' with { type: 'json' };
 import type { StudyEngine, BootProgress } from '../engine.ts';
 import type { JsonIO } from '../storage/snapshot-store.ts';
 
@@ -17,7 +17,7 @@ export function useStartup(engine: StudyEngine, io: JsonIO, notify: (message: st
   const bootBusy = useRef(false);
   const bootEvents = useRef<string[]>([]);
   function diagnostics(error = bootError) {
-    return `English in Practice ${Constants.expoConfig?.version ?? 'unknown'}\n${Platform.OS} ${Platform.Version}\nStartup: ${Math.round((Date.now() - bootStarted.current) / 1000)}s\n${bootEvents.current.join('\n')}\n${error}`;
+    return `English in Practice ${app.expo.version}\n${Platform.OS} ${Platform.Version}\nStartup: ${Math.round((Date.now() - bootStarted.current) / 1000)}s\n${bootEvents.current.join('\n')}\n${error}`;
   }
   async function initialize() {
     if (bootBusy.current) return;
