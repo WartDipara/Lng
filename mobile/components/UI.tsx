@@ -2,16 +2,17 @@ import { highlightParts } from '../highlight';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { AccessibilityInfo, ActivityIndicator, Animated, Platform, Pressable, StyleSheet, Text, TextInput, View, type StyleProp, type TextStyle, type TextInputProps, type ViewStyle } from 'react-native';
 import { useTheme, type Colors } from '../theme';
+import Ionicons from '@expo/vector-icons/Ionicons';
 
 export const makeUI = (c: Colors) => StyleSheet.create({
-  page: { padding: 20, paddingBottom: 32, gap: 18, width: '100%', maxWidth: 620, alignSelf: 'center' },
-  title: { color: c.ink, fontSize: 30, lineHeight: 37, fontFamily: Platform.OS === 'ios' ? 'Georgia' : 'serif' },
+  page: { padding: 18, paddingTop: 10, paddingBottom: 32, gap: 16, width: '100%', maxWidth: 620, alignSelf: 'center' },
+  title: { color: c.ink, fontSize: 32, lineHeight: 40, fontWeight: '600', letterSpacing: -0.8, fontFamily: Platform.OS === 'android' ? 'serif' : 'Georgia, serif' },
   subtitle: { color: c.muted, fontSize: 14, lineHeight: 21 },
   h2: { color: c.ink, fontSize: 19, lineHeight: 26, fontWeight: '600' },
   body: { color: c.text, fontSize: 16, lineHeight: 25 },
   small: { color: c.muted, fontSize: 13, lineHeight: 20 },
   row: { flexDirection: 'row', alignItems: 'center', gap: 10, flexWrap: 'wrap' },
-  card: { backgroundColor: c.paper, borderRadius: 20, padding: 18, gap: 12, borderWidth: 1, borderColor: c.line },
+  card: { backgroundColor: c.paper, borderRadius: 16, padding: 16, gap: 12, borderWidth: 1, borderColor: c.line },
   divider: { height: 1, backgroundColor: c.line, marginVertical: 6 },
   input: { minHeight: 50, borderWidth: 1, borderColor: c.line, borderRadius: 14, backgroundColor: c.paper, paddingHorizontal: 14, paddingVertical: 12, color: c.ink, fontSize: 16 },
 });
@@ -33,7 +34,7 @@ export function Button({ title, onPress, secondary, danger, disabled, busy, test
   const filled = !secondary; const foreground = filled ? danger ? c.paper : c.onAccent : danger ? c.red : c.ink;
   return <Animated.View style={{ transform: [{ scale }], flexShrink: 1 }}><Pressable testID={testID} accessibilityRole="button" accessibilityLabel={title} accessibilityState={{ disabled: disabled || busy, busy }} disabled={disabled || busy} onPress={onPress} onPressIn={() => animate(0.97)} onPressOut={() => animate(1)}
     style={({ pressed }) => ({ minHeight: 50, paddingHorizontal: 17, paddingVertical: 13, borderRadius: 15, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8, opacity: disabled || busy ? 0.45 : pressed ? 0.8 : 1, backgroundColor: filled ? danger ? c.red : c.teal : c.blue })}>
-    {busy && <ActivityIndicator color={foreground} size="small" />}<Text style={{ fontSize: 15, fontWeight: '600', textAlign: 'center', color: foreground }}>{title}</Text>
+    {busy && <ActivityIndicator color={foreground} size="small" />}<Text style={{ flexShrink: 1, fontSize: 16, fontWeight: '600', textAlign: 'center', color: foreground }}>{title}</Text>
   </Pressable></Animated.View>;
 }
 export function Chip({ label, selected, onPress }: { label: string; selected?: boolean; onPress?: () => void }) {
@@ -45,6 +46,22 @@ export function Field({ label, ...props }: TextInputProps & { label: string }) {
   return <View style={{ gap: 7 }}><Text style={ui.small}>{label}</Text><TextInput accessibilityLabel={label} placeholderTextColor={c.muted} selectionColor={c.teal} keyboardAppearance={isDark ? 'dark' : 'light'} {...props}
     onFocus={e => { setFocused(true); props.onFocus?.(e); }} onBlur={e => { setFocused(false); props.onBlur?.(e); }}
     style={[ui.input, focused && { borderColor: c.teal, borderWidth: 2 }, props.multiline && { minHeight: 120, textAlignVertical: 'top' }, props.style]} /></View>;
+}
+export function SearchBox({ label, value, onChangeText, placeholder }: { label: string; value: string; onChangeText: (value: string) => void; placeholder: string }) {
+  const ui = useUI(); const { colors: c, isDark } = useTheme();
+  const [focused, setFocused] = useState(false);
+  const input = useRef<React.ComponentRef<typeof TextInput>>(null);
+  return <View style={{ flexDirection: 'row', alignItems: 'center', paddingLeft: 14, borderWidth: 1, borderColor: focused ? c.teal : c.line, borderRadius: 15, backgroundColor: c.paper }}>
+    <Ionicons name="search-outline" size={21} color={c.muted} />
+    <TextInput ref={input} value={value} accessibilityLabel={label} placeholder={placeholder} onChangeText={onChangeText}
+      autoCorrect={false} autoCapitalize="none" spellCheck={false} keyboardAppearance={isDark ? 'dark' : 'light'}
+      onFocus={() => setFocused(true)} onBlur={() => setFocused(false)} returnKeyType="search" placeholderTextColor={c.muted}
+      style={[ui.body, { flex: 1, minHeight: 50, paddingHorizontal: 10, minWidth: 0 }]} />
+    {!!value && <Pressable accessibilityRole="button" accessibilityLabel="Clear search" onPress={() => { onChangeText(''); input.current?.focus(); }}
+      style={{ width: 48, height: 48, alignItems: 'center', justifyContent: 'center' }}>
+      <Ionicons name="close-circle" color={c.muted} size={20} />
+    </Pressable>}
+  </View>;
 }
 export function Empty({ title, text }: { title: string; text: string }) { const ui = useUI(); return <Card><Text style={ui.h2}>{title}</Text><Text style={ui.body}>{text}</Text></Card>; }
 export function Reveal({ visible, children }: React.PropsWithChildren<{ visible: boolean }>) {

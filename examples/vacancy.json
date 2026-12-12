@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "packId": "example:vacancy",
+  "packVersion": 1,
+  "createdAt": "2026-12-12T00:00:00Z",
+  "requires": [],
+  "sources": [
+    {
+      "id": "example:vacancy-source",
+      "revision": 1,
+      "title": "English in Practice — Vacancy",
+      "url": "https://github.com/WartDipara/Lng",
+      "license": "CC0-1.0",
+      "usage": "original",
+      "retrievedAt": "2026-12-12T00:00:00Z"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "example:word-vacancy",
+      "revision": 1,
+      "sourceIds": ["example:vacancy-source"],
+      "headword": "vacancy",
+      "variants": [],
+      "tags": ["TOPIC:business", "TOPIC:travel"],
+      "cefr": null,
+      "status": "ready",
+      "senses": [
+        {
+          "id": "example:vacancy-job",
+          "partOfSpeech": "noun",
+          "sourceIds": ["example:vacancy-source"],
+          "definition": "A position that an employer is looking to fill.",
+          "simpleDefinition": "A job that someone can apply for.",
+          "examples": [
+            "The school has a vacancy for a music teacher.",
+            "We need to fill the vacancy before the new term starts."
+          ],
+          "synonyms": ["job opening", "open position"],
+          "synonymNote": "Both ‘a vacancy for a nurse’ and ‘a job opening for a nurse’ mean that someone wants to hire a nurse.",
+          "collocations": ["a vacancy for", "fill a vacancy", "advertise a vacancy"],
+          "status": "ready"
+        },
+        {
+          "id": "example:vacancy-room",
+          "partOfSpeech": "noun",
+          "sourceIds": ["example:vacancy-source"],
+          "definition": "An unoccupied room available to rent, especially in a hotel.",
+          "simpleDefinition": "A room at a hotel that a guest can book.",
+          "examples": [
+            "Do you have a vacancy for tonight?",
+            "We finally found a hotel with a vacancy near the station."
+          ],
+          "synonyms": ["available room"],
+          "synonymNote": "A ‘No Vacancies’ sign means the hotel has no rooms left to rent.",
+          "collocations": ["have a vacancy", "no vacancies"],
+          "status": "ready"
+        }
+      ]
+    }
+  ]
+}

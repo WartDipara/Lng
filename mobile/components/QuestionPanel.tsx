@@ -1,7 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Image,
-  Modal,
   Platform,
   Pressable,
   ScrollView,
@@ -10,9 +9,11 @@ import {
   TextInput,
   View,
 } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { InlineGap, PassageReader, type ReaderMode } from './PassageReader';
+import { evidenceFor, gapView, passageGaps } from '../passage-model.ts';
 import { useTheme } from '../theme';
-import type { Interaction, Passage, Question } from '../../src/types.ts';
+import { vocabularyCloze, questionTitle, shownInteraction } from '../../src/question-display.ts';
+import type { Interaction, Passage, PracticeItem, Question } from '../../src/types.ts';
 
 export interface QuestionPanelProps {
   question: Question;
@@ -23,10 +24,15 @@ export interface QuestionPanelProps {
   result?: { score: number; maxScore: number };
   feedback?: string;
   deferred?: boolean;
+  sessionId?: string;
   onSubmit: () => void | Promise<void>;
   onNext?: () => void;
   onNote: () => void;
   onWord?: (senseId: string) => void;
+  phraseLabel?: string;
+  contextItems?: readonly PracticeItem[];
+  onJump?: (index: number) => void;
+  readerPosition?: React.MutableRefObject<Map<string, number>>;
 }
 
 type TextField = Extract<Interaction, { kind: 'text' }>['fields'][number];
@@ -60,6 +66,12 @@ function readableType(value: string): string {
   return text.charAt(0).toUpperCase() + text.slice(1);
 }
 
+const routineInstructions = new Set([
+  'Complete the task using the supplied information.',
+  'Use the supplied text. Choose the best-supported answer.',
+  'Choose the best answer from the passage.',
+]);
+
 function readablePrompt(value: string): string {
   return value.replace(/\{\{[^}]+\}\}/g, '________');
 }
@@ -70,12 +82,10 @@ export function QuestionPanel(props: QuestionPanelProps) {
   const color = useMemo(() => panelColors(c), [c]);
   const styles = useMemo(() => createStyles(c), [c]);
   const { question, passage, answer, onChange, submitted, result, onSubmit, onNext, onNote, onWord } = props;
-  const interaction = question.interaction;
-  const [showPassage, setShowPassage] = useState(false);
-  const [paragraphIndex, setParagraphIndex] = useState(0);
-  const [allParagraphs, setAllParagraphs] = useState(false);
+  const [attemptSeed] = useState(() => Math.random().toString(36));
+  const interaction = useMemo(() => shownInteraction(question, props.sessionId ?? attemptSeed), [question, props.sessionId, attemptSeed]);
+  const [reader, setReader] = useState<ReaderMode>(null);
   const [showExplanation, setShowExplanation] = useState(false);
-  const readerScroll = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const [activeMatch, setActiveMatch] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState('');
@@ -84,26 +94,13 @@ export function QuestionPanel(props: QuestionPanelProps) {
   const [imageRatio, setImageRatio] = useState(1.5);
 
   useEffect(() => {
-    setShowPassage(false);
-    setParagraphIndex(0);
-    setAllParagraphs(false);
+    setReader(null);
     setShowExplanation(false);
     setActiveMatch(null);
     setSubmitError('');
     submittingRef.current = false;
     setSubmitting(false);
   }, [question.id, question.revision]);
-
-  useEffect(() => { readerScroll.current?.scrollTo({ y: 0, animated: false }); }, [paragraphIndex, allParagraphs]);
-
-  function openPassage(evidence = false) {
-    if (evidence && passage) {
-      const index = passage.paragraphs.findIndex(p => question.evidenceParagraphIds.includes(p.id));
-      setParagraphIndex(Math.max(0, index));
-      setAllParagraphs(false);
-    }
-    setShowPassage(true);
-  }
 
   useEffect(() => {
     if (interaction.kind === 'ordering' && !submitted && !props.deferred) {
@@ -129,7 +126,7 @@ export function QuestionPanel(props: QuestionPanelProps) {
   const selectedIds = stringArray(answer);
   const locked = submitted || submitting;
   const ready = interaction.kind === 'choice'
-    ? selectedIds.length > 0 && selectedIds.every(id => interaction.options.some(option => option.id === id))
+    ? selectedIds.length === interaction.correctIds.length && selectedIds.every(id => interaction.options.some(option => option.id === id))
     : interaction.kind === 'text'
       ? interaction.fields.every(field => (fieldAnswers[field.id] ?? '').trim().length > 0)
       : interaction.kind === 'matching'
@@ -151,7 +148,8 @@ export function QuestionPanel(props: QuestionPanelProps) {
     const correct = submitted && textCorrect(field, value);
     return (
       <View key={field.id} style={styles.fieldGroup}>
-        <Text style={styles.fieldLabel}>{label ?? readablePrompt(field.prompt)}</Text>
+        {!(cloze && !label && /^Gap [1-9]\d*$/.test(field.prompt)) &&
+          <Text style={styles.fieldLabel}>{label ?? readablePrompt(field.prompt)}</Text>}
         <TextInput
           accessibilityLabel={label ?? readablePrompt(field.prompt)}
           testID={`answer-${field.id}`}
@@ -169,9 +167,9 @@ export function QuestionPanel(props: QuestionPanelProps) {
           <Text style={[styles.feedback, !correct && styles.wrongText]}>
             {correct ? 'Correct.' : `Accepted: ${field.accepted.join(' / ')}`}
           </Text>
-        ) : (
+        ) : !field.caseSensitive && field.maxWords === 1 && /\bone word\b/i.test(question.instructions) ? null : (
           <Text style={styles.hint}>
-            {field.maxWords === 1 ? 'One word' : `Up to ${field.maxWords} words`}{field.caseSensitive ? '; match the capital letters.' : '.'}
+            {field.maxWords === 1 ? 'One word' : `Up to ${field.maxWords} words`}.{field.caseSensitive ? ' Match capital letters.' : ''}
           </Text>
         )}
       </View>
@@ -244,7 +242,7 @@ export function QuestionPanel(props: QuestionPanelProps) {
   function renderChoices() {
     if (interaction.kind !== 'choice') return null;
     return <View style={styles.stack}>
-      {interaction.multiple && <Text style={styles.hint}>Choose all answers that apply.</Text>}
+      {interaction.multiple && !submitted && <Text style={styles.hint}>{selectedIds.length} of {interaction.correctIds.length} selected</Text>}
       {interaction.options.map((option, index) => {
         const selected = selectedIds.includes(option.id);
         const correct = submitted && interaction.correctIds.includes(option.id);
@@ -320,11 +318,12 @@ export function QuestionPanel(props: QuestionPanelProps) {
       onChange(next);
     };
     return <View style={styles.stack}>
-      <Text style={styles.hint}>Use Up and Down to arrange the sentences.</Text>
+      {!submitted && <Text style={styles.hint}>Use Up and Down to arrange the sentences.</Text>}
+      {props.deferred && !submitted && !selectedIds.length && <Pressable accessibilityRole="button" disabled={locked} onPress={() => onChange(order)} style={styles.secondaryButton}><Text style={styles.linkText}>Use this order</Text></Pressable>}
       {order.map((id, index) => {
         const item = interaction.items.find(candidate => candidate.id === id);
         const correct = submitted && interaction.correctOrder[index] === id;
-        return <View key={id} style={[styles.orderItem, submitted && (correct ? styles.correctOption : styles.wrongOption)]}>
+        return <View key={id} style={[styles.orderItem, submitted && selectedIds.length > 0 && (correct ? styles.correctOption : styles.wrongOption)]}>
           <View style={styles.orderText}><Text style={styles.orderNumber}>{index + 1}</Text><Text style={[styles.body, styles.flex]}>{item?.text}</Text></View>
           {!submitted && <View style={styles.orderControls}>
             <Pressable accessibilityRole="button" accessibilityLabel={`Move sentence ${index + 1} up`} accessibilityState={{ disabled: locked || index === 0 }} disabled={locked || index === 0} onPress={() => move(index, -1)} style={({ pressed }) => [styles.orderButton, (locked || index === 0) && styles.disabled, pressed && styles.pressed]}><Text style={styles.linkText}>Up</Text></Pressable>
@@ -339,46 +338,33 @@ export function QuestionPanel(props: QuestionPanelProps) {
     </View>;
   }
 
+  const cloze = passage && passageGaps(passage, question, answer, submitted, props.contextItems);
+  const evidence = evidenceFor(question, submitted);
+  const isPhrase = question.tags.some(tag => tag.startsWith('LESSON:'));
+  const prompt = readablePrompt(question.prompt);
+  // Older cloze cards have a single gap and an optional second line with a clue.
+  const [sentence, clue] = vocabularyCloze(question) ? prompt.split(/\n+Meaning required:\s*/) : [prompt];
+  const parts = (question.type === 'multiple-choice-cloze' || question.type === 'open-cloze') &&
+    (interaction.kind === 'choice' && !interaction.multiple || interaction.kind === 'text' && interaction.fields.length === 1)
+    ? sentence.split(/_{3,}/) : [];
   const successful = result && result.score === result.maxScore;
   return <View style={styles.root} onLayout={event => setPanelWidth(event.nativeEvent.layout.width)}>
-    <View style={styles.topline}>
+    {(!passage || question.origin !== 'original') && <View style={styles.topline}>
       <Text style={styles.typeLabel}>{readableType(question.type)}</Text>
       <Text style={styles.originLabel}>{question.origin === 'original' ? 'Original practice' : question.origin === 'past-paper' ? 'Past paper' : 'Official sample'}</Text>
-    </View>
-    <Text accessibilityRole="header" style={styles.title}>{question.title}</Text>
+    </View>}
+    {!passage && !vocabularyCloze(question) && <Text accessibilityRole="header" style={styles.title}>{questionTitle(question)}</Text>}
     {question.exam && <Text style={styles.hint}>{question.exam.name}{question.exam.year ? ` (${question.exam.year})` : ''}: {question.exam.reference}</Text>}
-    {passage ? <>
-      <Pressable accessibilityRole="button" accessibilityLabel="Read passage" accessibilityState={{ expanded: showPassage }} onPress={() => openPassage()} style={({ pressed }) => [styles.passageToggle, pressed && styles.pressed]}>
-        <Text style={styles.linkText}>Read passage</Text>
-        <Text numberOfLines={1} style={[styles.hint, styles.flex]}>{passage.paragraphs.length} paragraphs</Text>
-        <Text style={styles.linkText}>↗</Text>
-      </Pressable>
-      <Modal visible={showPassage} animationType="none" presentationStyle="fullScreen" onRequestClose={() => setShowPassage(false)}>
-        <SafeAreaView style={styles.reader}>
-          <View style={styles.readerHeader}>
-            <Text accessibilityRole="header" numberOfLines={2} style={[styles.subheading, styles.flex]}>{passage.title}</Text>
-            <Pressable accessibilityRole="button" accessibilityLabel="Close passage" onPress={() => setShowPassage(false)} style={({ pressed }) => [styles.secondaryButton, pressed && styles.pressed]}><Text style={styles.linkText}>Done</Text></Pressable>
-          </View>
-          <View style={styles.readerToolbar}>
-            <Text accessibilityLiveRegion="polite" style={styles.hint}>{allParagraphs ? `${passage.paragraphs.length} paragraphs` : `Paragraph ${paragraphIndex + 1} of ${passage.paragraphs.length}`}</Text>
-            <Pressable accessibilityRole="button" accessibilityState={{ selected: allParagraphs }} onPress={() => setAllParagraphs(!allParagraphs)} style={({ pressed }) => [styles.clearButton, pressed && styles.pressed]}><Text style={styles.linkText}>{allParagraphs ? 'One paragraph' : 'All paragraphs'}</Text></Pressable>
-          </View>
-          <ScrollView ref={readerScroll} style={styles.flex} contentContainerStyle={styles.readerContent}>
-            {passage.paragraphs.map((paragraph, index) => (allParagraphs || index === paragraphIndex) && <View key={paragraph.id} style={[styles.paragraph, submitted && question.evidenceParagraphIds.includes(paragraph.id) && styles.evidence]}>
-              <Text style={styles.paragraphLabel}>Paragraph {index + 1}</Text>
-              <Text selectable style={styles.reading}>{paragraph.text}</Text>
-              {submitted && question.evidenceParagraphIds.includes(paragraph.id) && <Text style={styles.feedback}>Evidence for this answer</Text>}
-            </View>)}
-          </ScrollView>
-          {!allParagraphs && <View style={styles.readerNavigation}>
-            <Pressable accessibilityRole="button" accessibilityLabel="Previous paragraph" accessibilityState={{ disabled: paragraphIndex === 0 }} disabled={paragraphIndex === 0} onPress={() => setParagraphIndex(index => index - 1)} style={({ pressed }) => [styles.secondaryButton, styles.flex, paragraphIndex === 0 && styles.disabled, pressed && styles.pressed]}><Text style={styles.linkText}>Previous</Text></Pressable>
-            <Pressable accessibilityRole="button" accessibilityLabel="Next paragraph" accessibilityState={{ disabled: paragraphIndex >= passage.paragraphs.length - 1 }} disabled={paragraphIndex >= passage.paragraphs.length - 1} onPress={() => setParagraphIndex(index => index + 1)} style={({ pressed }) => [styles.primaryButton, styles.flex, paragraphIndex >= passage.paragraphs.length - 1 && styles.disabled, pressed && styles.pressed]}><Text style={styles.primaryButtonText}>Next</Text></Pressable>
-          </View>}
-        </SafeAreaView>
-      </Modal>
-    </> : question.passageId ? <Text accessibilityRole="alert" style={styles.error}>The reading text is unavailable. Import the content pack containing this passage before answering.</Text> : null}
-    <Text style={styles.instructions}>{question.instructions}</Text>
-    <Text selectable style={styles.prompt}>{readablePrompt(question.prompt)}</Text>
+    {passage ? <PassageReader key={question.id + ':' + question.revision} passage={passage} cloze={cloze}
+      evidence={evidence.ids} mode={reader} onOpen={setReader} readerPosition={props.readerPosition} onJump={props.onJump}
+      prompt={cloze ? 'Gap ' + cloze.current + ' · ' + prompt : prompt} /> :
+      question.passageId ? <Text accessibilityRole="alert" style={styles.error}>The reading text is unavailable. Import the content pack containing this passage before answering.</Text> : null}
+    {!vocabularyCloze(question) && !routineInstructions.has(question.instructions) &&
+      <Text style={styles.instructions}>{question.instructions}</Text>}
+    {!cloze && (parts.length === 2 ?
+      <Text style={styles.prompt}>{parts[0]}<InlineGap active gap={gapView(question, answer, submitted)} />{parts[1]}</Text> :
+      <Text selectable style={styles.prompt}>{sentence}</Text>)}
+    {!!clue && <Text style={styles.instructions}>{clue}</Text>}
     {renderChoices()}
     {renderTextInteraction()}
     {renderMatching()}
@@ -390,8 +376,25 @@ export function QuestionPanel(props: QuestionPanelProps) {
       <Pressable accessibilityRole="button" accessibilityLabel={showExplanation ? "Hide explanation" : "Show explanation"} accessibilityState={{ expanded: showExplanation }} onPress={() => setShowExplanation(!showExplanation)} style={({ pressed }) => [styles.explanationToggle, pressed && styles.pressed]}><Text style={styles.linkText}>{showExplanation ? 'Hide explanation' : 'Show explanation'}</Text><Text style={styles.linkText}>{showExplanation ? '−' : '+'}</Text></Pressable>
       {showExplanation && <Text selectable style={styles.body}>{question.explanation}</Text>}
       {showExplanation && interaction.kind === 'choice' && interaction.options.map((option, index) => question.optionExplanations?.[option.id] && <View key={option.id} style={styles.explanationItem}><Text style={styles.fieldLabel}>{String.fromCharCode(65 + index)}. {option.text}</Text><Text style={styles.optionExplanation}>{question.optionExplanations[option.id]}</Text></View>)}
-      {passage && question.evidenceParagraphIds.length > 0 && <Pressable accessibilityRole="button" onPress={() => openPassage(true)} style={({ pressed }) => [styles.secondaryButton, pressed && styles.pressed]}><Text style={styles.linkText}>Read evidence</Text></Pressable>}
-      {showExplanation && onWord && question.senseIds.length > 0 && <View style={styles.wordLinks}>{question.senseIds.map((id, index) => <Pressable key={id} accessibilityRole="button" onPress={() => onWord(id)} style={({ pressed }) => [styles.secondaryButton, pressed && styles.pressed]}><Text style={styles.linkText}>Study word {index + 1}</Text></Pressable>)}</View>}
+      {passage && evidence.notGiven && <Text style={styles.body}>
+        The passage neither confirms nor contradicts this statement.
+      </Text>}
+      {cloze && <Pressable accessibilityRole="button" accessibilityLabel="Read corrected text"
+        onPress={() => setReader('passage')} style={({ pressed }) => [styles.secondaryButton, pressed && styles.pressed]}>
+        <Text style={styles.linkText}>Read corrected text</Text>
+      </Pressable>}
+      {passage && !!evidence.ids.length && !cloze && <Pressable accessibilityRole="button" accessibilityLabel="Read evidence"
+        onPress={() => setReader('evidence')} style={({ pressed }) => [styles.secondaryButton, pressed && styles.pressed]}>
+        <Text style={styles.linkText}>Read evidence</Text>
+      </Pressable>}
+      {onWord && question.senseIds.length > 0 && <View style={styles.wordLinks}>{question.senseIds.map((id, i) => {
+        const label = (isPhrase ? 'Study phrase' : 'Study word') + (question.senseIds.length > 1 ? ' ' + (i + 1) : '');
+        return <Pressable key={id} accessibilityRole="button" accessibilityLabel={label}
+          accessibilityHint={i === 0 ? props.phraseLabel : undefined} onPress={() => onWord(id)}
+          style={({ pressed }) => [styles.secondaryButton, { maxWidth: '100%' }, pressed && styles.pressed]}>
+          <Text style={styles.linkText}>{label}{i === 0 && props.phraseLabel ? ' · ' + props.phraseLabel : ''}</Text>
+        </Pressable>;
+      })}</View>}
     </View> : props.deferred ? null : <Pressable
       accessibilityRole="button"
       accessibilityState={{ disabled: !ready || locked || Boolean(question.passageId && !passage), busy: submitting }}
@@ -410,29 +413,19 @@ export function QuestionPanel(props: QuestionPanelProps) {
 const createStyles = (c: ThemeColors) => {
   const color = panelColors(c);
   return StyleSheet.create({
-  root: { gap: 18, paddingBottom: 28, width: '100%' },
+  root: { gap: 13, paddingBottom: 4, width: '100%' },
   flex: { flex: 1, minWidth: 0 },
   stack: { gap: 12 },
   topline: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, justifyContent: 'space-between' },
   typeLabel: { color: color.teal, fontSize: 14, fontWeight: '700' },
   originLabel: { color: color.muted, fontSize: 13 },
-  title: { fontFamily: Platform.select({ ios: 'Georgia', android: 'serif', default: 'Georgia' }), fontSize: 28, lineHeight: 36, color: color.ink },
+  title: { fontFamily: Platform.select({ ios: 'Georgia', android: 'serif', default: 'Georgia' }), fontSize: 25, lineHeight: 32, color: color.ink },
   subheading: { color: color.ink, fontSize: 18, fontWeight: '700', lineHeight: 25 },
   body: { color: color.body, fontSize: 16, lineHeight: 25 },
   hint: { color: color.muted, fontSize: 13, lineHeight: 20 },
   instructions: { color: color.muted, fontSize: 15, lineHeight: 23 },
   prompt: { color: color.ink, fontSize: 19, fontWeight: '600', lineHeight: 29 },
-  passageToggle: { paddingHorizontal: 16, minHeight: 52, flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: color.pale, borderRadius: 12 },
-  reader: { flex: 1, backgroundColor: c.paper },
-  readerHeader: { paddingHorizontal: 20, paddingVertical: 14, flexDirection: 'row', alignItems: 'center', gap: 16, borderBottomWidth: StyleSheet.hairlineWidth, borderColor: c.line },
-  readerToolbar: { paddingHorizontal: 24, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 },
-  readerContent: { paddingHorizontal: 14, paddingTop: 12, paddingBottom: 36, gap: 22, width: '100%', maxWidth: 720, alignSelf: 'center' },
-  readerNavigation: { padding: 20, flexDirection: 'row', gap: 12, borderTopWidth: StyleSheet.hairlineWidth, borderColor: c.line },
   explanationToggle: { minHeight: 48, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 12 },
-  paragraph: { padding: 12, gap: 7, borderRadius: 6 },
-  paragraphLabel: { color: color.muted, fontSize: 12, fontWeight: '600' },
-  reading: { color: color.body, fontSize: 19, lineHeight: 33, fontFamily: Platform.select({ ios: 'Georgia', android: 'serif', default: 'Georgia' }) },
-  evidence: { backgroundColor: color.correct, borderLeftWidth: 3, borderLeftColor: color.teal },
   option: { flexDirection: 'row', alignItems: 'flex-start', gap: 12, backgroundColor: color.white, padding: 15, borderWidth: 1, borderColor: color.border, borderRadius: 10, minHeight: 56 },
   selectedOption: { borderColor: color.teal, backgroundColor: color.correct },
   correctOption: { borderColor: color.teal, backgroundColor: color.correct },

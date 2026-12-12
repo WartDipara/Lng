@@ -1,4 +1,8 @@
-"""Build an English-only, source-attributed master pack from locked snapshots."""
+"""Reproduce the immutable legacy reference archive used by old record targets.
+
+For current learning content use npm run build:data; do not treat the size of
+this historical archive as the number of usable learner dictionary entries.
+"""
 import csv
 import gzip
 import hashlib

@@ -206,6 +206,14 @@
             "draft",
             "ready"
           ]
+        },
+        "exampleForms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0
         }
       },
       "required": [

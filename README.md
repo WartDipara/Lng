@@ -1,8 +1,9 @@
 # English in Practice
 
-An offline Android app for vocabulary, spelling and Use of English practice.
-Includes practice sets, progress charts, a mistake notebook, notes, dark mode,
-and incremental JSON content imports. No account required.
+An offline Android app for vocabulary, spelling and Use of English.
+**Practice → Lessons** connects reading, cloze and phrase practice.
+**Words → Phrases** lets you build expressions and recall them from memory.
+Includes a notebook, progress charts and incremental JSON imports. No account required.
 
 ## Download & update
 
@@ -29,3 +30,16 @@ Keep the existing signing key and `ANDROID_KEYSTORE_BASE64` repository secret.
 
 Content schemas and example JSON packs are in `schemas/` and `examples/`.
 Practice questions are original exercises, not official IELTS past papers.
+
+## Vocabulary sources
+
+`npm run collect` downloads and verifies official NGSL/NAWL/BSL, spoken,
+fitness and medical word lists, then joins source-attributed WordNet meanings.
+`npm run build:data` rebuilds from verified local snapshots without a network.
+`npm run collect:enrichment` collects pinned public dictionaries and word lists,
+then extracts source-aligned Wiktionary meanings and examples. Run `build:data`
+afterward. Downloads are development-only; the app uses the compact offline data.
+Use `npm run collect -- --refresh` only after reviewing publisher changes.
+The importable result is `data/learner-vocabulary.pack.json`; source hashes,
+topic rules and coverage gaps are recorded in `data/learner-collection-report.json`
+and the accompanying source lock/audit. Dataset attribution is in `data/notices/`.

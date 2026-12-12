@@ -2,6 +2,7 @@ import { Asset } from 'expo-asset';
 import type { BundleAccess } from '../engine.ts';
 import { libraryAsset, libraryShards, packAssets } from '../assets/registry';
 import { loadIndex } from './index-loader';
+import { loadPack } from './revision-store';
 import { io } from './io';
 
 async function readAsset(module: number) {
@@ -16,6 +17,6 @@ async function readAsset(module: number) {
   return JSON.parse(text);
 }
 export const bundle: BundleAccess = {
-  index: progress => loadIndex(readAsset, libraryAsset, libraryShards, progress),
-  async pack(file) { return packAssets[file] ? await readAsset(packAssets[file]) : null; },
+  index: progress => loadIndex(readAsset, libraryAsset, libraryShards, progress, packAssets),
+  pack: file => loadPack(readAsset, packAssets, file),
 };

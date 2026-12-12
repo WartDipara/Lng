@@ -3,6 +3,17 @@ import { validateUserState } from './validation.ts';
 
 export type Rating = 'Again' | 'Hard' | 'Good' | 'Easy';
 export const targetKey = (t: Target) => `${t.kind}:${t.id}@${t.revision}`;
+const firstReviewMinutes = 10;
+export function introduceReview(state: UserState, target: Target, now: Date): UserState {
+  const intervalDays = firstReviewMinutes / 1440;
+  const next = { ...state, reviews: [...state.reviews, {
+    target: structuredClone(target), repetitions: 0, ease: 2.5, intervalDays,
+    dueAt: new Date(now.getTime() + firstReviewMinutes * 60000).toISOString(),
+  }] };
+  validateUserState(next);
+  return next;
+}
+
 export function scheduleReview(state: UserState, target: Target, rating: Rating, now = new Date()): UserState {
   const next = structuredClone(state);
   const index = next.reviews.findIndex(r => targetKey(r.target) === targetKey(target));
@@ -10,7 +21,7 @@ export function scheduleReview(state: UserState, target: Target, rating: Rating,
   const quality = { Again: 1, Hard: 3, Good: 4, Easy: 5 }[rating];
   const ease = Math.max(1.3, (old?.ease ?? 2.5) + 0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02));
   const repetitions = rating === 'Again' ? 0 : (old?.repetitions ?? 0) + 1;
-  const intervalDays = rating === 'Again' ? 10 / 1440
+  const intervalDays = rating === 'Again' ? firstReviewMinutes / 1440
     : repetitions === 1 ? (rating === 'Easy' ? 4 : 1)
     : repetitions === 2 ? (rating === 'Hard' ? 3 : 6)
     : Math.max(1, Math.round((old?.intervalDays ?? 1) * (rating === 'Hard' ? 1.2 : ease)));

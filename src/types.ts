@@ -7,6 +7,8 @@ export interface Entity { id: string; revision: number; sourceIds: string[] }
 export interface Sense {
   id: string; partOfSpeech: string; sourceIds: string[]; definition: string | null;
   simpleDefinition: string | null; examples: string[]; synonyms: string[];
+  /** Inflections for highlighting and masking clues, never accepted spellings. */
+  exampleForms?: string[];
   synonymNote: string | null; collocations: string[]; status: 'reference' | 'draft' | 'ready';
 }
 export interface Word extends Entity {

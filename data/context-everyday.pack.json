@@ -1,0 +1,2607 @@
+{
+  "schemaVersion": 1,
+  "packId": "life:everyday",
+  "packVersion": 1,
+  "createdAt": "2026-12-12T00:00:00Z",
+  "requires": [],
+  "sources": [
+    {
+      "id": "life:stories",
+      "revision": 1,
+      "title": "English in Practice — Everyday decisions",
+      "url": "https://github.com/WartDipara/Lng",
+      "license": "CC0-1.0",
+      "usage": "original",
+      "retrievedAt": "2026-12-12T00:00:00Z"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "life:crossing-entry-1",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "headword": "set off",
+      "variants": [],
+      "tags": [
+        "PHRASE:phrasal-verb",
+        "TOPIC:travel",
+        "LESSON:life-crossing"
+      ],
+      "cefr": null,
+      "status": "ready",
+      "senses": [
+        {
+          "id": "life:crossing-sense-1",
+          "sourceIds": [
+            "life:stories"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To begin a journey, especially one you have planned.",
+          "simpleDefinition": "To start a trip.",
+          "examples": [
+            "We should set off before it gets hot.",
+            "The hikers set off from the village at dawn."
+          ],
+          "synonyms": [
+            "leave",
+            "depart"
+          ],
+          "synonymNote": "You can leave a place for any reason. Set off draws attention to the start of a journey.",
+          "collocations": [
+            "set off early",
+            "set off for home",
+            "set off on foot"
+          ],
+          "exampleForms": [
+            "sets off",
+            "setting off"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "life:crossing-entry-2",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "headword": "check in",
+      "variants": [],
+      "tags": [
+        "PHRASE:phrasal-verb",
+        "TOPIC:travel",
+        "LESSON:life-crossing"
+      ],
+      "cefr": null,
+      "status": "ready",
+      "senses": [
+        {
+          "id": "life:crossing-sense-2",
+          "sourceIds": [
+            "life:stories"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To tell staff that you have arrived for a journey or a stay and give them your details.",
+          "simpleDefinition": "To give your name or ticket when you arrive at a hotel or for a journey.",
+          "examples": [
+            "Passengers must check in at the blue desk.",
+            "We checked in online before our flight."
+          ],
+          "synonyms": [
+            "register",
+            "sign in"
+          ],
+          "synonymNote": "At a hotel, check in usually includes getting your room key. Sign in can simply mean writing your name on a list.",
+          "collocations": [
+            "check in online",
+            "check in at the desk",
+            "check in for a flight"
+          ],
+          "exampleForms": [
+            "checks in",
+            "checking in",
+            "checked in"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "life:crossing-entry-3",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "headword": "pick up",
+      "variants": [],
+      "tags": [
+        "PHRASE:phrasal-verb",
+        "TOPIC:travel",
+        "LESSON:life-crossing"
+      ],
+      "cefr": null,
+      "status": "ready",
+      "senses": [
+        {
+          "id": "life:crossing-sense-3",
+          "sourceIds": [
+            "life:stories"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To go to a place and collect something that is waiting for you.",
+          "simpleDefinition": "To go and get something from a place.",
+          "examples": [
+            "Can you pick up my coat from the cleaners?",
+            "I picked up the tickets on my way to work."
+          ],
+          "synonyms": [
+            "collect",
+            "fetch"
+          ],
+          "synonymNote": "Collect is common on signs and in instructions. With a pronoun, say “pick it up”.",
+          "collocations": [
+            "pick up a parcel",
+            "pick up the keys",
+            "pick up an order"
+          ],
+          "exampleForms": [
+            "picks up",
+            "picking up",
+            "picked up"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "life:crossing-entry-4",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "headword": "run out of",
+      "variants": [],
+      "tags": [
+        "PHRASE:phrasal-verb",
+        "TOPIC:travel",
+        "LESSON:life-crossing"
+      ],
+      "cefr": null,
+      "status": "ready",
+      "senses": [
+        {
+          "id": "life:crossing-sense-4",
+          "sourceIds": [
+            "life:stories"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To use the last of a supply so that none remains.",
+          "simpleDefinition": "To use all of something and have none left.",
+          "examples": [
+            "We might run out of water before we reach the next village.",
+            "The café ran out of bread before lunch."
+          ],
+          "synonyms": [
+            "use up",
+            "exhaust"
+          ],
+          "synonymNote": "If you use up your time, you spend all of it. If you run out of time, you still have something to do.",
+          "collocations": [
+            "run out of time",
+            "run out of milk",
+            "run out of fuel"
+          ],
+          "exampleForms": [
+            "runs out of",
+            "running out of",
+            "ran out of"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "life:market-entry-1",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "headword": "drop off",
+      "variants": [],
+      "tags": [
+        "PHRASE:phrasal-verb",
+        "TOPIC:daily",
+        "LESSON:life-market"
+      ],
+      "cefr": null,
+      "status": "ready",
+      "senses": [
+        {
+          "id": "life:market-sense-1",
+          "sourceIds": [
+            "life:stories"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To take something to a place and leave it there for someone.",
+          "simpleDefinition": "To take something somewhere and leave it there.",
+          "examples": [
+            "Could you drop off these books at the library?",
+            "I dropped off the parcel on my lunch break."
+          ],
+          "synonyms": [
+            "deliver",
+            "leave"
+          ],
+          "synonymNote": "If you drop off a bag, you leave it there. If you pick it up, you take it away.",
+          "collocations": [
+            "drop off a parcel",
+            "drop off some clothes",
+            "drop off the keys"
+          ],
+          "exampleForms": [
+            "drops off",
+            "dropped off",
+            "dropping off"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "life:market-entry-2",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "headword": "sort out",
+      "variants": [],
+      "tags": [
+        "PHRASE:phrasal-verb",
+        "TOPIC:daily",
+        "LESSON:life-market"
+      ],
+      "cefr": null,
+      "status": "ready",
+      "senses": [
+        {
+          "id": "life:market-sense-2",
+          "sourceIds": [
+            "life:stories"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To deal with a problem or a confusing situation until it is settled.",
+          "simpleDefinition": "To find a way to fix a problem.",
+          "examples": [
+            "I need to sort out a problem with my bill.",
+            "We sorted out the mix-up before the guests arrived."
+          ],
+          "synonyms": [
+            "resolve",
+            "fix"
+          ],
+          "synonymNote": "Resolve is more formal. Sort out is common in everyday conversation.",
+          "collocations": [
+            "sort out a problem",
+            "sort out a mix-up",
+            "sort out a misunderstanding"
+          ],
+          "exampleForms": [
+            "sorts out",
+            "sorting out",
+            "sorted out"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "life:market-entry-3",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "headword": "take turns",
+      "variants": [
+        "take it in turns"
+      ],
+      "tags": [
+        "PHRASE:collocation",
+        "TOPIC:daily",
+        "LESSON:life-market"
+      ],
+      "cefr": null,
+      "status": "ready",
+      "senses": [
+        {
+          "id": "life:market-sense-3",
+          "sourceIds": [
+            "life:stories"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To share a task or activity by doing it one person at a time.",
+          "simpleDefinition": "To do something one after another, each having a chance.",
+          "examples": [
+            "The children take turns feeding the fish.",
+            "On the long drive, we took turns at the wheel."
+          ],
+          "synonyms": [
+            "alternate",
+            "take it in turns"
+          ],
+          "synonymNote": "Take turns is usually followed by an activity ending in -ing or by “to” and a verb.",
+          "collocations": [
+            "take turns driving",
+            "take turns to speak",
+            "take turns at the desk"
+          ],
+          "exampleForms": [
+            "takes turns",
+            "taking turns",
+            "took turns",
+            "taken turns"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "life:market-entry-4",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "headword": "give away",
+      "variants": [],
+      "tags": [
+        "PHRASE:phrasal-verb",
+        "TOPIC:daily",
+        "LESSON:life-market"
+      ],
+      "cefr": null,
+      "status": "ready",
+      "senses": [
+        {
+          "id": "life:market-sense-4",
+          "sourceIds": [
+            "life:stories"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To give something you own to someone else without asking them to pay for it.",
+          "simpleDefinition": "To let someone have something for free.",
+          "examples": [
+            "We plan to give away the extra chairs.",
+            "My neighbour gave away all her old plant pots."
+          ],
+          "synonyms": [
+            "donate",
+            "give for free"
+          ],
+          "synonymNote": "Donating often supports a cause. You can give things away to anyone.",
+          "collocations": [
+            "give away clothes",
+            "give away spare tickets",
+            "give away old books"
+          ],
+          "exampleForms": [
+            "gives away",
+            "giving away",
+            "gave away",
+            "given away"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "life:rota-entry-1",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "headword": "fill in for",
+      "variants": [],
+      "tags": [
+        "PHRASE:phrasal-verb",
+        "TOPIC:business",
+        "LESSON:life-rota"
+      ],
+      "cefr": null,
+      "status": "ready",
+      "senses": [
+        {
+          "id": "life:rota-sense-1",
+          "sourceIds": [
+            "life:stories"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To take someone’s place at work or in an activity for a limited time.",
+          "simpleDefinition": "To do another person’s job while they are away.",
+          "examples": [
+            "Could you fill in for me at the morning meeting?",
+            "A retired teacher filled in for Mr Hall last week."
+          ],
+          "synonyms": [
+            "stand in for",
+            "cover for"
+          ],
+          "synonymNote": "Fill in for usually names the absent person. Fill in a form has a different meaning.",
+          "collocations": [
+            "fill in for a colleague",
+            "fill in for the manager",
+            "fill in for someone at short notice"
+          ],
+          "exampleForms": [
+            "fills in for",
+            "filled in for",
+            "filling in for"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "life:rota-entry-2",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "headword": "fall behind",
+      "variants": [],
+      "tags": [
+        "PHRASE:phrasal-verb",
+        "TOPIC:business",
+        "LESSON:life-rota"
+      ],
+      "cefr": null,
+      "status": "ready",
+      "senses": [
+        {
+          "id": "life:rota-sense-2",
+          "sourceIds": [
+            "life:stories"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To make less progress than expected, so that you are late or below the required level.",
+          "simpleDefinition": "To make less progress than expected or planned.",
+          "examples": [
+            "You can fall behind if you miss several lessons.",
+            "I fell behind with my paperwork during the move."
+          ],
+          "synonyms": [
+            "get behind",
+            "lag behind"
+          ],
+          "synonymNote": "You can fall behind with a task or fall behind someone who is moving faster.",
+          "collocations": [
+            "fall behind schedule",
+            "fall behind with work",
+            "fall behind on payments"
+          ],
+          "exampleForms": [
+            "falls behind",
+            "fell behind",
+            "fallen behind",
+            "falling behind"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "life:rota-entry-3",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "headword": "put off",
+      "variants": [],
+      "tags": [
+        "PHRASE:phrasal-verb",
+        "TOPIC:business",
+        "LESSON:life-rota"
+      ],
+      "cefr": null,
+      "status": "ready",
+      "senses": [
+        {
+          "id": "life:rota-sense-3",
+          "sourceIds": [
+            "life:stories"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To delay doing something or arrange for it to happen later.",
+          "simpleDefinition": "To move a plan or task to a later time.",
+          "examples": [
+            "They had to put off the meeting until Friday.",
+            "I kept putting off my visit to the dentist."
+          ],
+          "synonyms": [
+            "postpone",
+            "delay"
+          ],
+          "synonymNote": "Put off often describes a decision to wait. If a verb follows, use the -ing form, as in “put off deciding”.",
+          "collocations": [
+            "put off a meeting",
+            "put off a decision",
+            "put off doing something"
+          ],
+          "exampleForms": [
+            "puts off",
+            "putting off"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "life:rota-entry-4",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "headword": "catch up on",
+      "variants": [],
+      "tags": [
+        "PHRASE:phrasal-verb",
+        "TOPIC:business",
+        "LESSON:life-rota"
+      ],
+      "cefr": null,
+      "status": "ready",
+      "senses": [
+        {
+          "id": "life:rota-sense-4",
+          "sourceIds": [
+            "life:stories"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To spend time doing work or other activities you did not have time to do earlier.",
+          "simpleDefinition": "To do work that you missed or left unfinished.",
+          "examples": [
+            "I used the quiet morning to catch up on emails.",
+            "She caught up on her reading during the train journey."
+          ],
+          "synonyms": [
+            "get up to date with",
+            "make up lost ground on"
+          ],
+          "synonymNote": "You catch up on a task. If you catch up with a person, you may reach them or exchange news.",
+          "collocations": [
+            "catch up on work",
+            "catch up on the news",
+            "catch up on reading"
+          ],
+          "exampleForms": [
+            "catches up on",
+            "caught up on",
+            "catching up on"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "life:repairs-entry-1",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "headword": "keep track of",
+      "variants": [],
+      "tags": [
+        "PHRASE:expression",
+        "TOPIC:daily",
+        "LESSON:life-repairs"
+      ],
+      "cefr": null,
+      "status": "ready",
+      "senses": [
+        {
+          "id": "life:repairs-sense-1",
+          "sourceIds": [
+            "life:stories"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To pay attention to where things are or how they change over time.",
+          "simpleDefinition": "To follow what happens to someone or something so you always know the latest details.",
+          "examples": [
+            "I use a notebook to keep track of my spending.",
+            "The librarian kept track of each book on a card."
+          ],
+          "synonyms": [
+            "monitor",
+            "keep a record of"
+          ],
+          "synonymNote": "Monitor is common in reports. Keep track of is also useful in conversation about money, people or plans.",
+          "collocations": [
+            "keep track of time",
+            "keep track of costs",
+            "keep track of progress"
+          ],
+          "exampleForms": [
+            "keeps track of",
+            "kept track of",
+            "keeping track of"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "life:repairs-entry-2",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "headword": "look into",
+      "variants": [],
+      "tags": [
+        "PHRASE:phrasal-verb",
+        "TOPIC:daily",
+        "LESSON:life-repairs"
+      ],
+      "cefr": null,
+      "status": "ready",
+      "senses": [
+        {
+          "id": "life:repairs-sense-2",
+          "sourceIds": [
+            "life:stories"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To investigate a problem or situation in order to discover the facts.",
+          "simpleDefinition": "To try to find out what happened or why.",
+          "examples": [
+            "The shop promised to look into the missing order.",
+            "An engineer is looking into the cause of the noise."
+          ],
+          "synonyms": [
+            "investigate",
+            "examine"
+          ],
+          "synonymNote": "Investigate is often more formal. The object follows the whole phrase, as in “look into it”.",
+          "collocations": [
+            "look into a complaint",
+            "look into the cause",
+            "look into a problem"
+          ],
+          "exampleForms": [
+            "looks into",
+            "looked into",
+            "looking into"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "life:repairs-entry-3",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "headword": "rule out",
+      "variants": [],
+      "tags": [
+        "PHRASE:phrasal-verb",
+        "TOPIC:daily",
+        "LESSON:life-repairs"
+      ],
+      "cefr": null,
+      "status": "ready",
+      "senses": [
+        {
+          "id": "life:repairs-sense-3",
+          "sourceIds": [
+            "life:stories"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To decide that a possible explanation or choice can be excluded.",
+          "simpleDefinition": "To decide that something cannot be the answer or the cause.",
+          "examples": [
+            "We need more tests before we can rule out a fault in the wiring.",
+            "The video ruled out a loose wheel as the cause."
+          ],
+          "synonyms": [
+            "exclude",
+            "eliminate"
+          ],
+          "synonymNote": "To doubt an idea is to be unsure. To rule it out is to stop treating it as a possibility.",
+          "collocations": [
+            "rule out a cause",
+            "rule out a possibility",
+            "rule out human error"
+          ],
+          "exampleForms": [
+            "rules out",
+            "ruled out",
+            "ruling out"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "id": "life:repairs-entry-4",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "headword": "make up for",
+      "variants": [],
+      "tags": [
+        "PHRASE:phrasal-verb",
+        "TOPIC:daily",
+        "LESSON:life-repairs"
+      ],
+      "cefr": null,
+      "status": "ready",
+      "senses": [
+        {
+          "id": "life:repairs-sense-4",
+          "sourceIds": [
+            "life:stories"
+          ],
+          "partOfSpeech": "verb",
+          "definition": "To do or provide something that reduces the effect of a loss or mistake.",
+          "simpleDefinition": "To do something good to balance a mistake or a loss.",
+          "examples": [
+            "They gave us a free meal to make up for the long wait.",
+            "An extra day at the beach made up for the wet weekend."
+          ],
+          "synonyms": [
+            "compensate for",
+            "offset"
+          ],
+          "synonymNote": "Compensate for is common in formal writing. Make up for is also used in personal apologies.",
+          "collocations": [
+            "make up for lost time",
+            "make up for a mistake",
+            "make up for the delay"
+          ],
+          "exampleForms": [
+            "makes up for",
+            "making up for",
+            "made up for"
+          ],
+          "status": "ready"
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "life:crossing-reading",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "title": "The last ferry",
+      "paragraphs": [
+        {
+          "id": "life:crossing-reading-p1",
+          "text": "On Friday, Lena and her brother Sam had tickets for the last ferry to Pine Island. It left at six. Sam wanted to set off at five because the drive usually took only twenty minutes. Lena showed him a photo of a sign beside the bridge. It was closed for repairs that afternoon."
+        },
+        {
+          "id": "life:crossing-reading-p2",
+          "text": "They took the longer coast road and reached the port at 5.25. A notice said that passengers had to check in at least thirty minutes before sailing. Sam looked at his watch, then quietly bought his sister a coffee."
+        },
+        {
+          "id": "life:crossing-reading-p3",
+          "text": "At the desk, a woman told them to pick up two paper passes from a machine by the window. The email on Lena’s phone showed that they had paid, but the gate would open only when it read a code on each pass."
+        },
+        {
+          "id": "life:crossing-reading-p4",
+          "text": "As they joined the queue, the machine began to print blank slips. It had run out of ink. A member of staff brought a small printer from the office and printed passes for everyone in the queue. The ferry left at six, as planned."
+        }
+      ]
+    },
+    {
+      "id": "life:crossing-cloze",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "title": "The island walk",
+      "paragraphs": [
+        {
+          "id": "life:crossing-cloze-p1",
+          "text": "The next morning we booked a guided walk on the island. The guide wanted to [[1]] at sunrise so that we could cross the beach before the tide came in. Everyone had to check [[2]] at the visitor centre first, where a volunteer marked our names on a list."
+        },
+        {
+          "id": "life:crossing-cloze-p2",
+          "text": "We had ordered lunch boxes the night before. On our way to the beach we stopped at the bakery to [[3]] our order. The guide also asked us to fill our bottles in case we ran out [[4]] water on the far side of the island."
+        }
+      ]
+    },
+    {
+      "id": "life:market-reading",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "title": "Saturday at the swap shop",
+      "paragraphs": [
+        {
+          "id": "life:market-reading-p1",
+          "text": "On the first Saturday of each month, families can drop off a toy at the school hall and take a different one home. Each toy earns one paper ticket, no matter how much it cost. In May, a little boy brought in a wooden train and three carriages."
+        },
+        {
+          "id": "life:market-reading-p2",
+          "text": "Two volunteers gave him four tickets. A third volunteer said the train was a single toy. To sort out the disagreement, they asked the boy how he played with it. He showed them that the carriages could only move when the train pulled them. He kept one ticket."
+        },
+        {
+          "id": "life:market-reading-p3",
+          "text": "By ten, a long queue had formed at the door. The volunteers decided to take turns at the desk so that one person could walk along the queue explaining the rules. People with sets of toys began putting the pieces together before they reached the desk."
+        },
+        {
+          "id": "life:market-reading-p4",
+          "text": "At noon, two puzzles were still on the shelf. Their owners had agreed that the school could give away anything left after the swap. On Monday, both puzzles appeared in the waiting room of a local clinic."
+        }
+      ]
+    },
+    {
+      "id": "life:market-cloze",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "title": "The village book table",
+      "paragraphs": [
+        {
+          "id": "life:market-cloze-p1",
+          "text": "Our village is holding its first book exchange on Friday. You can [[1]] your spare books at the hall on Thursday and leave them with the caretaker. Please write your initials on the bag so we can sort [[2]] any mix-up over who brought what."
+        },
+        {
+          "id": "life:market-cloze-p2",
+          "text": "The exchange will be open for three hours. Our three volunteers will [[3]] at the table, each working alone for one hour. With the owners’ permission, we will give [[4]] all the books left at closing time to a youth club free of charge."
+        }
+      ]
+    },
+    {
+      "id": "life:rota-reading",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "title": "A gap in the rota",
+      "paragraphs": [
+        {
+          "id": "life:rota-reading-p1",
+          "text": "When a colleague called in sick, Jo agreed to fill in for him at the front desk of a small theatre. She normally spent Friday afternoons checking the names on group bookings. At the desk she could still see the booking system, so she expected to get both jobs done."
+        },
+        {
+          "id": "life:rota-reading-p2",
+          "text": "For each school booking, Jo had to compare two lists line by line. Whenever the phone rang, she lost her place. By three she could see why the previous manager had warned her that even a quiet box office could make someone fall behind."
+        },
+        {
+          "id": "life:rota-reading-p3",
+          "text": "A teacher needed the final number of seats by four to book a coach of the right size. Jo decided to put off a meeting about next season’s posters. The designer agreed to meet on Monday and offered to answer the phone for twenty minutes."
+        },
+        {
+          "id": "life:rota-reading-p4",
+          "text": "That gave Jo time to finish the school list. She stayed another hour after the theatre closed to catch up on the other bookings. The next Friday’s rota included the name of a second person who would cover the phones during checks."
+        }
+      ]
+    },
+    {
+      "id": "life:rota-cloze",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "title": "A deadline at the print shop",
+      "paragraphs": [
+        {
+          "id": "life:rota-cloze-p1",
+          "text": "On Monday, our usual packer took the day off. Our supervisor had done the job before, so she offered to fill in [[1]] him. The design team was starting to [[2]] schedule, with only two catalogue pages ready at noon instead of the planned ten."
+        },
+        {
+          "id": "life:rota-cloze-p2",
+          "text": "The client was happy to wait an extra day for a colour test. That meant we could [[3]] the test until Tuesday and spend the afternoon on the catalogue. With the packing finished, our supervisor used the following morning to catch up [[4]] her own design work."
+        }
+      ]
+    },
+    {
+      "id": "life:repairs-reading",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "title": "The missing bikes",
+      "paragraphs": [
+        {
+          "id": "life:repairs-reading-p1",
+          "text": "The bike library lent out twenty bicycles each Saturday. Volunteers used a shared file to keep track of returns. At the end of one busy weekend, the screen showed that three bikes were still on loan. All three borrowers insisted that they had brought them back."
+        },
+        {
+          "id": "life:repairs-reading-p2",
+          "text": "The coordinator asked Mina to look into the problem before sending out any bills. The main shed held seventeen bikes. Mina then checked the paper slips that volunteers gave to returning riders. Each of the three borrowers had a slip signed by the same volunteer."
+        },
+        {
+          "id": "life:repairs-reading-p3",
+          "text": "That volunteer remembered moving three bikes with flat tyres into the repair room. The numbers on their frames matched the three missing entries. Mina could now rule out theft. The volunteer had recorded the faults in the repair book but had left the returns file untouched."
+        },
+        {
+          "id": "life:repairs-reading-p4",
+          "text": "To make up for the worry caused by the reminder messages, the library offered each of the three riders a free helmet fitting. A week later, the repair book had a new box beside every entry. Volunteers had to tick it once they had updated the returns file."
+        }
+      ]
+    },
+    {
+      "id": "life:repairs-cloze",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "title": "Parcels at the wrong desk",
+      "paragraphs": [
+        {
+          "id": "life:repairs-cloze-p1",
+          "text": "Our building has two reception desks. Both use the same electronic log to keep track [[1]] incoming parcels. After four residents complained that their deliveries had disappeared, the manager asked me to [[2]] the complaints and report what I found."
+        },
+        {
+          "id": "life:repairs-cloze-p2",
+          "text": "I found all four parcels in a cupboard at the smaller desk. The labels still showed the correct names and flat numbers, so I could [[3]] a mistake in the addresses. Someone had simply forgotten to send the collection notices."
+        },
+        {
+          "id": "life:repairs-cloze-p3",
+          "text": "We offered to carry the heavy boxes upstairs to make up [[4]] the delay. Now the person who stores a parcel also checks that the resident has received a message."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "life:crossing-reading-q1",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "comprehension",
+      "origin": "original",
+      "title": "A change of plan",
+      "instructions": "Choose the best answer from the passage.",
+      "prompt": "Why did Lena show Sam the photo?",
+      "passageId": "life:crossing-reading",
+      "passageRevision": 1,
+      "explanation": "Sam based his plan on a twenty-minute drive. The closed bridge meant that estimate no longer applied.",
+      "evidenceParagraphIds": [
+        "life:crossing-reading-p1",
+        "life:crossing-reading-p2"
+      ],
+      "senseIds": [
+        "life:crossing-sense-1"
+      ],
+      "tags": [
+        "LESSON:life-crossing",
+        "TITLE:The last ferry",
+        "LEVEL:B1",
+        "MODE:reading",
+        "ORDER:1"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:crossing-reading-q1-option-a",
+            "text": "To suggest a stop at the bridge"
+          },
+          {
+            "id": "life:crossing-reading-q1-option-b",
+            "text": "To show why the normal driving time was unreliable"
+          },
+          {
+            "id": "life:crossing-reading-q1-option-c",
+            "text": "To explain a change to the ferry time"
+          }
+        ],
+        "correctIds": [
+          "life:crossing-reading-q1-option-b"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:crossing-reading-q1-option-a": "The sign reports a problem with the route. There is no plan to visit the bridge.",
+        "life:crossing-reading-q1-option-b": "The closed bridge meant they could not take their usual route.",
+        "life:crossing-reading-q1-option-c": "The sign concerns the road. The ferry still leaves at six."
+      }
+    },
+    {
+      "id": "life:crossing-reading-q2",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "true-false-not-given",
+      "origin": "original",
+      "title": "Time at the port",
+      "instructions": "Choose True if the text agrees, False if it contradicts the claim, or Not Given if there is too little information.",
+      "prompt": "They reached the port five minutes before the latest time for passengers to check in.",
+      "passageId": "life:crossing-reading",
+      "passageRevision": 1,
+      "explanation": "Counting back thirty minutes from six gives a deadline of 5.30. They arrived at 5.25.",
+      "evidenceParagraphIds": [
+        "life:crossing-reading-p1",
+        "life:crossing-reading-p2"
+      ],
+      "senseIds": [
+        "life:crossing-sense-2"
+      ],
+      "tags": [
+        "LESSON:life-crossing",
+        "TITLE:The last ferry",
+        "LEVEL:B1",
+        "MODE:reading",
+        "ORDER:2"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:crossing-reading-q2-option-a",
+            "text": "True"
+          },
+          {
+            "id": "life:crossing-reading-q2-option-b",
+            "text": "False"
+          },
+          {
+            "id": "life:crossing-reading-q2-option-c",
+            "text": "Not Given"
+          }
+        ],
+        "correctIds": [
+          "life:crossing-reading-q2-option-a"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:crossing-reading-q2-option-a": "Their arrival was five minutes before 5.30.",
+        "life:crossing-reading-q2-option-b": "A 5.25 arrival left a small margin.",
+        "life:crossing-reading-q2-option-c": "The departure time, required margin and arrival time are all given."
+      }
+    },
+    {
+      "id": "life:crossing-reading-q3",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "short-answer",
+      "origin": "original",
+      "title": "At the gate",
+      "instructions": "Use ONE WORD from the passage.",
+      "prompt": "What did the gate need to read on each paper pass?",
+      "passageId": "life:crossing-reading",
+      "passageRevision": 1,
+      "explanation": "The email proved payment. Each paper pass carried a code that let one passenger through the gate.",
+      "evidenceParagraphIds": [
+        "life:crossing-reading-p3"
+      ],
+      "senseIds": [
+        "life:crossing-sense-3"
+      ],
+      "tags": [
+        "LESSON:life-crossing",
+        "TITLE:The last ferry",
+        "LEVEL:B1",
+        "MODE:reading",
+        "ORDER:3"
+      ],
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "life:crossing-reading-q3-answer",
+            "prompt": "Your answer",
+            "accepted": [
+              "code"
+            ],
+            "caseSensitive": false,
+            "maxWords": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "life:crossing-reading-q4",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "comprehension",
+      "origin": "original",
+      "title": "A quick solution",
+      "instructions": "Choose the best answer from the passage.",
+      "prompt": "What did the member of staff do when the machine failed?",
+      "passageId": "life:crossing-reading",
+      "passageRevision": 1,
+      "explanation": "The staff member found a different way to print the same documents. Passengers could still use their paper passes.",
+      "evidenceParagraphIds": [
+        "life:crossing-reading-p3",
+        "life:crossing-reading-p4"
+      ],
+      "senseIds": [
+        "life:crossing-sense-4"
+      ],
+      "tags": [
+        "LESSON:life-crossing",
+        "TITLE:The last ferry",
+        "LEVEL:B1",
+        "MODE:reading",
+        "ORDER:4"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:crossing-reading-q4-option-a",
+            "text": "Changed the ink in the machine"
+          },
+          {
+            "id": "life:crossing-reading-q4-option-b",
+            "text": "Allowed passengers to show their emails"
+          },
+          {
+            "id": "life:crossing-reading-q4-option-c",
+            "text": "Used another device to issue the passes"
+          }
+        ],
+        "correctIds": [
+          "life:crossing-reading-q4-option-c"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:crossing-reading-q4-option-a": "Ink was the problem, but the account does not describe replacing it.",
+        "life:crossing-reading-q4-option-b": "The staff member still printed the passes.",
+        "life:crossing-reading-q4-option-c": "A printer from the office replaced the machine for this job."
+      }
+    },
+    {
+      "id": "life:crossing-cloze-q1",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "multiple-choice-cloze",
+      "origin": "original",
+      "title": "An early start",
+      "instructions": "Choose the phrase that fits the passage.",
+      "prompt": "The guide wanted to ___ at sunrise so that we could cross the beach before the tide came in.",
+      "passageId": "life:crossing-cloze",
+      "passageRevision": 1,
+      "explanation": "The tide sets a limit on when the group can cross. To set off at sunrise means to begin the journey then.",
+      "evidenceParagraphIds": [
+        "life:crossing-cloze-p1"
+      ],
+      "senseIds": [
+        "life:crossing-sense-1"
+      ],
+      "tags": [
+        "LESSON:life-crossing",
+        "TITLE:The last ferry",
+        "LEVEL:B1",
+        "MODE:cloze",
+        "ORDER:1"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:crossing-cloze-q1-option-a",
+            "text": "turn back"
+          },
+          {
+            "id": "life:crossing-cloze-q1-option-b",
+            "text": "stay behind"
+          },
+          {
+            "id": "life:crossing-cloze-q1-option-c",
+            "text": "set off"
+          },
+          {
+            "id": "life:crossing-cloze-q1-option-d",
+            "text": "settle down"
+          }
+        ],
+        "correctIds": [
+          "life:crossing-cloze-q1-option-c"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:crossing-cloze-q1-option-a": "Turning back means returning towards the start of a trip already in progress.",
+        "life:crossing-cloze-q1-option-b": "Someone who stays behind does not leave with the group.",
+        "life:crossing-cloze-q1-option-c": "The guide is choosing a time to start the walk.",
+        "life:crossing-cloze-q1-option-d": "Settling down suggests becoming comfortable or calm in one place."
+      }
+    },
+    {
+      "id": "life:crossing-cloze-q2",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "open-cloze",
+      "origin": "original",
+      "title": "The attendance list",
+      "instructions": "Write ONE WORD to complete the phrase.",
+      "prompt": "Everyone had to check {{life:crossing-cloze-q2-answer}} at the visitor centre first, where a volunteer marked our names on a list.",
+      "passageId": "life:crossing-cloze",
+      "passageRevision": 1,
+      "explanation": "The volunteer records each walker’s arrival. Check in means to register on arrival. Check out would suggest leaving.",
+      "evidenceParagraphIds": [
+        "life:crossing-cloze-p1"
+      ],
+      "senseIds": [
+        "life:crossing-sense-2"
+      ],
+      "tags": [
+        "LESSON:life-crossing",
+        "TITLE:The last ferry",
+        "LEVEL:B1",
+        "MODE:cloze",
+        "ORDER:2"
+      ],
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "life:crossing-cloze-q2-answer",
+            "prompt": "Gap 2",
+            "accepted": [
+              "in"
+            ],
+            "caseSensitive": false,
+            "maxWords": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "life:crossing-cloze-q3",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "multiple-choice-cloze",
+      "origin": "original",
+      "title": "A stop at the bakery",
+      "instructions": "Choose the phrase that fits the passage.",
+      "prompt": "On our way to the beach we stopped at the bakery to ___ our order.",
+      "passageId": "life:crossing-cloze",
+      "passageRevision": 1,
+      "explanation": "The order was placed last night. Stopping at the bakery on the way to the beach gives the group a chance to collect it.",
+      "evidenceParagraphIds": [
+        "life:crossing-cloze-p2"
+      ],
+      "senseIds": [
+        "life:crossing-sense-3"
+      ],
+      "tags": [
+        "LESSON:life-crossing",
+        "TITLE:The last ferry",
+        "LEVEL:B1",
+        "MODE:cloze",
+        "ORDER:3"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:crossing-cloze-q3-option-a",
+            "text": "pick up"
+          },
+          {
+            "id": "life:crossing-cloze-q3-option-b",
+            "text": "put off"
+          },
+          {
+            "id": "life:crossing-cloze-q3-option-c",
+            "text": "write down"
+          },
+          {
+            "id": "life:crossing-cloze-q3-option-d",
+            "text": "drop off"
+          }
+        ],
+        "correctIds": [
+          "life:crossing-cloze-q3-option-a"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:crossing-cloze-q3-option-a": "The lunch boxes were already ordered. Now the walkers need to collect them.",
+        "life:crossing-cloze-q3-option-b": "To put something off is to delay it. The group needs its food now.",
+        "life:crossing-cloze-q3-option-c": "The order had already been placed the previous evening.",
+        "life:crossing-cloze-q3-option-d": "This would mean bringing something to the bakery. The walkers are collecting food there."
+      }
+    },
+    {
+      "id": "life:crossing-cloze-q4",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "open-cloze",
+      "origin": "original",
+      "title": "Enough for the walk",
+      "instructions": "Write ONE WORD to complete the phrase.",
+      "prompt": "The guide also asked us to fill our bottles in case we ran out {{life:crossing-cloze-q4-answer}} water on the far side of the island.",
+      "passageId": "life:crossing-cloze",
+      "passageRevision": 1,
+      "explanation": "Run out of takes the name of the supply that is gone. You can also say “our water ran out” when the supply is the subject.",
+      "evidenceParagraphIds": [
+        "life:crossing-cloze-p2"
+      ],
+      "senseIds": [
+        "life:crossing-sense-4"
+      ],
+      "tags": [
+        "LESSON:life-crossing",
+        "TITLE:The last ferry",
+        "LEVEL:B1",
+        "MODE:cloze",
+        "ORDER:4"
+      ],
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "life:crossing-cloze-q4-answer",
+            "prompt": "Gap 4",
+            "accepted": [
+              "of"
+            ],
+            "caseSensitive": false,
+            "maxWords": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "life:market-reading-q1",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "comprehension",
+      "origin": "original",
+      "title": "What counts?",
+      "instructions": "Choose the best answer from the passage.",
+      "prompt": "How does the swap shop decide the number of tickets a family earns?",
+      "passageId": "life:market-reading",
+      "passageRevision": 1,
+      "explanation": "Each accepted toy earns one ticket. The volunteers have to decide whether several pieces belong to a single toy.",
+      "evidenceParagraphIds": [
+        "life:market-reading-p1"
+      ],
+      "senseIds": [
+        "life:market-sense-1"
+      ],
+      "tags": [
+        "LESSON:life-market",
+        "TITLE:Saturday at the swap shop",
+        "LEVEL:B1",
+        "MODE:reading",
+        "ORDER:1"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:market-reading-q1-option-a",
+            "text": "By counting the toys it accepts"
+          },
+          {
+            "id": "life:market-reading-q1-option-b",
+            "text": "By checking the original price of the toys"
+          },
+          {
+            "id": "life:market-reading-q1-option-c",
+            "text": "By counting the children in the family"
+          }
+        ],
+        "correctIds": [
+          "life:market-reading-q1-option-a"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:market-reading-q1-option-a": "The rule gives one ticket for each toy.",
+        "life:market-reading-q1-option-b": "The price makes no difference to the number of tickets.",
+        "life:market-reading-q1-option-c": "The rule concerns toys. The number of children is never mentioned."
+      }
+    },
+    {
+      "id": "life:market-reading-q2",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "true-false-not-given",
+      "origin": "original",
+      "title": "The train set",
+      "instructions": "Choose True if the text agrees, False if it contradicts the claim, or Not Given if there is too little information.",
+      "prompt": "In the end, the boy kept all four tickets.",
+      "passageId": "life:market-reading",
+      "passageRevision": 1,
+      "explanation": "Four tickets were handed out at first. The final decision came after the boy showed how the train worked, and he kept one.",
+      "evidenceParagraphIds": [
+        "life:market-reading-p2"
+      ],
+      "senseIds": [
+        "life:market-sense-2"
+      ],
+      "tags": [
+        "LESSON:life-market",
+        "TITLE:Saturday at the swap shop",
+        "LEVEL:B1",
+        "MODE:reading",
+        "ORDER:2"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:market-reading-q2-option-a",
+            "text": "True"
+          },
+          {
+            "id": "life:market-reading-q2-option-b",
+            "text": "False"
+          },
+          {
+            "id": "life:market-reading-q2-option-c",
+            "text": "Not Given"
+          }
+        ],
+        "correctIds": [
+          "life:market-reading-q2-option-b"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:market-reading-q2-option-a": "Four was the first count, before the volunteers settled the matter.",
+        "life:market-reading-q2-option-b": "The last sentence gives the final number as one.",
+        "life:market-reading-q2-option-c": "The text states exactly how many tickets he kept."
+      }
+    },
+    {
+      "id": "life:market-reading-q3",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "comprehension",
+      "origin": "original",
+      "title": "While people waited",
+      "instructions": "Choose the best answer from the passage.",
+      "prompt": "Why was it useful to have a volunteer walking along the queue?",
+      "passageId": "life:market-reading",
+      "passageRevision": 1,
+      "explanation": "The disagreement about the train showed why a set could take time to check. Explaining the rule early helped families group pieces in advance.",
+      "evidenceParagraphIds": [
+        "life:market-reading-p2",
+        "life:market-reading-p3"
+      ],
+      "senseIds": [
+        "life:market-sense-3"
+      ],
+      "tags": [
+        "LESSON:life-market",
+        "TITLE:Saturday at the swap shop",
+        "LEVEL:B1",
+        "MODE:reading",
+        "ORDER:3"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:market-reading-q3-option-a",
+            "text": "Families could leave before the swap began."
+          },
+          {
+            "id": "life:market-reading-q3-option-b",
+            "text": "Children could trade their tickets for money."
+          },
+          {
+            "id": "life:market-reading-q3-option-c",
+            "text": "Families could prepare sets before reaching the desk."
+          }
+        ],
+        "correctIds": [
+          "life:market-reading-q3-option-c"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:market-reading-q3-option-a": "Families were preparing to visit the desk.",
+        "life:market-reading-q3-option-b": "The swap used tickets to exchange toys. There is no cash payment.",
+        "life:market-reading-q3-option-c": "They began putting pieces together after hearing the rules."
+      }
+    },
+    {
+      "id": "life:market-reading-q4",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "short-answer",
+      "origin": "original",
+      "title": "A new home",
+      "instructions": "Use TWO WORDS from the passage.",
+      "prompt": "Which TWO WORDS name the part of the clinic where the puzzles were placed?",
+      "passageId": "life:market-reading",
+      "passageRevision": 1,
+      "explanation": "The clinic is the building. “Waiting room” gives the exact location inside it.",
+      "evidenceParagraphIds": [
+        "life:market-reading-p4"
+      ],
+      "senseIds": [
+        "life:market-sense-4"
+      ],
+      "tags": [
+        "LESSON:life-market",
+        "TITLE:Saturday at the swap shop",
+        "LEVEL:B1",
+        "MODE:reading",
+        "ORDER:4"
+      ],
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "life:market-reading-q4-answer",
+            "prompt": "Your answer",
+            "accepted": [
+              "waiting room"
+            ],
+            "caseSensitive": false,
+            "maxWords": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "life:market-cloze-q1",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "multiple-choice-cloze",
+      "origin": "original",
+      "title": "The day before",
+      "instructions": "Choose the phrase that fits the passage.",
+      "prompt": "You can ___ your spare books at the hall on Thursday and leave them with the caretaker.",
+      "passageId": "life:market-cloze",
+      "passageRevision": 1,
+      "explanation": "Leaving the books with the caretaker is the clue. Drop off describes a brief visit to deliver something.",
+      "evidenceParagraphIds": [
+        "life:market-cloze-p1"
+      ],
+      "senseIds": [
+        "life:market-sense-1"
+      ],
+      "tags": [
+        "LESSON:life-market",
+        "TITLE:Saturday at the swap shop",
+        "LEVEL:B1",
+        "MODE:cloze",
+        "ORDER:1"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:market-cloze-q1-option-a",
+            "text": "pick up"
+          },
+          {
+            "id": "life:market-cloze-q1-option-b",
+            "text": "drop off"
+          },
+          {
+            "id": "life:market-cloze-q1-option-c",
+            "text": "take back"
+          },
+          {
+            "id": "life:market-cloze-q1-option-d",
+            "text": "hold on to"
+          }
+        ],
+        "correctIds": [
+          "life:market-cloze-q1-option-b"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:market-cloze-q1-option-a": "Picking up means collecting the books. Here people bring them in.",
+        "life:market-cloze-q1-option-b": "People leave their spare books at the hall for the exchange.",
+        "life:market-cloze-q1-option-c": "This would suggest the books had previously come from the hall.",
+        "life:market-cloze-q1-option-d": "Holding on to the books conflicts with leaving them with the caretaker."
+      }
+    },
+    {
+      "id": "life:market-cloze-q2",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "open-cloze",
+      "origin": "original",
+      "title": "Names on bags",
+      "instructions": "Write ONE WORD to complete the phrase.",
+      "prompt": "Please write your initials on the bag so we can sort {{life:market-cloze-q2-answer}} any mix-up over who brought what.",
+      "passageId": "life:market-cloze",
+      "passageRevision": 1,
+      "explanation": "The organisers need to solve a problem. Sort out a mix-up means to clear up confusion about what happened.",
+      "evidenceParagraphIds": [
+        "life:market-cloze-p1"
+      ],
+      "senseIds": [
+        "life:market-sense-2"
+      ],
+      "tags": [
+        "LESSON:life-market",
+        "TITLE:Saturday at the swap shop",
+        "LEVEL:B1",
+        "MODE:cloze",
+        "ORDER:2"
+      ],
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "life:market-cloze-q2-answer",
+            "prompt": "Gap 2",
+            "accepted": [
+              "out"
+            ],
+            "caseSensitive": false,
+            "maxWords": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "life:market-cloze-q3",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "multiple-choice-cloze",
+      "origin": "original",
+      "title": "Sharing the work",
+      "instructions": "Choose the phrase that fits the passage.",
+      "prompt": "Our three volunteers will ___ at the table, each working alone for one hour.",
+      "passageId": "life:market-cloze",
+      "passageRevision": 1,
+      "explanation": "Three people cover three hours, one person at a time. When people share a job in this way, they take turns.",
+      "evidenceParagraphIds": [
+        "life:market-cloze-p2"
+      ],
+      "senseIds": [
+        "life:market-sense-3"
+      ],
+      "tags": [
+        "LESSON:life-market",
+        "TITLE:Saturday at the swap shop",
+        "LEVEL:B1",
+        "MODE:cloze",
+        "ORDER:3"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:market-cloze-q3-option-a",
+            "text": "work together"
+          },
+          {
+            "id": "life:market-cloze-q3-option-b",
+            "text": "double up"
+          },
+          {
+            "id": "life:market-cloze-q3-option-c",
+            "text": "meet up"
+          },
+          {
+            "id": "life:market-cloze-q3-option-d",
+            "text": "take turns"
+          }
+        ],
+        "correctIds": [
+          "life:market-cloze-q3-option-d"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:market-cloze-q3-option-a": "Working together at the table would conflict with each person working alone.",
+        "life:market-cloze-q3-option-b": "Doubling up would put two volunteers on the same duty at once.",
+        "life:market-cloze-q3-option-c": "Meeting at a place does not explain the separate periods of work.",
+        "life:market-cloze-q3-option-d": "Each volunteer covers a different hour at the table."
+      }
+    },
+    {
+      "id": "life:market-cloze-q4",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "open-cloze",
+      "origin": "original",
+      "title": "Spare books",
+      "instructions": "Write ONE WORD beginning with “a” to complete the phrase.",
+      "prompt": "With the owners’ permission, we will give {{life:market-cloze-q4-answer}} all the books left at closing time to a youth club free of charge.",
+      "passageId": "life:market-cloze",
+      "passageRevision": 1,
+      "explanation": "Free of charge points to give away, meaning to let someone have something without payment. The recipient follows “to”.",
+      "evidenceParagraphIds": [
+        "life:market-cloze-p2"
+      ],
+      "senseIds": [
+        "life:market-sense-4"
+      ],
+      "tags": [
+        "LESSON:life-market",
+        "TITLE:Saturday at the swap shop",
+        "LEVEL:B1",
+        "MODE:cloze",
+        "ORDER:4"
+      ],
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "life:market-cloze-q4-answer",
+            "prompt": "Gap 4",
+            "accepted": [
+              "away"
+            ],
+            "caseSensitive": false,
+            "maxWords": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "life:rota-reading-q1",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "comprehension",
+      "origin": "original",
+      "title": "One desk, two jobs",
+      "instructions": "Choose the best answer from the passage.",
+      "prompt": "What first made Jo think she could do both jobs?",
+      "passageId": "life:rota-reading",
+      "passageRevision": 1,
+      "explanation": "Jo treated access to the system as the main requirement. She had yet to discover how much each interruption would cost her.",
+      "evidenceParagraphIds": [
+        "life:rota-reading-p1",
+        "life:rota-reading-p2"
+      ],
+      "senseIds": [
+        "life:rota-sense-1"
+      ],
+      "tags": [
+        "LESSON:life-rota",
+        "TITLE:A gap in the rota",
+        "LEVEL:B2",
+        "MODE:reading",
+        "ORDER:1"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:rota-reading-q1-option-a",
+            "text": "Her colleague expected to return before lunch."
+          },
+          {
+            "id": "life:rota-reading-q1-option-b",
+            "text": "The theatre had stopped taking group bookings."
+          },
+          {
+            "id": "life:rota-reading-q1-option-c",
+            "text": "She had access to the booking system at the front desk."
+          }
+        ],
+        "correctIds": [
+          "life:rota-reading-q1-option-c"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:rota-reading-q1-option-a": "There is no information about when her colleague would return.",
+        "life:rota-reading-q1-option-b": "Jo still needed to check the names on group bookings.",
+        "life:rota-reading-q1-option-c": "Being able to see the system made the two tasks seem compatible."
+      }
+    },
+    {
+      "id": "life:rota-reading-q2",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "true-false-not-given",
+      "origin": "original",
+      "title": "Losing her place",
+      "instructions": "Choose True if the text agrees, False if it contradicts the claim, or Not Given if there is too little information.",
+      "prompt": "The theatre received more phone calls that Friday than on a typical Friday.",
+      "passageId": "life:rota-reading",
+      "passageRevision": 1,
+      "explanation": "The text shows the effect of interruptions. It gives no figures or comparison with a usual Friday.",
+      "evidenceParagraphIds": [
+        "life:rota-reading-p2"
+      ],
+      "senseIds": [
+        "life:rota-sense-2"
+      ],
+      "tags": [
+        "LESSON:life-rota",
+        "TITLE:A gap in the rota",
+        "LEVEL:B2",
+        "MODE:reading",
+        "ORDER:2"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:rota-reading-q2-option-a",
+            "text": "True"
+          },
+          {
+            "id": "life:rota-reading-q2-option-b",
+            "text": "False"
+          },
+          {
+            "id": "life:rota-reading-q2-option-c",
+            "text": "Not Given"
+          }
+        ],
+        "correctIds": [
+          "life:rota-reading-q2-option-c"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:rota-reading-q2-option-a": "Several interruptions do not prove the number was unusually high.",
+        "life:rota-reading-q2-option-b": "The comment about a quiet box office is a general warning, not a comparison of two Fridays.",
+        "life:rota-reading-q2-option-c": "The passage reports no usual or actual call totals."
+      }
+    },
+    {
+      "id": "life:rota-reading-q3",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "short-answer",
+      "origin": "original",
+      "title": "The four o’clock deadline",
+      "instructions": "Use NO MORE THAN TWO WORDS from the passage.",
+      "prompt": "What did the teacher need to book once the seat total was confirmed?",
+      "passageId": "life:rota-reading",
+      "passageRevision": 1,
+      "explanation": "The teacher already had a theatre booking. The number of seats would determine the size of the coach for the journey.",
+      "evidenceParagraphIds": [
+        "life:rota-reading-p3"
+      ],
+      "senseIds": [
+        "life:rota-sense-3"
+      ],
+      "tags": [
+        "LESSON:life-rota",
+        "TITLE:A gap in the rota",
+        "LEVEL:B2",
+        "MODE:reading",
+        "ORDER:3"
+      ],
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "life:rota-reading-q3-answer",
+            "prompt": "Your answer",
+            "accepted": [
+              "a coach",
+              "coach"
+            ],
+            "caseSensitive": false,
+            "maxWords": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "life:rota-reading-q4",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "comprehension",
+      "origin": "original",
+      "title": "A change to the rota",
+      "instructions": "Choose the best answer from the passage.",
+      "prompt": "Which lesson does the new rota seem to reflect?",
+      "passageId": "life:rota-reading",
+      "passageRevision": 1,
+      "explanation": "The designer’s temporary help let Jo finish the urgent list. The new rota makes similar protection part of the weekly routine.",
+      "evidenceParagraphIds": [
+        "life:rota-reading-p2",
+        "life:rota-reading-p3",
+        "life:rota-reading-p4"
+      ],
+      "senseIds": [
+        "life:rota-sense-4"
+      ],
+      "tags": [
+        "LESSON:life-rota",
+        "TITLE:A gap in the rota",
+        "LEVEL:B2",
+        "MODE:reading",
+        "ORDER:4"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:rota-reading-q4-option-a",
+            "text": "List checks need time free from calls."
+          },
+          {
+            "id": "life:rota-reading-q4-option-b",
+            "text": "Staff should finish all checks after closing."
+          },
+          {
+            "id": "life:rota-reading-q4-option-c",
+            "text": "Designers should take over all group bookings."
+          }
+        ],
+        "correctIds": [
+          "life:rota-reading-q4-option-a"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:rota-reading-q4-option-a": "A named colleague will cover calls while another checks the lists.",
+        "life:rota-reading-q4-option-b": "Jo stayed late once. The new plan provides help during the shift.",
+        "life:rota-reading-q4-option-c": "The designer helped with calls. The new rota does not make designers responsible for bookings."
+      }
+    },
+    {
+      "id": "life:rota-cloze-q1",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "open-cloze",
+      "origin": "original",
+      "title": "Temporary cover",
+      "instructions": "Write ONE WORD to complete the phrase.",
+      "prompt": "Our supervisor had done the job before, so she offered to fill in {{life:rota-cloze-q1-answer}} him.",
+      "passageId": "life:rota-cloze",
+      "passageRevision": 1,
+      "explanation": "Fill in for introduces the person whose duties someone else is taking over. The supervisor is replacing the packer for one day.",
+      "evidenceParagraphIds": [
+        "life:rota-cloze-p1"
+      ],
+      "senseIds": [
+        "life:rota-sense-1"
+      ],
+      "tags": [
+        "LESSON:life-rota",
+        "TITLE:A gap in the rota",
+        "LEVEL:B2",
+        "MODE:cloze",
+        "ORDER:1"
+      ],
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "life:rota-cloze-q1-answer",
+            "prompt": "Gap 1",
+            "accepted": [
+              "for"
+            ],
+            "caseSensitive": false,
+            "maxWords": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "life:rota-cloze-q2",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "multiple-choice-cloze",
+      "origin": "original",
+      "title": "Running late",
+      "instructions": "Choose the phrase that fits the passage.",
+      "prompt": "The design team was starting to ___ schedule, with only two catalogue pages ready at noon instead of the planned ten.",
+      "passageId": "life:rota-cloze",
+      "passageRevision": 1,
+      "explanation": "The team finished two pages when it had planned to finish ten. To fall behind schedule means to make less progress than planned.",
+      "evidenceParagraphIds": [
+        "life:rota-cloze-p1"
+      ],
+      "senseIds": [
+        "life:rota-sense-2"
+      ],
+      "tags": [
+        "LESSON:life-rota",
+        "TITLE:A gap in the rota",
+        "LEVEL:B2",
+        "MODE:cloze",
+        "ORDER:2"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:rota-cloze-q2-option-a",
+            "text": "stay on"
+          },
+          {
+            "id": "life:rota-cloze-q2-option-b",
+            "text": "fall behind"
+          },
+          {
+            "id": "life:rota-cloze-q2-option-c",
+            "text": "get ahead of"
+          },
+          {
+            "id": "life:rota-cloze-q2-option-d",
+            "text": "draw up a"
+          }
+        ],
+        "correctIds": [
+          "life:rota-cloze-q2-option-b"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:rota-cloze-q2-option-a": "To stay on schedule, the team needed ten pages ready by noon.",
+        "life:rota-cloze-q2-option-b": "The team was eight pages short of its target at noon.",
+        "life:rota-cloze-q2-option-c": "Getting ahead of schedule would mean completing more than ten pages by noon.",
+        "life:rota-cloze-q2-option-d": "Drawing up a schedule means making a plan. The target of ten pages shows there was already a plan."
+      }
+    },
+    {
+      "id": "life:rota-cloze-q3",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "multiple-choice-cloze",
+      "origin": "original",
+      "title": "A flexible client",
+      "instructions": "Choose the phrase that fits the passage.",
+      "prompt": "That meant we could ___ the test until Tuesday and spend the afternoon on the catalogue.",
+      "passageId": "life:rota-cloze",
+      "passageRevision": 1,
+      "explanation": "The test is still planned, but the date has moved. Put off works with “until” to introduce the new date.",
+      "evidenceParagraphIds": [
+        "life:rota-cloze-p2"
+      ],
+      "senseIds": [
+        "life:rota-sense-3"
+      ],
+      "tags": [
+        "LESSON:life-rota",
+        "TITLE:A gap in the rota",
+        "LEVEL:B2",
+        "MODE:cloze",
+        "ORDER:3"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:rota-cloze-q3-option-a",
+            "text": "bring forward"
+          },
+          {
+            "id": "life:rota-cloze-q3-option-b",
+            "text": "carry out"
+          },
+          {
+            "id": "life:rota-cloze-q3-option-c",
+            "text": "put off"
+          },
+          {
+            "id": "life:rota-cloze-q3-option-d",
+            "text": "speed up"
+          }
+        ],
+        "correctIds": [
+          "life:rota-cloze-q3-option-c"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:rota-cloze-q3-option-a": "Bringing a test forward moves it to an earlier date. The client agrees to wait longer.",
+        "life:rota-cloze-q3-option-b": "Carrying out a test means performing it. The afternoon has been given to the catalogue instead.",
+        "life:rota-cloze-q3-option-c": "The team moves the test to a later date because the client can wait.",
+        "life:rota-cloze-q3-option-d": "Speeding up the test would change how long it takes. The team is changing the date."
+      }
+    },
+    {
+      "id": "life:rota-cloze-q4",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "open-cloze",
+      "origin": "original",
+      "title": "The next morning",
+      "instructions": "Write ONE WORD beginning with “o” to complete the phrase.",
+      "prompt": "With the packing finished, our supervisor used the following morning to catch up {{life:rota-cloze-q4-answer}} her own design work.",
+      "passageId": "life:rota-cloze",
+      "passageRevision": 1,
+      "explanation": "The supervisor is dealing with work left undone on Monday. Catch up on introduces the missed task or activity.",
+      "evidenceParagraphIds": [
+        "life:rota-cloze-p2"
+      ],
+      "senseIds": [
+        "life:rota-sense-4"
+      ],
+      "tags": [
+        "LESSON:life-rota",
+        "TITLE:A gap in the rota",
+        "LEVEL:B2",
+        "MODE:cloze",
+        "ORDER:4"
+      ],
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "life:rota-cloze-q4-answer",
+            "prompt": "Gap 4",
+            "accepted": [
+              "on"
+            ],
+            "caseSensitive": false,
+            "maxWords": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "life:repairs-reading-q1",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "comprehension",
+      "origin": "original",
+      "title": "What the screen showed",
+      "instructions": "Choose the best answer from the passage.",
+      "prompt": "What did the shared file establish at the end of the weekend?",
+      "passageId": "life:repairs-reading",
+      "passageRevision": 1,
+      "explanation": "An open loan is a fact about the record. The riders’ accounts gave Mina a reason to check whether that record matched events.",
+      "evidenceParagraphIds": [
+        "life:repairs-reading-p1",
+        "life:repairs-reading-p3"
+      ],
+      "senseIds": [
+        "life:repairs-sense-1"
+      ],
+      "tags": [
+        "LESSON:life-repairs",
+        "TITLE:The missing bikes",
+        "LEVEL:B2",
+        "MODE:reading",
+        "ORDER:1"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:repairs-reading-q1-option-a",
+            "text": "Three riders had kept their bikes at home."
+          },
+          {
+            "id": "life:repairs-reading-q1-option-b",
+            "text": "Three loans had no recorded return."
+          },
+          {
+            "id": "life:repairs-reading-q1-option-c",
+            "text": "Three bikes needed new tyres."
+          }
+        ],
+        "correctIds": [
+          "life:repairs-reading-q1-option-b"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:repairs-reading-q1-option-a": "The file showed no return entry. It could not establish the actual location of a bicycle.",
+        "life:repairs-reading-q1-option-b": "The file showed three loans as open. A missed entry could explain that result.",
+        "life:repairs-reading-q1-option-c": "The faults were recorded in a separate repair book. The passage does not say new tyres were needed."
+      }
+    },
+    {
+      "id": "life:repairs-reading-q2",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "comprehension",
+      "origin": "original",
+      "title": "A shared detail",
+      "instructions": "Choose the best answer from the passage.",
+      "prompt": "What did the paper slips have in common?",
+      "passageId": "life:repairs-reading",
+      "passageRevision": 1,
+      "explanation": "Each slip connected a rider to the same volunteer. That gave Mina a useful next step in her investigation.",
+      "evidenceParagraphIds": [
+        "life:repairs-reading-p2",
+        "life:repairs-reading-p3"
+      ],
+      "senseIds": [
+        "life:repairs-sense-2"
+      ],
+      "tags": [
+        "LESSON:life-repairs",
+        "TITLE:The missing bikes",
+        "LEVEL:B2",
+        "MODE:reading",
+        "ORDER:2"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:repairs-reading-q2-option-a",
+            "text": "They all listed a repair cost."
+          },
+          {
+            "id": "life:repairs-reading-q2-option-b",
+            "text": "They all came from the same borrower."
+          },
+          {
+            "id": "life:repairs-reading-q2-option-c",
+            "text": "One person had signed all three."
+          }
+        ],
+        "correctIds": [
+          "life:repairs-reading-q2-option-c"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:repairs-reading-q2-option-a": "Mina was asked to investigate before any bills were sent. No cost appears on the slips in the account.",
+        "life:repairs-reading-q2-option-b": "Three different borrowers each had a slip.",
+        "life:repairs-reading-q2-option-c": "The signatures led Mina to a volunteer who could explain what happened."
+      }
+    },
+    {
+      "id": "life:repairs-reading-q3",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "true-false-not-given",
+      "origin": "original",
+      "title": "Finding the bikes",
+      "instructions": "Choose True if the text agrees, False if it contradicts the claim, or Not Given if there is too little information.",
+      "prompt": "Mina dismissed the possibility of theft as soon as she counted the bikes in the main shed.",
+      "passageId": "life:repairs-reading",
+      "passageRevision": 1,
+      "explanation": "Counting seventeen bikes left three unaccounted for. Mina dismissed theft only after matching the frame numbers in the repair room.",
+      "evidenceParagraphIds": [
+        "life:repairs-reading-p2",
+        "life:repairs-reading-p3"
+      ],
+      "senseIds": [
+        "life:repairs-sense-3"
+      ],
+      "tags": [
+        "LESSON:life-repairs",
+        "TITLE:The missing bikes",
+        "LEVEL:B2",
+        "MODE:reading",
+        "ORDER:3"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:repairs-reading-q3-option-a",
+            "text": "True"
+          },
+          {
+            "id": "life:repairs-reading-q3-option-b",
+            "text": "False"
+          },
+          {
+            "id": "life:repairs-reading-q3-option-c",
+            "text": "Not Given"
+          }
+        ],
+        "correctIds": [
+          "life:repairs-reading-q3-option-b"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:repairs-reading-q3-option-a": "A count alone could not locate the missing bikes.",
+        "life:repairs-reading-q3-option-b": "The matching frame numbers came later. They were the decisive evidence.",
+        "life:repairs-reading-q3-option-c": "The passage tells us both when Mina counted the bikes and when she ruled out theft."
+      }
+    },
+    {
+      "id": "life:repairs-reading-q4",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "comprehension",
+      "origin": "original",
+      "title": "A new safeguard",
+      "instructions": "Choose the best answer from the passage.",
+      "prompt": "Which change was designed to prevent the same error happening again?",
+      "passageId": "life:repairs-reading",
+      "passageRevision": 1,
+      "explanation": "The helmet fitting was an apology. The new tick box tackles the cause of the mistake by linking the two records.",
+      "evidenceParagraphIds": [
+        "life:repairs-reading-p3",
+        "life:repairs-reading-p4"
+      ],
+      "senseIds": [
+        "life:repairs-sense-4"
+      ],
+      "tags": [
+        "LESSON:life-repairs",
+        "TITLE:The missing bikes",
+        "LEVEL:B2",
+        "MODE:reading",
+        "ORDER:4"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:repairs-reading-q4-option-a",
+            "text": "A check that both records had been updated"
+          },
+          {
+            "id": "life:repairs-reading-q4-option-b",
+            "text": "A free fitting for each affected rider"
+          },
+          {
+            "id": "life:repairs-reading-q4-option-c",
+            "text": "A paper slip for every rider"
+          }
+        ],
+        "correctIds": [
+          "life:repairs-reading-q4-option-a"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:repairs-reading-q4-option-a": "The new box links a repair entry to a completed return entry.",
+        "life:repairs-reading-q4-option-b": "This addressed the worry already caused. It did not change how returns were recorded.",
+        "life:repairs-reading-q4-option-c": "Slips were already in use when the problem occurred."
+      }
+    },
+    {
+      "id": "life:repairs-cloze-q1",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "open-cloze",
+      "origin": "original",
+      "title": "The delivery log",
+      "instructions": "Write ONE WORD to complete the phrase.",
+      "prompt": "Both use the same electronic log to keep track {{life:repairs-cloze-q1-answer}} incoming parcels.",
+      "passageId": "life:repairs-cloze",
+      "passageRevision": 1,
+      "explanation": "Keep track of is a fixed expression. The noun after “of” names what the desks are monitoring.",
+      "evidenceParagraphIds": [
+        "life:repairs-cloze-p1"
+      ],
+      "senseIds": [
+        "life:repairs-sense-1"
+      ],
+      "tags": [
+        "LESSON:life-repairs",
+        "TITLE:The missing bikes",
+        "LEVEL:B2",
+        "MODE:cloze",
+        "ORDER:1"
+      ],
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "life:repairs-cloze-q1-answer",
+            "prompt": "Gap 1",
+            "accepted": [
+              "of"
+            ],
+            "caseSensitive": false,
+            "maxWords": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "life:repairs-cloze-q2",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "multiple-choice-cloze",
+      "origin": "original",
+      "title": "Four complaints",
+      "instructions": "Choose the phrase that fits the passage.",
+      "prompt": "After four residents complained that their deliveries had disappeared, the manager asked me to ___ the complaints and report what I found.",
+      "passageId": "life:repairs-cloze",
+      "passageRevision": 1,
+      "explanation": "A request for findings points to an investigation. Look into is followed directly by the matter being investigated.",
+      "evidenceParagraphIds": [
+        "life:repairs-cloze-p1"
+      ],
+      "senseIds": [
+        "life:repairs-sense-2"
+      ],
+      "tags": [
+        "LESSON:life-repairs",
+        "TITLE:The missing bikes",
+        "LEVEL:B2",
+        "MODE:cloze",
+        "ORDER:2"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:repairs-cloze-q2-option-a",
+            "text": "brush aside"
+          },
+          {
+            "id": "life:repairs-cloze-q2-option-b",
+            "text": "pass on"
+          },
+          {
+            "id": "life:repairs-cloze-q2-option-c",
+            "text": "withdraw"
+          },
+          {
+            "id": "life:repairs-cloze-q2-option-d",
+            "text": "look into"
+          }
+        ],
+        "correctIds": [
+          "life:repairs-cloze-q2-option-d"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:repairs-cloze-q2-option-a": "Brushing complaints aside means ignoring them. The manager expects findings.",
+        "life:repairs-cloze-q2-option-b": "Passing complaints on gives them to another person. The writer is asked to investigate personally.",
+        "life:repairs-cloze-q2-option-c": "Residents could withdraw their own complaints if they changed their minds.",
+        "life:repairs-cloze-q2-option-d": "The manager wants the writer to investigate and report back."
+      }
+    },
+    {
+      "id": "life:repairs-cloze-q3",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "multiple-choice-cloze",
+      "origin": "original",
+      "title": "Checking the labels",
+      "instructions": "Choose the phrase that fits the passage.",
+      "prompt": "The labels still showed the correct names and flat numbers, so I could ___ a mistake in the addresses.",
+      "passageId": "life:repairs-cloze",
+      "passageRevision": 1,
+      "explanation": "The names and flat numbers were correct, so an address error could be removed from the list of possible causes.",
+      "evidenceParagraphIds": [
+        "life:repairs-cloze-p2"
+      ],
+      "senseIds": [
+        "life:repairs-sense-3"
+      ],
+      "tags": [
+        "LESSON:life-repairs",
+        "TITLE:The missing bikes",
+        "LEVEL:B2",
+        "MODE:cloze",
+        "ORDER:3"
+      ],
+      "interaction": {
+        "kind": "choice",
+        "options": [
+          {
+            "id": "life:repairs-cloze-q3-option-a",
+            "text": "rule out"
+          },
+          {
+            "id": "life:repairs-cloze-q3-option-b",
+            "text": "blame"
+          },
+          {
+            "id": "life:repairs-cloze-q3-option-c",
+            "text": "confirm"
+          },
+          {
+            "id": "life:repairs-cloze-q3-option-d",
+            "text": "correct"
+          }
+        ],
+        "correctIds": [
+          "life:repairs-cloze-q3-option-a"
+        ],
+        "multiple": false
+      },
+      "optionExplanations": {
+        "life:repairs-cloze-q3-option-a": "The correct labels eliminate this possible cause.",
+        "life:repairs-cloze-q3-option-b": "The labels give evidence against an address error.",
+        "life:repairs-cloze-q3-option-c": "Confirming an error would mean there was evidence that the addresses were wrong.",
+        "life:repairs-cloze-q3-option-d": "The labels already showed the right details. There was nothing to change."
+      }
+    },
+    {
+      "id": "life:repairs-cloze-q4",
+      "revision": 1,
+      "sourceIds": [
+        "life:stories"
+      ],
+      "type": "open-cloze",
+      "origin": "original",
+      "title": "An offer of help",
+      "instructions": "Write ONE WORD to complete the phrase.",
+      "prompt": "We offered to carry the heavy boxes upstairs to make up {{life:repairs-cloze-q4-answer}} the delay.",
+      "passageId": "life:repairs-cloze",
+      "passageRevision": 1,
+      "explanation": "Make up for introduces the problem that a helpful action is meant to balance. Here the extra service is an apology for the wait.",
+      "evidenceParagraphIds": [
+        "life:repairs-cloze-p3"
+      ],
+      "senseIds": [
+        "life:repairs-sense-4"
+      ],
+      "tags": [
+        "LESSON:life-repairs",
+        "TITLE:The missing bikes",
+        "LEVEL:B2",
+        "MODE:cloze",
+        "ORDER:4"
+      ],
+      "interaction": {
+        "kind": "text",
+        "fields": [
+          {
+            "id": "life:repairs-cloze-q4-answer",
+            "prompt": "Gap 4",
+            "accepted": [
+              "for"
+            ],
+            "caseSensitive": false,
+            "maxWords": 1
+          }
+        ]
+      }
+    }
+  ]
+}

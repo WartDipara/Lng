@@ -5,8 +5,17 @@ import type { Catalog, ContentEntity, ContentPack, Entry, Kind, Passage, Word } 
 
 export const kinds: Kind[] = ['sources', 'vocabulary', 'passages', 'questions'];
 export function canonical(value: unknown): string {
-  if (Array.isArray(value)) return '[' + value.map(canonical).join(',') + ']';
-  if (value !== null && typeof value === 'object') return '{' + Object.keys(value).sort().map(k => JSON.stringify(k) + ':' + canonical((value as Record<string, unknown>)[k])).join(',') + '}';
+  // Match JSON storage: optional undefined properties disappear, and missing
+  // array items become null. Hashing a different shape loses a valid save on boot.
+  if (Array.isArray(value)) return '[' + Array.from(value, item => canonical(item) ?? 'null').join(',') + ']';
+  if (value !== null && typeof value === 'object') {
+    const parts: string[] = [];
+    for (const key of Object.keys(value).sort()) {
+      const encoded = canonical((value as Record<string, unknown>)[key]);
+      if (encoded !== undefined) parts.push(JSON.stringify(key) + ':' + encoded);
+    }
+    return '{' + parts.join(',') + '}';
+  }
   return JSON.stringify(value);
 }
 export function utf8(text: string): Uint8Array {
@@ -32,7 +41,7 @@ export function latest(versions: Record<string, Entry> | undefined): Entry | und
   if (!versions) return undefined;
   return versions[Math.max(...Object.keys(versions).map(Number))];
 }
-export function planImport(catalog: Catalog, input: unknown) {
+export function planImport(catalog: Catalog, input: unknown, options: { restoreHistory?: boolean } = {}) {
   validatePack(input);
   const pack = input as ContentPack;
   const digest = hash(pack);
@@ -40,18 +49,25 @@ export function planImport(catalog: Catalog, input: unknown) {
   const seen = previous?.versions[String(pack.packVersion)];
   if (seen) {
     invariant(seen === digest, `Pack version conflict: ${pack.packId}@${pack.packVersion}`);
-    return { catalog, digest, changed: false, counts: { added: 0, updated: 0, skipped: 0 }, pack };
+    // A normal import can register a package but skip an already superseded
+    // revision. A later backup can still have notes pinned to that revision.
+    const missingHistory = options.restoreHistory && kinds.some(kind =>
+      pack[kind]?.some(entity => !catalog.entities[kind][entity.id]?.[entity.revision]));
+    if (!missingHistory) return { catalog, digest, changed: false, counts: { added: 0, updated: 0, skipped: 0 }, pack };
   }
-  invariant(!previous || pack.packVersion > previous.version, 'Unseen older pack versions are rejected');
+  // Backups can reference an old revision that predates this installation.
+  // Restoring it must never downgrade the current version, nor bypass conflicts.
+  invariant(options.restoreHistory || !previous || pack.packVersion > previous.version, 'Unseen older pack versions are rejected');
   for (const dependency of pack.requires) invariant((catalog.packs[dependency.packId]?.version ?? 0) >= dependency.minVersion, `Missing dependency: ${dependency.packId}@${dependency.minVersion}`);
   // Copy only dictionaries we write; historical entries are immutable. This avoids
   // duplicating every definition/index entry while importing a small mobile update.
   const next: Catalog = { ...catalog, packs: { ...catalog.packs }, entities: {
-    sources: { ...catalog.entities.sources }, vocabulary: { ...catalog.entities.vocabulary },
-    passages: { ...catalog.entities.passages }, questions: { ...catalog.entities.questions },
+    ...catalog.entities,
   } };
   const counts = { added: 0, updated: 0, skipped: 0 };
   for (const kind of kinds) {
+    if (!pack[kind]?.length) continue;
+    next.entities[kind] = { ...catalog.entities[kind] };
     for (const entity of (pack[kind] ?? []) as ContentEntity[]) {
       const existing = next.entities[kind][entity.id] ?? {};
       const current = latest(existing);
@@ -61,7 +77,7 @@ export function planImport(catalog: Catalog, input: unknown) {
         invariant(old.hash === fingerprint, `Entity revision conflict: ${entity.id}@${entity.revision}`);
         counts.skipped++; continue;
       }
-      if (current && entity.revision < current.revision) { counts.skipped++; continue; }
+      if (current && entity.revision < current.revision && !options.restoreHistory) { counts.skipped++; continue; }
       const entry: Entry = { revision: entity.revision, hash: fingerprint, file: digest + '.json' };
       if ('sourceIds' in entity) entry.sourceIds = entity.sourceIds;
       if (kind === 'vocabulary') entry.senseIds = (entity as Word).senses.map(s => s.id);
@@ -71,7 +87,8 @@ export function planImport(catalog: Catalog, input: unknown) {
     }
   }
   const senseOwner = new Map<string, string>();
-  for (const [id, versions] of Object.entries(next.entities.vocabulary)) {
+  if (pack.vocabulary?.length || pack.questions?.some(q => q.senseIds.length)) for (const id in next.entities.vocabulary) {
+    const versions = next.entities.vocabulary[id];
     for (const version of Object.values(versions)) for (const sid of version.senseIds ?? []) {
       invariant(!senseOwner.has(sid) || senseOwner.get(sid) === id, `Sense ID belongs to another word: ${sid}`);
       senseOwner.set(sid, id);
@@ -90,6 +107,6 @@ export function planImport(catalog: Catalog, input: unknown) {
       invariant(question.evidenceParagraphIds.every(id => passage.paragraphIds?.includes(id)), `${question.id}: missing evidence paragraph`);
     }
   }
-  next.packs[pack.packId] = { version: pack.packVersion, versions: { ...previous?.versions, [pack.packVersion]: digest } };
+  next.packs[pack.packId] = { version: Math.max(previous?.version ?? 0, pack.packVersion), versions: { ...previous?.versions, [pack.packVersion]: digest } };
   return { catalog: next, digest, changed: true, counts, pack };
 }

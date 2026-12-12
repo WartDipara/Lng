@@ -1,0 +1,349 @@
+{
+  "sourceLockSha256": "686ece66215f30c3072575a16c60cbed808fba1edef9112c130255c0616573e7",
+  "packSha256": "b756cb12693a8ee1ae934125005225a2a6556d3c85ef67017f7633965e25c7f2",
+  "auditSha256": "3af940f588e205ce6223d3bd0bc9369394fa243c8c8d54909f76dcc4b79ca7a3",
+  "packVersion": 8,
+  "headwords": 13400,
+  "senses": 93904,
+  "withSimpleDefinitions": 10785,
+  "withExamples": 10683,
+  "withSynonyms": 11177,
+  "readySenses": 413,
+  "withSimpleDefinitionAndExamplesInSameSense": 9459,
+  "enrichmentSha256": "439c0c7c41b23285d5a9cdbf09b46b6065ec29c263234e37bc4b4207780e483a",
+  "enrichmentSourceLockSha256": "d079ac2f2aca1d088933cbe87ef08fbf67c07a15314f0b265a094b9a44a5c949",
+  "enrichmentRejected": {
+    "unsupported-meaning": 31979,
+    "general-sense-without-teaching-example": 110525
+  },
+  "sourceInventory": {
+    "ECDICT full archive": {
+      "sourceUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/stardict.7z",
+      "sourceRevision": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+      "archiveSha256": "f370a0ecb58ada758d9dfe739db1667fd4ed87ed3055a4a7cb6c7054ecdf83d6",
+      "csvSha256": "88fce01e0a30524192a62e363d47eeb036fa17820d5826121b3b419fd67a3996",
+      "rows": 3402564,
+      "uniqueHeadwords": 3402564,
+      "additionalHeadwordsBeyondBaseCsv": 2632567,
+      "nonemptyEnglishDefinitions": 177076,
+      "nonemptyChineseTranslations": 3386028,
+      "nonemptyDetailFields": 1,
+      "structuredExamplePayloads": 0,
+      "wordNetCorroborated": 124044,
+      "learnerMarked": 13993,
+      "scope": "Full stardict.7z, not the smaller ecdict.csv. Tokens, phrases and inflections are not counted as complete learning cards."
+    },
+    "DictionaryData": {
+      "rows": 70164,
+      "uniqueHeadwords": 70162,
+      "wordNetCorroborated": 34986
+    },
+    "ECDICT": {
+      "rows": 770611,
+      "uniqueHeadwords": 770611,
+      "wordNetCorroborated": 108383,
+      "learnerMarked": 13993,
+      "edition": "base ecdict.csv"
+    },
+    "Simple English Wiktionary": {
+      "rowsIncludingRedirects": 62247,
+      "uniqueEnglishHeadwords": 54144,
+      "wordNetCorroborated": 23319
+    },
+    "topwords": {
+      "tokenRows": 3080821,
+      "role": "frequency evidence, not unique dictionary lemmas"
+    },
+    "top-english-wordlists": {
+      "tokenRows": 100000,
+      "role": "frequency evidence, not unique dictionary lemmas"
+    }
+  },
+  "sourceCandidateHeadwords": 41900,
+  "sourceNativeSelectionHeadwords": 4987,
+  "sourceCorrections": [
+    {
+      "id": "wiki:sense-969d977274ce36cfa274c9ce",
+      "headword": "adjuration",
+      "reason": "The promise gloss does not clearly teach the supported sense of a solemn appeal; replaced with an explicit original explanation."
+    },
+    {
+      "id": "wiki:sense-fff05caac81d584044ec9506",
+      "headword": "adjuration",
+      "reason": "Serious advice is too broad for a solemn appeal; replaced with an explicit original explanation."
+    },
+    {
+      "id": "wiki:sense-20958aa5ebe3203c8d71a442",
+      "headword": "bulge",
+      "reason": "The example incorrectly locates the Earth's bulge at its centre rather than around the equator."
+    },
+    {
+      "id": "wiki:sense-64a00714e9d370737c0fedf0",
+      "headword": "psychiatrist",
+      "reason": "Imprecise and stigmatising wording; replaced with a medical-specialist definition and neutral examples."
+    },
+    {
+      "id": "wiki:sense-845b41c64e54c536b061e28a",
+      "headword": "parade",
+      "reason": "Moving from one place to another does not distinguish a parade from ordinary travel."
+    },
+    {
+      "id": "wiki:sense-f66648b601c76d35f52b579f",
+      "headword": "turbid",
+      "reason": "The adjective describes cloudy liquid, not the glass containing it; original example also contains a comma splice."
+    },
+    {
+      "id": "wiki:sense-383e74ddc3dc2f4a3aa14219",
+      "headword": "ablate",
+      "reason": "The example incorrectly implies removal of the entire heart as treatment."
+    },
+    {
+      "id": "wiki:sense-fd29b9cf29c95277659907f9",
+      "headword": "abort",
+      "reason": "Imprecise medical definition and misleading examples."
+    },
+    {
+      "id": "wiki:sense-6279c5b3968fbf8a66ffd090",
+      "headword": "be",
+      "reason": "Happen does not explain the location given in the example."
+    },
+    {
+      "id": "wiki:sense-c3adf38e5739945a85687ddf",
+      "headword": "broad",
+      "reason": "The gloss omits the derogatory register of this dated use."
+    },
+    {
+      "id": "wiki:sense-123f154762f17af167b9ae70",
+      "headword": "dock",
+      "reason": "Source definition contains a word order error."
+    },
+    {
+      "id": "wiki:sense-ce2525958c340546f4e59163",
+      "headword": "luggage",
+      "reason": "Luggage is a collective term, not a single countable bag."
+    },
+    {
+      "id": "wiki:sense-9a249ab8fb5dec02a5ccde05",
+      "headword": "not",
+      "reason": "The gloss incorrectly treats correction or contrast as a ranking of items."
+    },
+    {
+      "id": "wiki:sense-7eccd6db396bd0c153697aa2",
+      "headword": "of",
+      "reason": "One-word gloss is too broad and invites substitution in unrelated contexts."
+    },
+    {
+      "id": "wiki:sense-46a568fc31bb0aaaa2d138b1",
+      "headword": "one",
+      "reason": "The example incorrectly treats one as the smallest whole number."
+    },
+    {
+      "id": "wiki:sense-26064924e2a5f19d68fdf84e",
+      "headword": "progress",
+      "reason": "The suggested comparison more good is unsuitable as an English model."
+    },
+    {
+      "id": "wiki:sense-f0f1e962a38615d3400685dd",
+      "headword": "shoe",
+      "reason": "The common verb means to fit someone or something with shoes. The original example contains repeated words."
+    },
+    {
+      "id": "wiki:sense-d6626a36cec37aa45c47fd3a",
+      "headword": "to",
+      "reason": "Infinitive marker incorrectly labelled a verb."
+    },
+    {
+      "id": "learner:sense-51e80ddec583ccdc25642b16",
+      "headword": "fungus",
+      "reason": "Fungi are not plants."
+    },
+    {
+      "id": "learner:sense-190ec9f217dcf8876aa7ec00",
+      "headword": "statistics",
+      "reason": "Statistics does not generally prove claims and the gloss also has a subject-verb agreement error."
+    },
+    {
+      "id": "learner:sense-aa5b2d03821b08b60683b97d",
+      "headword": "bacteria",
+      "reason": "The gloss does not distinguish bacteria from other microscopic organisms."
+    }
+  ],
+  "quality": {
+    "adjustments": {
+      "sensesWithIllustratedForms": 12005,
+      "defaultsReordered": 897,
+      "quotedExamplesRemoved": 138,
+      "nonLexicalExampleMatchesRemoved": 1,
+      "strongLanguageExamplesRemoved": 22,
+      "partOfSpeechCorrections": 17,
+      "definitionRepairs": 95
+    },
+    "topicCoverage": {
+      "academic": {
+        "headwords": 992,
+        "firstMeaningWithSimpleDefinitionAndExample": 651,
+        "firstMeaningReady": 18
+      },
+      "business": {
+        "headwords": 1953,
+        "firstMeaningWithSimpleDefinitionAndExample": 1309,
+        "firstMeaningReady": 47
+      },
+      "daily": {
+        "headwords": 2809,
+        "firstMeaningWithSimpleDefinitionAndExample": 2809,
+        "firstMeaningReady": 240
+      },
+      "engineering": {
+        "headwords": 839,
+        "firstMeaningWithSimpleDefinitionAndExample": 489,
+        "firstMeaningReady": 25
+      },
+      "finance": {
+        "headwords": 136,
+        "firstMeaningWithSimpleDefinitionAndExample": 91,
+        "firstMeaningReady": 7
+      },
+      "fitness": {
+        "headwords": 878,
+        "firstMeaningWithSimpleDefinitionAndExample": 630,
+        "firstMeaningReady": 23
+      },
+      "food": {
+        "headwords": 481,
+        "firstMeaningWithSimpleDefinitionAndExample": 415,
+        "firstMeaningReady": 9
+      },
+      "general": {
+        "headwords": 4309,
+        "firstMeaningWithSimpleDefinitionAndExample": 4308,
+        "firstMeaningReady": 54
+      },
+      "law": {
+        "headwords": 948,
+        "firstMeaningWithSimpleDefinitionAndExample": 306,
+        "firstMeaningReady": 31
+      },
+      "medicine": {
+        "headwords": 1290,
+        "firstMeaningWithSimpleDefinitionAndExample": 548,
+        "firstMeaningReady": 37
+      },
+      "science": {
+        "headwords": 2409,
+        "firstMeaningWithSimpleDefinitionAndExample": 931,
+        "firstMeaningReady": 64
+      },
+      "spoken": {
+        "headwords": 721,
+        "firstMeaningWithSimpleDefinitionAndExample": 721,
+        "firstMeaningReady": 43
+      },
+      "technology": {
+        "headwords": 653,
+        "firstMeaningWithSimpleDefinitionAndExample": 365,
+        "firstMeaningReady": 17
+      },
+      "travel": {
+        "headwords": 110,
+        "firstMeaningWithSimpleDefinitionAndExample": 110,
+        "firstMeaningReady": 51
+      }
+    },
+    "registeredStrongLanguage": 21,
+    "editorialSentences": 826
+  },
+  "sourceAssessment": {
+    "ECDICT": "Used for independent lexical and frequency evidence; not a source of sense-aligned example sentences.",
+    "DictionaryData": "Used for lexical corroboration; the word table does not provide English explanations or examples.",
+    "topwords": "Gutenberg token frequencies; not a curated dictionary. Never imported as new headwords.",
+    "top-english-wordlists": "Google Books token ranking; not a curated dictionary. Never imported as new headwords.",
+    "simple-dictionary": "Rejected for automatic enrichment: informal joke-like and unreliable definitions found during source review."
+  },
+  "topics": {
+    "daily": 2809,
+    "spoken": 721,
+    "travel": 110,
+    "food": 481,
+    "business": 1953,
+    "academic": 992,
+    "technology": 653,
+    "medicine": 1290,
+    "fitness": 878,
+    "finance": 136,
+    "law": 948,
+    "engineering": 839,
+    "science": 2409,
+    "general": 4309
+  },
+  "publisherLists": [
+    {
+      "sourceId": "publisher:ngsl-terms",
+      "parsedRows": 2809,
+      "uniqueAcceptedHeadwords": 2809
+    },
+    {
+      "sourceId": "publisher:nawl-terms",
+      "parsedRows": 957,
+      "uniqueAcceptedHeadwords": 950
+    },
+    {
+      "sourceId": "publisher:bsl-terms",
+      "parsedRows": 1744,
+      "uniqueAcceptedHeadwords": 1737
+    },
+    {
+      "sourceId": "publisher:spoken-terms",
+      "parsedRows": 721,
+      "uniqueAcceptedHeadwords": 721
+    },
+    {
+      "sourceId": "publisher:fel-terms",
+      "parsedRows": 603,
+      "uniqueAcceptedHeadwords": 599
+    },
+    {
+      "sourceId": "publisher:moel-terms",
+      "parsedRows": 661,
+      "uniqueAcceptedHeadwords": 660
+    }
+  ],
+  "rejected": {
+    "bound-affix": 18,
+    "topic-term-not-in-dictionary": 10,
+    "no-supported-definition": 156
+  },
+  "legacyNumericEntriesExcluded": 946,
+  "legacyNumericExamples": [
+    "1-dodecanol",
+    "1-hitter",
+    "10-membered",
+    "100 mL",
+    "1000th",
+    "100th",
+    "101st",
+    "105th",
+    "10th",
+    "11 November",
+    "11-plus",
+    "110th",
+    "115th",
+    "11th",
+    "12-tone music",
+    "12-tone system",
+    "120th",
+    "125th",
+    "12th",
+    "130th"
+  ],
+  "missingSimpleDefinition": 2615,
+  "missingExamples": 2717,
+  "missingSynonyms": 2223,
+  "limitations": [
+    "Publisher list membership identifies a study domain, not every sense of a word.",
+    "Topic seeds are editorial selections verified against WordNet; specialist expansion uses explicit dictionary domain relations.",
+    "Publisher simple definitions are not automatically aligned to WordNet senses or examples.",
+    "Reference entries with missing examples or synonyms are not counted as complete learning cards.",
+    "No CEFR level is inferred from list membership. No minimum headword-count target is used."
+  ]
+}

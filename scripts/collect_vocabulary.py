@@ -1,4 +1,8 @@
-"""Download pinned public source snapshots; no scraping or dictionary prose copying."""
+"""Legacy reference archive collector, retained for old-record reproducibility.
+
+For the learner dictionary use npm run collect (build_learner_vocabulary.py).
+This archive is not the vocabulary selection displayed to learners.
+"""
 import hashlib
 import json
 from pathlib import Path

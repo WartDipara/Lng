@@ -1,6 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fixture from '../examples/base.pack.json' with { type: 'json' };
+import everyday from '../data/context-everyday.pack.json' with { type: 'json' };
+import { courseLessons, lastRun, missedQuestionIds, phraseQueue, senseTargets } from '../mobile/lessons.ts';
 import { StudyEngine } from '../mobile/engine.ts';
 import type { BundleAccess, BundleIndex, JsonIO } from '../mobile/engine.ts';
 import { emptyCatalog, planImport } from '../src/catalog.ts';
@@ -46,6 +48,114 @@ function note(id = 'note:first', target: Target | null = questionTarget): Note {
 function attempt(id = 'attempt:first', target = questionTarget, correct = false): Attempt {
   return { id, target, kind: target.kind === 'sense' ? 'spelling' : 'question', answer: target.kind === 'sense' ? 'contigent' : ['option:1'], score: correct ? 1 : 0, maxScore: 1, createdAt: NOW };
 }
+
+test('an imported article retains gap order, progress, results and the separate question bank preference', async () => {
+  const { value, io, bundled } = await engine();
+  await value.import(everyday);
+  const first = await value.startPractice(1, [questionTarget.id]);
+  await value.submitPractice(first);
+  const [lesson] = courseLessons(value.questions, value.words);
+  const ids = lesson.cloze;
+  assert.equal(ids.length, 4);
+  const id = await value.startPractice(4, ids, 'passage');
+  const q = (await value.question(ids[1]))!;
+  assert.equal(q.interaction.kind, 'text');
+  const field = q.interaction.fields[0];
+  const answer = { [field.id]: field.accepted[0] };
+  await value.savePracticeAnswer(id, 1, answer);
+  const reopened = (await engine(io, bundled)).value;
+  const draft = reopened.user.practiceSessions!.at(-1)!;
+  assert.deepEqual(draft.items.map(i => i.question.id), ids);
+  assert.deepEqual(draft.items[1].answer, answer);
+  assert.equal(lastRun(reopened.user.practiceSessions!, ids), undefined);
+  await reopened.submitPractice(id);
+  const graded = lastRun(reopened.user.practiceSessions!, ids)!;
+  assert.equal(sessionSummary(graded).correct, 1);
+  const missed = missedQuestionIds(graded);
+  assert.deepEqual(missed, [ids[0], ids[2], ids[3]]);
+  const retry = await reopened.retryMissed(id);
+  await assert.rejects(reopened.retryMissed(id), /unfinished/);
+  const resumed = (await engine(io, bundled)).value;
+  const items = resumed.user.practiceSessions!.at(-1)!.items;
+  assert.deepEqual(items.map(i => i.question.id), missed);
+  assert.ok(items.every(i => i.answer === null && !i.attemptId && i.score === undefined));
+  for (const item of items) {
+    const text = item.passage!.paragraphs.map(p => p.text).join(' ');
+    assert.match(text, /check in at the visitor centre/);
+    assert.deepEqual(text.match(/\[\[\d+\]\]/g), ['[[1]]', '[[3]]', '[[4]]']);
+  }
+  await resumed.submitPractice(retry);
+  assert.deepEqual(lastRun(resumed.user.practiceSessions!, ids), graded);
+  assert.equal(resumed.user.practiceSize, 1);
+});
+
+test('tiles stay assisted through backup and cannot advance the recall interval', async () => {
+  const { value } = await engine();
+  await value.import(everyday);
+  const [target] = senseTargets(value, value.words.filter(w => w.headword === 'run out of'));
+  await value.wordTest({ id: 'attempt:tiles', target, text: 'run out of', method: 'tiles', assisted: false, createdAt: NOW });
+  const restored = (await engine()).value;
+  await restored.restore(await value.backup());
+  assert.deepEqual(restored.user.attempts[0].answer, { text: 'run out of', method: 'tiles', outcome: 'assisted' });
+  const [review] = restored.user.reviews;
+  assert.equal(review.repetitions, 0);
+  assert.equal(Date.parse(review.dueAt) - Date.parse(NOW), 600_000);
+  await restored.wordTest({ id: 'attempt:independent', target, text: 'run out of', assisted: false, createdAt: review.dueAt });
+  assert.equal(restored.user.reviews[0].intervalDays, 1);
+});
+
+test('phrase practice prioritises due, unseen, then oldest attempts at the current revision', () => {
+  const targets = ['recent', 'new', 'old', 'due'].map(id => ({ ...senseTarget, id: 'phrase:' + id }));
+  const state = scheduleReview(emptyUserState(), targets[3], 'Again', new Date(Date.parse(NOW) - 700_000));
+  state.attempts = [attempt('a:1', targets[0]), attempt('a:2', { ...targets[1], revision: 2 }),
+    { ...attempt('a:3', targets[2]), createdAt: '2026-10-01T10:00:00Z' }];
+  assert.deepEqual(phraseQueue(targets, state, Date.parse(NOW)), [targets[3], targets[1], targets[2], targets[0]]);
+});
+
+test('meaning selection saves the chosen definition, not a spelling failure, across restart', async () => {
+  const { value, io, bundled } = await engine();
+  const input = { id: 'attempt:meaning', target: senseTarget, choiceId: 'different:sense', choice: 'A different meaning.', createdAt: NOW };
+  await value.meaningTest(input);
+  await value.meaningTest(input);
+  assert.equal(value.user.attempts.length, 1);
+  assert.equal(value.user.attempts[0].kind, 'recall');
+  assert.equal(value.user.attempts[0].score, 0);
+  assert.deepEqual(value.user.mistakes[0].attemptIds, [input.id]);
+  assert.deepEqual(value.user.attempts[0].answer, { choice: input.choice, choiceId: input.choiceId });
+  const reopened = new StudyEngine(io, bundled);
+  await reopened.initialize();
+  assert.deepEqual(reopened.user, value.user);
+  const restored = (await engine()).value;
+  await restored.restore(await reopened.backup());
+  assert.deepEqual(restored.user, value.user);
+});
+
+test('recognition and immediate copying never count as unaided spelling or two new words', async () => {
+  const { value } = await engine();
+  await value.meaningTest({ id: 'attempt:match', target: senseTarget, choiceId: senseTarget.id, choice: 'Dependent on something.', createdAt: NOW });
+  assert.equal(value.user.attempts[0].score, 1);
+  assert.equal(value.user.mistakes.length, 0);
+  const first = value.user.reviews[0];
+  assert.equal(Date.parse(first.dueAt) - Date.parse(NOW), 600_000);
+  assert.equal(first.repetitions, 0);
+  await value.wordTest({ id: 'attempt:copy', target: senseTarget, text: 'contingent', assisted: true, createdAt: NOW });
+  assert.deepEqual(value.user.reviews, [first]);
+  assert.equal(newSensesToday(value.user, new Date(NOW)), 1);
+  await value.wordTest({ id: 'attempt:recall', target: senseTarget, text: 'contingent', assisted: false, createdAt: first.dueAt });
+  assert.equal(value.user.reviews[0].intervalDays, 1);
+});
+
+test('an explicit reveal is recorded separately and a failed commit is safe to retry', async () => {
+  const { value, io } = await engine();
+  const input = { id: 'attempt:reveal', target: senseTarget, choiceId: null, choice: null, createdAt: NOW };
+  io.failNextWrite = true;
+  await assert.rejects(value.meaningTest(input));
+  assert.equal(value.user.attempts.length, 0);
+  await value.meaningTest(input);
+  assert.equal(value.user.mistakes.length, 1);
+  assert.equal(value.user.attempts[0].kind, 'recall');
+  assert.deepEqual(value.user.attempts[0].answer, { choice: null, choiceId: null });
+});
 
 test('automatic word outcomes and schedules survive restart and backup restore', async () => {
   const { value, io, bundled } = await engine();
@@ -96,6 +206,63 @@ test('mobile initializes bundled content offline and persists notes across a fre
   assert.equal(restarted.value.recovered, false);
 });
 
+test('optional undefined fields do not invalidate an otherwise valid snapshot on disk', async () => {
+  const { value, io, bundled } = await engine();
+  const standalone = note('note:without-target', null);
+  await value.note({ ...standalone, target: undefined });
+  const restarted = (await engine(io, bundled)).value;
+  assert.equal(restarted.recovered, false);
+  assert.deepEqual(restarted.user.notes, [standalone]);
+});
+
+test('number entries disappear from Words while old notes and sense targets remain intact', async () => {
+  const pack = basePack();
+  const word = structuredClone(pack.vocabulary![0]);
+  word.id = 'example:numeric'; word.headword = '101st';
+  word.senses = word.senses.map(s => ({ ...s, id: 'example:numeric-sense' }));
+  pack.vocabulary!.push(word);
+  const { value, io, bundled } = await engine(new MemoryIO(), bundle(pack));
+  const target: Target = { kind: 'sense', id: word.senses[0].id, revision: 1 };
+  await value.note(note('note:old-numeric', target));
+  const before = structuredClone(value.user);
+  const reopened = await engine(io, bundled);
+  assert.equal(reopened.value.searchWords('101st').length, 0);
+  assert.equal(reopened.value.targetExists(target), true);
+  assert.equal((await reopened.value.sense(target.id, 1))?.word.headword, '101st');
+  assert.deepEqual(reopened.value.user, before);
+});
+
+test('new bundled topic revision preserves imported historical revisions and all user records', async () => {
+  const original = basePack();
+  const { value, io } = await engine(new MemoryIO(), bundle(original));
+  const edited = structuredClone(original.vocabulary![0]);
+  edited.revision = 2; edited.tags = ['TOPIC:business'];
+  const increment: ContentPack = { schemaVersion: 1, packId: 'example:word-update', packVersion: 1, createdAt: NOW,
+    requires: [{ packId: original.packId, minVersion: 1 }], sources: [], vocabulary: [edited] };
+  await value.import(increment);
+  const target: Target = { kind: 'sense', id: senseTarget.id, revision: 2 };
+  await value.note(note('note:old-word-revision', target));
+  await value.attempt(attempt('attempt:old-word-revision', target), 'Again');
+  const before = structuredClone(value.user);
+  const current = structuredClone(edited); current.revision = 3; current.tags = ['TOPIC:academic'];
+  const replacement = { ...increment, packVersion: 2, vocabulary: [current] };
+  const oldBundle = bundle(original);
+  const base = await oldBundle.index(); const changed = planImport(base.catalog, replacement);
+  const upgraded: BundleAccess = {
+    index: async () => ({ ...base, catalog: changed.catalog, words: [{ id: current.id, headword: current.headword, tags: current.tags, ready: current.senses.map(s => s.id) }] }),
+    pack: async file => file === changed.digest + '.json' ? replacement : oldBundle.pack(file),
+  };
+  const reopened = await engine(io, upgraded);
+  assert.equal((await reopened.value.word(current.id))?.revision, 3);
+  assert.equal(reopened.value.catalog.packs[increment.packId].version, 2);
+  assert.equal(Object.keys(reopened.value.catalog.packs[increment.packId].versions).length, 2);
+  assert.equal((await reopened.value.sense(senseTarget.id, 2))?.word.revision, 2);
+  assert.equal((await reopened.value.sense(senseTarget.id, 1))?.word.revision, 1);
+  assert.equal(reopened.value.searchWords('', '', false, Infinity, 'academic').length, 1);
+  assert.equal(reopened.value.searchWords('', '', false, Infinity, 'business').length, 0);
+  assert.deepEqual(reopened.value.user, before);
+});
+
 test('dictionary search handles case and filters without per-entry locale services', async () => {
   const { value } = await engine();
   const original = String.prototype.toLocaleLowerCase;
@@ -144,6 +311,223 @@ test('old saves gain a persistent identity without changing notes or attempts', 
   assert.deepEqual({ ...migrated.user, profile: undefined }, { ...old, profile: undefined });
   const again = (await engine(io, bundled)).value;
   assert.deepEqual(again.user, migrated.user);
+});
+
+test('typing a draft journals only the active answers and recovers the last complete edit', async () => {
+  const { value, io, bundled } = await engine();
+  const session = await value.startPractice(value.questions.length, value.questions.map(q => q.id));
+  const initialPath = io.writes.at(-1)!;
+  const initial = io.files.get(initialPath)!;
+  await value.savePracticeAnswer(session, 0, ['option:1']);
+  const compact = io.files.get(io.writes.at(-1)!)!;
+  assert.ok(compact.length < initial.length / 10);
+  assert.equal(io.files.get(initialPath), initial);
+  io.failNextWrite = true;
+  await assert.rejects(value.savePracticeAnswer(session, 0, ['option:2']), /disk full/);
+  assert.deepEqual(value.user.practiceSessions![0].items[0].answer, ['option:1']);
+  await value.savePracticeAnswer(session, 0, ['option:3']);
+  io.files.set(io.writes.at(-1)!, '{');
+  const restarted = (await engine(io, bundled)).value;
+  assert.equal(restarted.recovered, true);
+  assert.deepEqual(restarted.user.practiceSessions![0].items[0].answer, ['option:1']);
+  await restarted.note(note());
+  await restarted.savePracticeAnswer(session, 0, ['option:4']);
+  const checkpoint = await restarted.backup();
+  await restarted.savePracticeAnswer(session, 0, ['option:5']);
+  await restarted.restore(checkpoint);
+  const restored = (await engine(io, bundled)).value;
+  assert.deepEqual(restored.user, checkpoint.user);
+  assert.deepEqual(restored.user.practiceSessions![0].items[0].answer, ['option:4']);
+});
+
+test('a backup includes preceding study writes and a later edit survives a concurrent restore', async () => {
+  const { value, io, bundled } = await engine();
+  const studying = value.wordTest({ id: 'attempt:queued', target: senseTarget, text: 'contingent', assisted: false, createdAt: NOW });
+  const saved = await value.backup();
+  await studying;
+  assert.equal(saved.user.attempts[0].id, 'attempt:queued');
+  saved.packs.push(questionRevision());
+  const restoring = value.restore(saved);
+  const later = value.note(note('note:after-restore'));
+  await Promise.all([restoring, later]);
+  const restarted = (await engine(io, bundled)).value;
+  assert.equal(restarted.user.notes[0].id, 'note:after-restore');
+  assert.equal((await restarted.question(questionTarget.id))?.revision, 2);
+});
+
+test('draft recovery follows the valid user checkpoint even when the two newest slots belong to different saves', async () => {
+  const { value, io, bundled } = await engine();
+  const session = await value.startPractice(1, [questionTarget.id]);
+  await value.savePracticeAnswer(session, 0, ['option:1']);
+  await value.note(note('note:checkpoint'));
+  const damaged = io.writes.at(-1)!;
+  await value.savePracticeAnswer(session, 0, ['option:2']);
+  io.files.set(damaged, 'truncated');
+  const recovered = (await engine(io, bundled)).value;
+  assert.equal(recovered.recovered, true);
+  assert.deepEqual(recovered.user.practiceSessions![0].items[0].answer, ['option:1']);
+  await recovered.note(note('note:after-recovery'));
+  const restarted = (await engine(io, bundled)).value;
+  assert.deepEqual(restarted.user.practiceSessions![0].items[0].answer, ['option:1']);
+});
+
+test('an old backup restores missing historical revisions without replacing newer content', async () => {
+  const old = (await engine()).value;
+  const previous = questionRevision(2);
+  previous.packId = 'updates:history';
+  previous.questions![0].title = 'Two';
+  await old.import(previous);
+  await old.note(note('note:revision-two', { ...questionTarget, revision: 2 }));
+  const saved = await old.backup();
+  const current = questionRevision(3);
+  current.packId = previous.packId;
+  current.packVersion = 2;
+  current.questions![0].title = 'Three';
+  const base = bundle();
+  const index = await base.index();
+  const updated = planImport(index.catalog, current);
+  index.catalog = updated.catalog;
+  index.questions.find(q => q.id === questionTarget.id)!.title = 'Three';
+  const upgraded = {
+    index: async () => index,
+    pack: async (file: string) => file === updated.digest + '.json' ? current : base.pack(file),
+  };
+  const { value, io } = await engine(new MemoryIO(), upgraded);
+  await assert.rejects(value.import(previous), /older pack/);
+  await value.restore(saved);
+  const restarted = (await engine(io, upgraded)).value;
+  assert.equal((await restarted.question(questionTarget.id, 2))?.title, 'Two');
+  assert.equal((await restarted.question(questionTarget.id))?.title, 'Three');
+  assert.equal(restarted.questions.find(q => q.id === questionTarget.id)?.title, 'Three');
+  assert.equal(restarted.catalog.packs[current.packId].version, 2);
+  assert.equal(restarted.targetExists(restarted.user.notes[0].target!), true);
+  assert.deepEqual((await restarted.backup()).packs, [previous]);
+});
+
+test('restoring an already registered package recovers a previously skipped historical revision', async () => {
+  const old = (await engine()).value;
+  const previous = questionRevision(2);
+  await old.import(previous);
+  await old.note(note('note:historical', { ...questionTarget, revision: 2 }));
+  const saved = await old.backup();
+  const { value, io, bundled } = await engine();
+  await value.import(questionRevision(3));
+  assert.equal((await value.import(previous)).skipped, 1);
+  assert.equal(await value.question(questionTarget.id, 2), null);
+  await value.restore(saved);
+  const reopened = (await engine(io, bundled)).value;
+  assert.equal((await reopened.question(questionTarget.id))?.revision, 3);
+  assert.equal((await reopened.question(questionTarget.id, 2))?.revision, 2);
+  assert.equal(reopened.targetExists(reopened.user.notes[0].target!), true);
+});
+
+test('restore refuses absent notebook targets and publishes no partial catalog on a write failure', async () => {
+  const { value, io, bundled } = await engine();
+  await value.note(note('note:original'));
+  const saved = await value.backup();
+  saved.user.notes[0].target = { ...questionTarget, revision: 9 };
+  saved.packs = [questionRevision(2), questionRevision(3)];
+  const before = io.writes.length;
+  await assert.rejects(value.restore(saved), /missing content/);
+  assert.equal(io.writes.length, before);
+  saved.user.notes[0].target = { ...questionTarget, revision: 2 };
+  const write = io.write.bind(io);
+  let files = 0;
+  io.write = async (path, content) => {
+    if (path.startsWith('packs/') && ++files === 2) throw new Error('disk full');
+    return write(path, content);
+  };
+  await assert.rejects(value.restore(saved), /disk full/);
+  const reopened = (await engine(io, bundled)).value;
+  assert.equal((await reopened.question(questionTarget.id))?.revision, 1);
+  assert.deepEqual(reopened.user.notes, [note('note:original')]);
+  await reopened.restore(saved);
+  assert.equal((await reopened.question(questionTarget.id))?.revision, 3);
+  assert.deepEqual(reopened.user.notes, saved.user.notes);
+});
+
+test('concurrent bundled lookups bypass a damaged local duplicate and read the asset once', async () => {
+  const io = new MemoryIO();
+  const shipped = bundle();
+  const index = await shipped.index();
+  const file = index.catalog.entities.questions[questionTarget.id][1].file;
+  io.files.set('packs/' + file, '{');
+  const read = io.read.bind(io);
+  let packReads = 0, assetReads = 0;
+  io.read = async path => {
+    if (path.startsWith('packs/')) packReads++;
+    return read(path);
+  };
+  const { value } = await engine(io, {
+    index: async () => index,
+    pack: async key => { assetReads++; return shipped.pack(key); },
+  });
+  const [question, word] = await Promise.all([value.question(questionTarget.id), value.word('example:contingent')]);
+  assert.equal(question?.revision, 1);
+  assert.equal(word?.headword, 'contingent');
+  assert.equal(assetReads, 1);
+  assert.equal(packReads, 0);
+  await value.import(questionRevision());
+  assert.equal((await value.question(questionTarget.id))?.revision, 2);
+  assert.equal(packReads, 1);
+});
+
+test('an unreadable asset falls back to a verified local copy and preserves the original error if missing', async () => {
+  const { value, io } = await engine(new MemoryIO(), {
+    index: bundle().index,
+    pack: async () => { throw new Error('Asset read timed out'); },
+  });
+  const path = 'packs/' + value.catalog.entities.questions[questionTarget.id][1].file;
+  await assert.rejects(value.question(questionTarget.id), /Asset read timed out/);
+  io.files.set(path, '{');
+  await assert.rejects(value.question(questionTarget.id), /damaged/);
+  io.files.set(path, JSON.stringify(questionRevision()));
+  await assert.rejects(value.question(questionTarget.id), /damaged/);
+  io.files.set(path, JSON.stringify(basePack()));
+  assert.equal((await value.question(questionTarget.id))?.revision, 1);
+});
+
+test('a reimport repairs a damaged package without duplicating it or changing user progress', async () => {
+  const { value, io, bundled } = await engine();
+  const pack = questionRevision();
+  await value.import(pack);
+  await value.note(note('note:repair', { ...questionTarget, revision: 2 }));
+  const file = 'packs/' + value.catalog.entities.questions[questionTarget.id][2].file;
+  io.files.set(file, '{}');
+  const reopened = (await engine(io, bundled)).value;
+  await assert.rejects(reopened.question(questionTarget.id), /damaged/);
+  assert.equal((await reopened.import(pack)).duplicate, true);
+  assert.equal((await reopened.question(questionTarget.id))?.revision, 2);
+  assert.deepEqual(reopened.user, value.user);
+  assert.equal((await reopened.backup()).packs.length, 1);
+});
+
+test('a multi-file import publishes one catalog only after the final package is saved', async () => {
+  const { value, io, bundled } = await engine();
+  const first = questionRevision(2);
+  const second = questionRevision(3);
+  second.requires.push({ packId: first.packId, minVersion: 1 });
+  const start = io.writes.length;
+  await assert.rejects(value.importMany([second, first]), /Missing dependency/);
+  assert.equal(io.writes.length, start);
+  const write = io.write.bind(io);
+  let files = 0;
+  io.write = async (path, content) => {
+    if (path.startsWith('packs/') && ++files === 2) throw new Error('write interrupted');
+    return write(path, content);
+  };
+  await value.note(note());
+  await assert.rejects(value.importMany([first, second]), /write interrupted/);
+  assert.equal((await value.question(questionTarget.id))?.revision, 1);
+  const recovered = (await engine(io, bundled)).value;
+  assert.equal((await recovered.question(questionTarget.id))?.revision, 1);
+  assert.equal((await recovered.importMany([first, second])).updated, 2);
+  const reopened = (await engine(io, bundled)).value;
+  assert.equal((await reopened.question(questionTarget.id))?.revision, 3);
+  assert.equal((await reopened.question(questionTarget.id, 2))?.revision, 2);
+  assert.deepEqual(reopened.user.notes, [note()]);
+  assert.equal((await reopened.importMany([first, second])).duplicate, true);
+  assert.equal(io.writes.filter(path => path.startsWith('content-')).length, 1);
 });
 
 test('submitted set snapshots remain readable after content updates', async () => {

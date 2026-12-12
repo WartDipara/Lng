@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "topics": [
+    {
+      "id": "daily",
+      "label": "Everyday English",
+      "group": "Life & conversation",
+      "description": "Common words for daily life",
+      "publisherLists": [
+        "ngsl"
+      ],
+      "seeds": ""
+    },
+    {
+      "id": "spoken",
+      "label": "Conversation",
+      "group": "Life & conversation",
+      "description": "Words used in everyday speech",
+      "publisherLists": [
+        "spoken"
+      ],
+      "seeds": ""
+    },
+    {
+      "id": "travel",
+      "label": "Travel & transport",
+      "group": "Life & conversation",
+      "description": "Journeys, hotels and getting around",
+      "publisherLists": [],
+      "seeds": "passport|visa|luggage|baggage|suitcase|backpack|itinerary|destination|accommodation|hotel|hostel|motel|reception|reservation|booking|check-in|check-out|tourism|tourist|sightseeing|souvenir|excursion|journey|trip|travel|departure|arrival|airport|airline|airplane|aeroplane|aircraft|flight|boarding pass|boarding|terminal|runway|stopover|layover|customs|immigration|embassy|consulate|currency|exchange rate|fare|ticket|return ticket|single ticket|round trip|one-way|platform|station|railway|railroad|train|carriage|subway|underground|bus|coach|taxi|tram|ferry|cruise|harbour|harbor|port|pier|dock|rental|rent|car|bicycle|motorcycle|pedestrian|pavement|sidewalk|junction|roundabout|traffic|toll|motorway|highway|detour|route|map|guidebook|guide|tour|scenery|landmark|beach|coast|island|mountain|hiking|campsite|camping|tent|compass|delay|cancel|cancellation|refund|insurance|emergency|overseas|abroad|domestic|international"
+    },
+    {
+      "id": "food",
+      "label": "Food & home",
+      "group": "Life & conversation",
+      "description": "Meals, shopping and home life",
+      "publisherLists": [],
+      "lexfiles": [
+        "noun.food"
+      ],
+      "seeds": "apple|bread|milk|water|rice|pasta|vegetable|fruit|meal|breakfast|lunch|dinner|restaurant|cafe|menu|bill|tip|waiter|waitress|ingredient|recipe|cook|bake|boil|fry|roast|steam|grill|oven|stove|fridge|refrigerator|freezer|microwave|kettle|plate|bowl|cup|glass|fork|knife|spoon|chopstick|napkin|grocery|supermarket|checkout|receipt|discount|bargain|budget|laundry|detergent|wardrobe|cupboard|shelf|drawer|sofa|cushion|blanket|pillow|curtain|carpet|ceiling|balcony|neighbour|neighbor|household|furniture|appliance"
+    },
+    {
+      "id": "business",
+      "label": "Business & work",
+      "group": "Work & study",
+      "description": "Meetings, companies and working life",
+      "publisherLists": [
+        "bsl"
+      ],
+      "seeds": "agenda|deadline|colleague|manager|employee|employer|recruitment|interview|salary|wage|promotion|resignation|redundancy|negotiation|contract|invoice|purchase|supplier|customer|client|inventory|logistics|procurement|warehouse|shipment|retailer|wholesaler|entrepreneur|startup|enterprise|stakeholder|shareholder|partnership|franchise|merger|acquisition|compliance|audit|revenue|profit|loss|turnover|strategy|benchmark|milestone|deliverable|feedback"
+    },
+    {
+      "id": "academic",
+      "label": "Academic English",
+      "group": "Work & study",
+      "description": "Reading, writing and discussing research",
+      "publisherLists": [
+        "nawl"
+      ],
+      "seeds": "analysis|analyse|analyze|hypothesis|evidence|methodology|research|theory|framework|variable|sample|sampling|bias|correlation|causation|inference|infer|deduce|evaluate|assess|interpret|justify|substantiate|corroborate|synthesise|synthesize|synthesis|empirical|qualitative|quantitative|validity|reliability|replication|significance|limitation|assumption|conclusion|abstract|citation|bibliography|reference|plagiarism|dissertation|thesis|seminar|lecture|curriculum|syllabus|scholarship|peer review|literature review|coherent|ambiguous|tentative|plausible|concede|elucidate|scrutinise|scrutinize|nuance|contingent"
+    },
+    {
+      "id": "technology",
+      "label": "Computing & technology",
+      "group": "Professional fields",
+      "description": "Software, hardware and digital systems",
+      "publisherLists": [],
+      "domainSynsets": [
+        "oewn-06138021-n"
+      ],
+      "seeds": "algorithm|software|hardware|database|network|server|client|protocol|bandwidth|latency|encryption|authentication|authorization|firewall|malware|virus|backup|cache|memory|processor|semiconductor|transistor|circuit|compiler|interpreter|debugger|debugging|programming|programmer|function|parameter|variable|integer|boolean|array|string|recursion|iteration|interface|browser|website|hyperlink|spreadsheet|automation|robotics|artificial intelligence|machine learning|neural network|virtual reality|cybersecurity"
+    },
+    {
+      "id": "medicine",
+      "label": "Health & medicine",
+      "group": "Professional fields",
+      "description": "Symptoms, treatment and patient care",
+      "publisherLists": [
+        "moel"
+      ],
+      "domainSynsets": [
+        "oewn-06052606-n",
+        "oewn-00613447-n"
+      ],
+      "lexfiles": [
+        "noun.body"
+      ],
+      "seeds": "symptom|diagnosis|diagnose|prognosis|prescription|dose|dosage|vaccine|vaccination|antibiotic|antibody|allergy|allergic|infection|inflammation|chronic|acute|benign|malignant|tumour|tumor|fracture|sprain|bruise|bleeding|haemorrhage|hemorrhage|anaemia|anemia|anaesthesia|anesthesia|surgery|surgeon|physician|nurse|patient|outpatient|inpatient|clinic|ward|ambulance|rehabilitation|therapy|consent|referral|screening|blood pressure|pulse|kidney|liver|lung|heart|artery|vein|nerve|tissue|metabolism"
+    },
+    {
+      "id": "fitness",
+      "label": "Sport & fitness",
+      "group": "Life & conversation",
+      "description": "Training, movement and wellbeing",
+      "publisherLists": [
+        "fel"
+      ],
+      "seeds": "exercise|workout|warm-up|stretch|stretching|endurance|stamina|strength|flexibility|balance|posture|aerobic|anaerobic|cardiovascular|resistance|repetition|recovery|hydration|nutrition|protein|carbohydrate|calorie|fatigue|treadmill|dumbbell|barbell|squat|lunge|push-up|swimming|cycling|running|jogging|rowing|yoga|pilates|athlete|coach|tournament|competition"
+    },
+    {
+      "id": "finance",
+      "label": "Finance & economics",
+      "group": "Professional fields",
+      "description": "Banking, investment and the economy",
+      "publisherLists": [],
+      "domainSynsets": [
+        "oewn-06160103-n",
+        "oewn-06158935-n"
+      ],
+      "seeds": "asset|liability|equity|dividend|portfolio|bond|stock|share|security|yield|interest|inflation|deflation|recession|depression|liquidity|solvency|insolvency|bankruptcy|collateral|mortgage|loan|credit|debit|deposit|withdrawal|transaction|balance sheet|cash flow|capital|capitalism|monetary|fiscal|subsidy|tariff|tax|taxation|expenditure|deficit|surplus|depreciation|amortization|leverage|hedge|derivative|option|futures|arbitrage|commodity|valuation|volatility|elasticity|monopoly|oligopoly|demand|supply"
+    },
+    {
+      "id": "law",
+      "label": "Law & public affairs",
+      "group": "Professional fields",
+      "description": "Legal processes, rights and government",
+      "publisherLists": [],
+      "domainSynsets": [
+        "oewn-06171434-n",
+        "oewn-08458195-n"
+      ],
+      "seeds": "legislation|statute|regulation|jurisdiction|litigation|arbitration|mediation|plaintiff|defendant|prosecution|prosecutor|witness|testimony|verdict|appeal|precedent|injunction|liability|negligence|damages|compensation|indemnity|patent|copyright|trademark|intellectual property|constitution|parliament|congress|democracy|election|ballot|referendum|sovereignty|treaty|diplomacy|sanction|asylum|citizenship|discrimination|equality|privacy|consent|accountability|transparency|governance"
+    },
+    {
+      "id": "engineering",
+      "label": "Engineering & industry",
+      "group": "Professional fields",
+      "description": "Design, construction and manufacturing",
+      "publisherLists": [],
+      "domainSynsets": [
+        "oewn-06134474-n",
+        "oewn-06132970-n"
+      ],
+      "seeds": "manufacture|manufacturing|assembly|component|prototype|specification|tolerance|calibration|inspection|maintenance|reliability|efficiency|durability|fatigue|stress|strain|torque|tension|compression|friction|lubrication|bearing|gear|shaft|valve|pump|turbine|generator|transformer|voltage|current|resistance|conductivity|insulation|alloy|steel|concrete|composite|corrosion|welding|casting|mould|mold|machining|automation|hydraulic|pneumatic|thermal|ventilation|infrastructure|foundation|beam|column|reinforcement|scaffolding"
+    },
+    {
+      "id": "science",
+      "label": "Science & environment",
+      "group": "Work & study",
+      "description": "Nature, experiments and scientific ideas",
+      "publisherLists": [],
+      "domainSynsets": [
+        "oewn-06047178-n",
+        "oewn-06094057-n",
+        "oewn-06100457-n",
+        "oewn-06009822-n",
+        "oewn-06080479-n",
+        "oewn-06027814-n"
+      ],
+      "seeds": "atom|molecule|electron|proton|neutron|ion|isotope|catalyst|reaction|solution|solvent|solute|acid|alkali|enzyme|gene|genome|chromosome|mutation|evolution|biodiversity|ecosystem|habitat|conservation|sustainability|renewable|emission|pollution|climate|drought|flood|erosion|sediment|carbon|nitrogen|oxygen|hydrogen|gravity|velocity|acceleration|momentum|energy|entropy|radiation|wavelength|frequency|amplitude|equilibrium|probability|distribution|deviation|variance|coefficient|equation|theorem|calculus|geometry|algebra|photosynthesis|polymer"
+    },
+    {
+      "id": "general",
+      "label": "General vocabulary",
+      "group": "Life & conversation",
+      "description": "Additional dictionary words with simple definitions and usage examples",
+      "publisherLists": [],
+      "seeds": ""
+    }
+  ],
+  "preferredSenses": {
+    "passport": "oewn-06512928-n",
+    "reservation": "oewn-07192432-n",
+    "ticket": "oewn-06530710-n",
+    "visa": "oewn-06700628-n"
+  },
+  "definitionAliases": {
+    "publisher:ngsl-definitions": {
+      "e-mail": "email"
+    }
+  }
+}

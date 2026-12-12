@@ -1,0 +1,16 @@
+{
+  "sourceUrl": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/stardict.7z",
+  "sourceRevision": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+  "archiveSha256": "f370a0ecb58ada758d9dfe739db1667fd4ed87ed3055a4a7cb6c7054ecdf83d6",
+  "csvSha256": "88fce01e0a30524192a62e363d47eeb036fa17820d5826121b3b419fd67a3996",
+  "rows": 3402564,
+  "uniqueHeadwords": 3402564,
+  "additionalHeadwordsBeyondBaseCsv": 2632567,
+  "nonemptyEnglishDefinitions": 177076,
+  "nonemptyChineseTranslations": 3386028,
+  "nonemptyDetailFields": 1,
+  "structuredExamplePayloads": 0,
+  "wordNetCorroborated": 124044,
+  "learnerMarked": 13993,
+  "scope": "Full stardict.7z, not the smaller ecdict.csv. Tokens, phrases and inflections are not counted as complete learning cards."
+}

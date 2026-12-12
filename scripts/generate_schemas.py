@@ -40,6 +40,7 @@ def build():
                          "definition": {"type": ["string", "null"]}, "simpleDefinition": {"type": ["string", "null"]},
                          "examples": arr(S), "synonyms": arr(S), "synonymNote": {"type": ["string", "null"]},
                          "collocations": arr(S), "status": enum("reference", "draft", "ready")})
+    defs["sense"]["properties"]["exampleForms"] = arr(S)
     defs["word"] = entity({"headword": S, "variants": arr(S), "tags": arr(S),
                            "cefr": enum(None, "A1", "A2", "B1", "B2", "C1", "C2"), "senses": arr(ref("sense")),
                            "status": enum("headword-only", "reference", "draft", "ready")})

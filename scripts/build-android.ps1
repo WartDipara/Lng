@@ -48,6 +48,7 @@ try {
         Invoke-Step 'Install locked dependencies' 'npm.cmd' $installArgs
     }
     Invoke-Step 'Prepare and validate offline content' 'npm.cmd' @('run', 'prepare:mobile')
+    Invoke-Step 'Verify all decoded offline packs and historical references' 'npm.cmd' @('run', 'verify:mobile')
     Invoke-Step 'Check core TypeScript' 'npm.cmd' @('run', 'typecheck')
     Invoke-Step 'Check mobile TypeScript' 'npm.cmd' @('run', 'typecheck:mobile')
     Invoke-Step 'Run core and mobile data tests' 'npm.cmd' @('test')
@@ -117,6 +118,18 @@ try {
             $digest = Get-Sha256 $asset
             if (!$packHashes.ContainsKey($digest)) { throw "APK contains missing or stale offline content: $asset" }
         }
+        # MediaPlayer uses an AssetFileDescriptor and requires uncompressed audio.
+        $sounds = @(Get-ChildItem -LiteralPath "$root/modules/offline-speech/native/src/main/assets/words" -Filter '*.mp3' -File)
+        foreach ($sound in $sounds) {
+            $entry = $archive.GetEntry('assets/words/' + $sound.Name)
+            if (!$entry -or $entry.Length -ne $sound.Length -or $entry.CompressedLength -ne $entry.Length) {
+                throw "Missing or compressed offline pronunciation: $($sound.Name)"
+            }
+            $stream = $entry.Open(); $sha = [Security.Cryptography.SHA256]::Create()
+            try { $actual = [BitConverter]::ToString($sha.ComputeHash($stream)).Replace('-', '') }
+            finally { $stream.Dispose(); $sha.Dispose() }
+            if ($actual -ne (Get-Sha256 $sound.FullName)) { throw "Outdated pronunciation: $($sound.Name)" }
+        }
         $bundleBytes = $bundle.Length
     } finally { $archive.Dispose() }
 
@@ -129,9 +142,10 @@ try {
         builtAt = [DateTime]::UtcNow.ToString('o'); version = $config.version; versionCode = $config.android.versionCode
         apk = "output/$outputName"; archivedApk = "output/builds/$archiveName"
         sizeBytes = (Get-Item $apk).Length; sha256 = (Get-Sha256 $apk).ToLowerInvariant()
+        pronunciationFiles = $sounds.Count; pronunciationBytes = ($sounds | Measure-Object -Property Length -Sum).Sum
         offlinePackCount = $assets.Count; allPackBytesMatchSource = $true; hermesBundleBytes = $bundleBytes
         abis = $abis; resourceShrinking = $true; nativeLibrariesCompressed = $true; unusedTranslationModuleRemoved = $true; signatureVerified = $true; signingCertificateSha256 = $expectedCertificate
-        checks = @('core typecheck', 'mobile typecheck', 'core/mobile tests', 'collection tests', 'APK signature', 'bundled assets')
+        checks = @('offline content round-trip', 'core typecheck', 'mobile typecheck', 'core/mobile tests', 'collection tests', 'APK signature', 'bundled assets')
         runtimeTest = 'Not run by this packaging command; previous emulator results do not validate a newly changed app.'
     }
     $report | ConvertTo-Json -Depth 5 | Set-Content "output/builds/build-$stamp.json" -Encoding UTF8

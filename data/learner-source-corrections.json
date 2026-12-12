@@ -1,0 +1,109 @@
+{
+  "excludedSenses": [
+    {
+      "id": "wiki:sense-969d977274ce36cfa274c9ce",
+      "headword": "adjuration",
+      "reason": "The promise gloss does not clearly teach the supported sense of a solemn appeal; replaced with an explicit original explanation."
+    },
+    {
+      "id": "wiki:sense-fff05caac81d584044ec9506",
+      "headword": "adjuration",
+      "reason": "Serious advice is too broad for a solemn appeal; replaced with an explicit original explanation."
+    },
+    {
+      "id": "wiki:sense-20958aa5ebe3203c8d71a442",
+      "headword": "bulge",
+      "reason": "The example incorrectly locates the Earth's bulge at its centre rather than around the equator."
+    },
+    {
+      "id": "wiki:sense-64a00714e9d370737c0fedf0",
+      "headword": "psychiatrist",
+      "reason": "Imprecise and stigmatising wording; replaced with a medical-specialist definition and neutral examples."
+    },
+    {
+      "id": "wiki:sense-845b41c64e54c536b061e28a",
+      "headword": "parade",
+      "reason": "Moving from one place to another does not distinguish a parade from ordinary travel."
+    },
+    {
+      "id": "wiki:sense-f66648b601c76d35f52b579f",
+      "headword": "turbid",
+      "reason": "The adjective describes cloudy liquid, not the glass containing it; original example also contains a comma splice."
+    },
+    {
+      "id": "wiki:sense-383e74ddc3dc2f4a3aa14219",
+      "headword": "ablate",
+      "reason": "The example incorrectly implies removal of the entire heart as treatment."
+    },
+    {
+      "id": "wiki:sense-fd29b9cf29c95277659907f9",
+      "headword": "abort",
+      "reason": "Imprecise medical definition and misleading examples."
+    },
+    {
+      "id": "wiki:sense-6279c5b3968fbf8a66ffd090",
+      "headword": "be",
+      "reason": "Happen does not explain the location given in the example."
+    },
+    {
+      "id": "wiki:sense-c3adf38e5739945a85687ddf",
+      "headword": "broad",
+      "reason": "The gloss omits the derogatory register of this dated use."
+    },
+    {
+      "id": "wiki:sense-123f154762f17af167b9ae70",
+      "headword": "dock",
+      "reason": "Source definition contains a word order error."
+    },
+    {
+      "id": "wiki:sense-ce2525958c340546f4e59163",
+      "headword": "luggage",
+      "reason": "Luggage is a collective term, not a single countable bag."
+    },
+    {
+      "id": "wiki:sense-9a249ab8fb5dec02a5ccde05",
+      "headword": "not",
+      "reason": "The gloss incorrectly treats correction or contrast as a ranking of items."
+    },
+    {
+      "id": "wiki:sense-7eccd6db396bd0c153697aa2",
+      "headword": "of",
+      "reason": "One-word gloss is too broad and invites substitution in unrelated contexts."
+    },
+    {
+      "id": "wiki:sense-46a568fc31bb0aaaa2d138b1",
+      "headword": "one",
+      "reason": "The example incorrectly treats one as the smallest whole number."
+    },
+    {
+      "id": "wiki:sense-26064924e2a5f19d68fdf84e",
+      "headword": "progress",
+      "reason": "The suggested comparison more good is unsuitable as an English model."
+    },
+    {
+      "id": "wiki:sense-f0f1e962a38615d3400685dd",
+      "headword": "shoe",
+      "reason": "The common verb means to fit someone or something with shoes. The original example contains repeated words."
+    },
+    {
+      "id": "wiki:sense-d6626a36cec37aa45c47fd3a",
+      "headword": "to",
+      "reason": "Infinitive marker incorrectly labelled a verb."
+    },
+    {
+      "id": "learner:sense-51e80ddec583ccdc25642b16",
+      "headword": "fungus",
+      "reason": "Fungi are not plants."
+    },
+    {
+      "id": "learner:sense-190ec9f217dcf8876aa7ec00",
+      "headword": "statistics",
+      "reason": "Statistics does not generally prove claims and the gloss also has a subject-verb agreement error."
+    },
+    {
+      "id": "learner:sense-aa5b2d03821b08b60683b97d",
+      "headword": "bacteria",
+      "reason": "The gloss does not distinguish bacteria from other microscopic organisms."
+    }
+  ]
+}

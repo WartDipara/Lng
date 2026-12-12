@@ -1,104 +1,96 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { FlatList, Platform, Pressable, ScrollView, Text, View } from 'react-native';
-import { Button, Chip, Disclosure, Empty, Feedback, Field, Heading, HighlightText, Reveal, useUI } from '../components/UI';
+import React, { useDeferredValue, useMemo, useRef, useState } from 'react';
+import { FlatList, Keyboard, Pressable, Text, View, useWindowDimensions } from 'react-native';
+import { Button, Empty, SearchBox, useUI } from '../components/UI';
 import { useTheme } from '../theme';
-import type { ScreenProps, Route } from '../routes';
-import type { Word, Sense, Target } from '../../src/types.ts';
-import { checkSpelling } from '../../src/notebook.ts';
-import { id } from '../engine';
+import { PhrasesScreen } from './Phrases';
+import { StudyTabs } from '../components/LessonShelf';
+import type { ScreenProps, StartStudy } from '../routes';
+import { vocabularyTopics, wordTopics, topicLabel, displayTopics } from '../../src/vocabulary-topics';
 
-const tags = ['IELTS', 'TOEFL', 'CET4', 'CET6', 'GRE', 'SAT', 'NPEE', 'TEM8'];
-export function WordsScreen({ engine, navigate }: ScreenProps) {
-  const ui = useUI(); const { colors: c } = useTheme();
-  const [query, setQuery] = useState(''); const [delayed, setDelayed] = useState('');
-  const [tag, setTag] = useState(''); const [ready, setReady] = useState(false);
-  useEffect(() => { const timer = setTimeout(() => setDelayed(query), 160); return () => clearTimeout(timer); }, [query]);
-  const rows = useMemo(() => engine.searchWords(delayed, tag, ready), [engine.words, delayed, tag, ready]);
-  return <FlatList data={rows} keyExtractor={w => w.id} contentContainerStyle={ui.page} keyboardShouldPersistTaps="handled"
-    ListHeaderComponent={<View style={{ gap: 14, marginBottom: 4 }}>
-      <Heading title="Words in context" subtitle="A word makes sense in a sentence." />
-      <Field label="Search the offline dictionary" placeholder="A word or phrase" value={query} onChangeText={setQuery} autoCorrect={false} />
-      <View style={ui.row}><Chip label="All words" selected={!ready && !tag} onPress={() => { setReady(false); setTag(''); }} /><Chip label="Learning cards" selected={ready} onPress={() => setReady(!ready)} /></View>
-      <Disclosure title={tag ? `Exam lists: ${tag}` : 'Exam lists'}><View style={ui.row}>{tags.map(t => <Chip key={t} label={t} selected={tag === t} onPress={() => setTag(tag === t ? '' : t)} />)}</View></Disclosure>
-      <Text style={ui.small}>{rows.length ? `Showing ${rows.length === 100 ? 'the first ' : ''}${rows.length} matches` : 'No matches'} from {engine.words.length.toLocaleString()} offline entries.</Text>
-    </View>}
-    ListEmptyComponent={<Empty title="No matching words" text="Try a shorter spelling or remove a vocabulary filter." />}
-    renderItem={({ item }) => <Pressable accessibilityRole="button" accessibilityLabel={`Open ${item.headword}`} onPress={() => navigate({ name: 'word', id: item.id })}
-      style={({ pressed }) => ({ paddingVertical: 17, borderBottomWidth: 1, borderBottomColor: c.line, opacity: pressed ? 0.55 : 1, gap: 3 })}>
-      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}><Text style={{ ...ui.h2, flex: 1 }}>{item.headword}</Text>{item.ready.length > 0 && <View style={{ width: 7, height: 7, borderRadius: 4, backgroundColor: c.teal }} accessibilityLabel="Learning card available" />}<Text style={{ ...ui.body, color: c.muted }} accessibilityElementsHidden>›</Text></View>
-      <Text numberOfLines={1} style={ui.small}>{item.tags.filter(t => t !== 'WORDNET').slice(0, 4).join(' / ') || 'English reference'}</Text>
-    </Pressable>} />;
+import Ionicons from '@expo/vector-icons/Ionicons';
+
+
+const icons: Record<string, React.ComponentProps<typeof Ionicons>['name']> = {
+  daily: 'sunny-outline', spoken: 'chatbubbles-outline', travel: 'airplane-outline', food: 'restaurant-outline',
+  fitness: 'bicycle-outline', academic: 'school-outline', general: 'library-outline', technology: 'laptop-outline',
+  medicine: 'medkit-outline', engineering: 'construct-outline', finance: 'wallet-outline', business: 'briefcase-outline',
+  law: 'business-outline', science: 'flask-outline',
+};
+const groups = [...new Set(vocabularyTopics.map(t => t.group))];
+const groupTitles = ['Daily life', 'Work & study', 'Specialist'];
+
+export function WordsScreen(props: ScreenProps & { start: StartStudy }) {
+  const [page, setPage] = useState(0);
+  return <>
+    <StudyTabs labels={['Dictionary', 'Phrases']} selected={page} choose={i => { Keyboard.dismiss(); setPage(i); }} />
+    {page === 0 ? <DictionaryScreen {...props} /> : <PhrasesScreen {...props} />}
+  </>;
 }
 
-function hideSpelling(text: string, word: Word): string {
-  // Reference definitions can themselves contain the answer. Hide declared spellings
-  // in the clue as well as the title, without changing persisted content.
-  return [word.headword, ...word.variants].filter(Boolean).sort((a, b) => b.length - a.length).reduce((value, spelling) =>
-    value.replace(new RegExp('(^|[^\\p{L}\\p{N}])' + spelling.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?=$|[^\\p{L}\\p{N}])', 'giu'), '$1_____'), text);
-}
-
-export function WordDetail({ engine, refresh, notify, navigate, route, onNext }: ScreenProps & { route: Extract<Route, { name: 'word' }>; onNext?: () => void }) {
+function DictionaryScreen({ engine, navigate }: ScreenProps) {
   const ui = useUI(); const { colors: c } = useTheme();
-  const [word, setWord] = useState<Word | null>(null); const [senseId, setSenseId] = useState(route.senseId ?? '');
-  const [revealed, setRevealed] = useState(!route.study); const [spelling, setSpelling] = useState(!!route.study);
-  const [typed, setTyped] = useState(''); const [checked, setChecked] = useState<boolean | null>(null);
-  const [busy, setBusy] = useState(false); const [rated, setRated] = useState(false); const [error, setError] = useState('');
-  const [savedMessage, setSavedMessage] = useState('');
-  const assisted = useRef(!route.study); const submitting = useRef(false);
-  useEffect(() => {
-    let active = true;
-    setWord(null); setError(''); setSenseId(route.senseId ?? ''); setRevealed(!route.study);
-    setSpelling(!!route.study); assisted.current = !route.study; setTyped(''); setChecked(null); setRated(false); setSavedMessage('');
-    engine.word(route.id, route.revision).then(w => { if (active) { setWord(w); if (!w) setError('This word is no longer available.'); } }).catch(e => active && setError(e.message));
-    return () => { active = false; };
-  }, [route.id, route.revision, route.senseId, route.study]);
-  const senses = useMemo(() => [...word?.senses ?? []].sort((a, b) => Number(b.status === 'ready') - Number(a.status === 'ready')), [word]);
-  const sense: Sense | undefined = senses.find(s => s.id === senseId) ?? senses[0];
-  const target: Target | undefined = sense && word ? { kind: 'sense', id: sense.id, revision: word.revision } : undefined;
-  async function check(revealAnswer = false) {
-    if (!word || !target || (!revealAnswer && !typed.trim()) || checked !== null || submitting.current) return;
-    submitting.current = true; setBusy(true);
-    try {
-      const correct = !revealAnswer && checkSpelling(typed, [word.headword, ...word.variants]);
-      const helped = assisted.current;
-      await engine.wordTest({ id: id('attempt'), target, text: typed, assisted: helped, revealed: revealAnswer, createdAt: new Date().toISOString() });
-      setChecked(correct); setRated(true); refresh();
-      setSavedMessage(revealAnswer ? 'Answer viewed. A short review is scheduled.' : !correct ? 'Needs practice. Saved to your mistake notebook.' : helped ? 'Correct after studying. A later test will check your recall.' : 'Recalled without help. Your review schedule is saved.');
-      assisted.current = true;
-    } catch (e) { notify((e as Error).message); } finally { submitting.current = false; setBusy(false); }
-  }
-  function changeSense(s: Sense) { assisted.current = true; setSenseId(s.id); setRevealed(!route.study); setRated(false); setSpelling(false); setChecked(null); setTyped(''); setSavedMessage(''); }
-  function toggleSpelling() { assisted.current = true; setSpelling(!spelling); setChecked(null); setTyped(''); setRated(false); setSavedMessage(''); }
-  if (!word) return <View style={ui.page}>{error ? <Feedback kind="error"><Text style={ui.body}>{error}</Text></Feedback> : <Text style={ui.body}>Opening word…</Text>}</View>;
-  const headingSize = word.headword.length > 22 ? 34 : word.headword.length > 15 ? 40 : 52;
-  const meaning = sense?.simpleDefinition ?? sense?.definition ?? 'No definition available.';
-  return <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={[ui.page, { gap: 22 }]}>
-    <View style={{ alignItems: 'center', paddingTop: 18, paddingBottom: 10, gap: 10 }}>
-      <Text accessibilityRole="header" style={{ color: c.ink, fontFamily: Platform.OS === 'ios' ? 'Georgia' : 'serif', textAlign: 'center', fontSize: spelling && checked === null ? 34 : headingSize, lineHeight: spelling && checked === null ? 44 : headingSize + 12 }}>{spelling && checked === null ? 'Spell the word' : word.headword}</Text>
-      <Text style={{ ...ui.small, textAlign: 'center' }}>{sense?.partOfSpeech ?? 'Word list entry'}</Text>
+  const [query, setQuery] = useState(''); const delayed = useDeferredValue(query);
+  const [topic, setTopic] = useState(''); const [ready, setReady] = useState(false);
+  const [group, setGroup] = useState(groups[0]);
+  const list = useRef<FlatList>(null);
+  const { width, fontScale } = useWindowDimensions();
+  const rows = useMemo(() => engine.searchWords(delayed, '', ready, Infinity, topic), [engine.words, delayed, topic, ready]);
+  const counts = useMemo(() => {
+    const values = new Map<string, Set<string>>();
+    for (const word of engine.words) {
+      if (ready && !word.ready.length) continue;
+      for (const t of wordTopics(word.tags)) {
+        if (!values.has(t)) values.set(t, new Set());
+        values.get(t)!.add(word.headword);
+      }
+    }
+    return values;
+  }, [engine.words, ready]);
+  function resetScroll() { list.current?.scrollToOffset({ offset: 0, animated: false }); }
+  const selected = vocabularyTopics.find(t => t.id === topic);
+  return <View style={{ flex: 1 }}>
+    <View style={[ui.page, { gap: 12, paddingBottom: 8 }]}>
+      <SearchBox label="Search the offline dictionary" placeholder="Search a word or phrase" value={query} onChangeText={value => { setQuery(value); resetScroll(); }} />
+      {!!selected && <Pressable accessibilityRole="button" accessibilityLabel="All topics" onPress={() => { setTopic(''); resetScroll(); }}
+        style={{ flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 48, paddingHorizontal: 13, borderRadius: 14, backgroundColor: c.paleTeal }}>
+        <Ionicons name={icons[topic]} color={c.teal} size={20} /><Text style={[ui.body, { flex: 1, color: c.teal, fontWeight: '600' }]}>{selected.label}</Text><Ionicons name="close" color={c.teal} size={20} />
+      </Pressable>}
     </View>
-    {senses.length > 1 && !spelling && <Disclosure title={`Choose a meaning (${senses.length})`}><View style={ui.row}>{senses.map((s, i) => <Chip key={s.id} label={`Meaning ${i + 1}${s.status === 'ready' ? ' ✓' : ''}`} selected={sense?.id === s.id} onPress={() => changeSense(s)} />)}</View></Disclosure>}
-    {!sense ? <Empty title="A meaning is still needed" text="This collected word does not have a definition yet. You can add a note or enrich it with a content pack." /> : <>
-      {spelling ? <View style={{ gap: 20 }}>
-        <Text style={{ ...ui.body, textAlign: 'center', fontSize: 20, lineHeight: 30 }}>{checked === null ? hideSpelling(meaning, word) : meaning}</Text>
-        <Field label="Your spelling" placeholder="Type the word" value={typed} onChangeText={setTyped} autoCapitalize="none" autoCorrect={false} spellCheck={false} editable={checked === null && !busy} onSubmitEditing={() => check()} returnKeyType="done" style={{ textAlign: 'center', fontSize: 22 }} />
-        {checked === null ? <View style={{ gap: 10 }}><Button title="Check spelling" onPress={() => check()} disabled={!typed.trim()} busy={busy} /><Button title="Show answer" secondary disabled={busy} onPress={() => check(true)} /></View> : <Feedback kind={checked ? 'success' : 'error'}><Text style={{ ...ui.h2, color: checked ? c.teal : c.red }}>{checked ? 'Correct spelling' : 'Keep practising'}</Text><Text style={ui.body}>Your answer: {typed}</Text><Text style={ui.body}>Correct spelling: {word.headword}</Text><Text style={ui.small}>{savedMessage}</Text></Feedback>}
-      </View> : <>
-        <View style={{ paddingVertical: 20, paddingHorizontal: 16, borderRadius: 16, backgroundColor: c.blue, borderLeftWidth: 3, borderLeftColor: c.teal }}><HighlightText text={sense.examples[0] ?? 'Recall a sentence where you could use this word.'} terms={[word.headword, ...word.variants]} style={{ ...ui.body, textAlign: 'center', fontSize: 21, lineHeight: 33 }} /></View>
-        {!revealed && <View style={{ gap: 10 }}><Text style={{ ...ui.small, textAlign: 'center' }}>Can you recall its meaning here?</Text><Button title="Reveal meaning" onPress={() => { assisted.current = true; setRevealed(true); }} /></View>}
-        <Reveal visible={revealed}><View style={{ gap: 20 }}>
-          <Text style={{ ...ui.h2, fontSize: 21, lineHeight: 31, textAlign: 'center', fontWeight: '500' }}>{meaning}</Text>
-          {savedMessage ? <Feedback kind="success"><Text style={ui.body}>{savedMessage}</Text></Feedback> : null}
-          {sense.examples.length > 1 && <Disclosure title="More examples">{sense.examples.slice(1).map((example, i) => <HighlightText key={i} text={example} terms={[word.headword, ...word.variants]} style={ui.body} />)}</Disclosure>}
-          {sense.synonyms.length > 0 && <Disclosure title="Similar words, different uses"><Text style={{ ...ui.body, color: c.teal }}>{sense.synonyms.join(', ')}</Text><Text style={ui.body}>{sense.synonymNote ?? 'These words share this meaning. Their grammar or level of formality may differ.'}</Text></Disclosure>}
-          {sense.collocations.length > 0 && <Disclosure title="Often used with"><View style={ui.row}>{sense.collocations.map(t => <Chip key={t} label={t} />)}</View></Disclosure>}
-          {sense.status !== 'ready' && <Text style={ui.small}>Reference meaning. This explanation has not yet been rewritten in simple English.</Text>}
-        </View></Reveal>
-      </>}
-      {checked !== null && <Button title="Try spelling again" secondary disabled={busy} onPress={() => { setTyped(''); setChecked(null); setRated(false); setSavedMessage(''); setSpelling(true); }} />}
-      {rated && onNext && <Button title="Next review" onPress={onNext} />}
-      <View style={{ flexDirection: 'row', gap: 10 }}><View style={{ flex: 1 }}><Button title={spelling ? 'Read the meaning' : 'Practise spelling'} secondary disabled={busy || (!!route.study && checked === null)} onPress={toggleSpelling} /></View><View style={{ flex: 1 }}><Button title="Add a note" secondary disabled={busy} onPress={() => navigate({ name: 'note', target })} /></View></View>
-    </>}
-    {!sense && <Button title="Write a note" onPress={() => navigate({ name: 'note' })} />}
-  </ScrollView>;
+    <FlatList ref={list} data={rows} keyExtractor={w => w.id} contentContainerStyle={[ui.page, { gap: 0, paddingTop: 0 }]} keyboardShouldPersistTaps="handled" keyboardDismissMode="on-drag" initialNumToRender={10} windowSize={5}
+      ListHeaderComponent={<View style={{ gap: 13, paddingVertical: 8 }}>
+        {!topic && !query.trim() && <>
+          <View style={{ flexDirection: 'row', borderRadius: 14, backgroundColor: c.blue, padding: 3 }}>
+            {groups.map((name, i) => <Pressable key={name} accessibilityRole="button" accessibilityLabel={name} accessibilityState={{ selected: group === name }}
+              onPress={() => setGroup(name)} style={{ flex: 1, alignItems: 'center', justifyContent: 'center', padding: 4, minHeight: 48, borderRadius: 11, backgroundColor: group === name ? c.paper : 'transparent' }}>
+              <Text style={{ ...ui.small, textAlign: 'center', color: group === name ? c.teal : c.muted, fontWeight: '600' }}>{groupTitles[i] ?? name}</Text>
+            </Pressable>)}
+          </View>
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>{vocabularyTopics.filter(t => t.group === group).map((t, i) => {
+            const count = counts.get(t.id)?.size ?? 0;
+            const [fg, bg] = [[c.teal, c.paleTeal], [c.violet, c.lilac], [c.gold, c.sand], [c.red, c.paleRed], [c.violet, c.lilac], [c.teal, c.paleTeal]][i % 6];
+            return <Pressable key={t.id} accessibilityRole="button" accessibilityLabel={`Browse ${t.label}`} accessibilityHint={count + (ready ? ' cards' : ' words')}
+              onPress={() => { setTopic(t.id); resetScroll(); }} style={({ pressed }) => ({ flexBasis: width / fontScale < 305 ? '100%' : '46%', flexGrow: 1, padding: 13, borderRadius: 17, backgroundColor: c.paper, borderColor: c.line, borderWidth: 1, gap: 7, opacity: pressed ? 0.6 : 1 })}>
+              <View style={{ ...ui.row, justifyContent: 'space-between' }}><View style={{ width: 35, height: 35, borderRadius: 12, backgroundColor: bg, alignItems: 'center', justifyContent: 'center' }}><Ionicons name={icons[t.id] ?? 'book-outline'} color={fg} size={20} /></View><Ionicons name="chevron-forward" color={c.muted} size={15} /></View>
+              <View><Text style={{ ...ui.body, fontWeight: '600', color: c.ink, fontSize: 15, lineHeight: 21 }}>{t.label}</Text>
+              <Text style={ui.small}>{count.toLocaleString()} {ready ? 'cards' : 'words'}</Text></View>
+            </Pressable>;
+          })}</View>
+        </>}
+        <View style={[ui.row, { justifyContent: 'space-between' }]}>
+          <Text accessibilityLiveRegion="polite" style={ui.small}>{rows.length.toLocaleString()} {ready ? 'cards' : 'words'}{delayed ? ' found' : ''}</Text>
+          <Pressable accessibilityRole="switch" accessibilityLabel="Learning cards only" accessibilityState={{ checked: ready }}
+          onPress={() => { setReady(!ready); resetScroll(); }} style={{ flexDirection: 'row', alignItems: 'center', gap: 7, minHeight: 48 }}>
+          <Text style={{ ...ui.small, color: ready ? c.teal : c.muted, fontWeight: '600' }}>Cards only</Text>
+          <Ionicons name={ready ? 'checkbox' : 'square-outline'} size={21} color={ready ? c.teal : c.muted} />
+        </Pressable>
+        </View>
+      </View>}
+      ListEmptyComponent={<View style={{ gap: 12 }}><Empty title="No matching words" text="Try a different spelling or search across the whole dictionary." />
+        {(!!topic || ready) && <Button title="Search all words" onPress={() => { setTopic(''); setReady(false); }} />}</View>}
+      renderItem={({ item }) => <Pressable accessibilityRole="button" accessibilityLabel={`Open ${item.headword}`} onPress={() => { Keyboard.dismiss(); navigate({ name: 'word', id: item.id }); }}
+        style={({ pressed }) => ({ paddingVertical: 14, borderBottomWidth: 1, borderBottomColor: c.line, opacity: pressed ? 0.55 : 1, gap: 3 })}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}><Text style={{ ...ui.h2, flex: 1 }}>{item.headword}</Text>{item.ready.length > 0 && <Ionicons name="layers-outline" size={17} color={c.teal} accessibilityLabel="Learning card available" />}<Ionicons name="chevron-forward" size={17} color={c.muted} /></View>
+        <Text numberOfLines={1} style={ui.small}>{displayTopics(item.headword, item.tags).slice(0, 2).map(topicLabel).join(' / ') || 'Imported vocabulary'}</Text>
+      </Pressable>} />
+  </View>;
 }

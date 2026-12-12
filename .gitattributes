@@ -1,2 +1,8 @@
 * text=auto eol=lf
 *.gz binary
+*.mp3 binary
+# Source manifests are checksummed byte for byte by the vocabulary pipeline.
+data/learner-sources.lock.json -text whitespace=cr-at-eol
+data/enrichment-sources.lock.json -text whitespace=cr-at-eol
+# Keep upstream licence text intact.
+data/notices/topwords-LICENSE.txt whitespace=-blank-at-eof
