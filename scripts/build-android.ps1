@@ -86,6 +86,9 @@ try {
         [IO.File]::WriteAllText($gradlePath, $gradle)
     }
     $gradleArgs = @('-p', 'android', 'assembleRelease', '--no-daemon', '--build-cache', "-PreactNativeArchitectures=$($abis -join ',')", '-Pandroid.enableMinifyInReleaseBuilds=true', '-Pandroid.enableShrinkResourcesInReleaseBuilds=true', '-Pexpo.useLegacyPackaging=true', "--max-workers=$Workers", '--console=plain')
+    # R8 can exhaust Expo's default 2 GiB heap when shrinking the offline resources.
+    # Limit the build JVM only. This does not change the installed app's heap.
+    $gradleArgs += '-Dorg.gradle.jvmargs=-Xmx4608m'
     if ($Offline) { $gradleArgs += '--offline' }
     Invoke-Step 'Build self-contained release APK' '.\android\gradlew.bat' $gradleArgs
     $apk = Join-Path $root 'android/app/build/outputs/apk/release/app-release.apk'
